@@ -1080,7 +1080,7 @@ full_trains |>
            str_detect(arrival_station, "PARIS") & journey_time_avg > 100)
 ```
 
-The *helper* functions are:
+The *helper*  functions are:
 
 -   `==`, `>`, `>=`, etc.
 -   `&`, `|`, `!`, `xor()`
@@ -1096,7 +1096,7 @@ full_trains |>
 scoobydoo |> filter(between(imdb,8,9))
 ```
 
-`if_any(.cols, .fns, ...)` and `if_all(.cols, .fns, ...)``: apply functions across multiple columns
+`if_any(.cols, .fns, ...)` and `if_all(.cols, .fns, ...)`: apply functions across multiple columns
 
 - `if_any()`: Returns TRUE if at least one of the selected columns meets the condition
 - `if_all()`: Returns TRUE only if every selected column meets the condition
@@ -1235,17 +1235,21 @@ Grouping and summarizing will organize your data into categories and then calcul
 ```{r}
 # example of group_by() with slice
 full_trains |> 
-  slice_max(num_of_canceled_trains, n = 5)
+  select(departure_station, arrival_station, 
+         num_of_canceled_trains) |> 
+  slice_max(num_of_canceled_trains, n = 5, with_ties = TRUE)
 
 full_trains |> 
+  select(departure_station, arrival_station, 
+         num_of_canceled_trains)|> 
   group_by(departure_station) |> 
-  slice_max(num_of_canceled_trains, n = 5)
+  slice_max(num_of_canceled_trains, n = 1)
 ```
 
 `summarise()` (or `summarize()`) is used to compute summary statistics (for each group if `group_by()` is used).
 
 ```{r}
-# summarize imdb
+# summarize imdb in scoobydoo
 scoobydoo |> 
   summarize(
     mean_imdb = mean(imdb, na.rm = TRUE),
@@ -1269,7 +1273,8 @@ scoobydoo |>
   arrange(desc(mean_imdb))
 
 
-# trains arriving to PARIS LYON: mean journey time and total trips by departure station
+# trains arriving to PARIS LYON: mean journey time 
+# and total trips by departure station
 full_trains %>% 
   filter(arrival_station == "PARIS LYON") |>  
   group_by(departure_station) |> 
@@ -1277,7 +1282,6 @@ full_trains %>%
     mean_journey_time = mean(journey_time_avg, na.rm = TRUE),
     total_trips = sum(total_num_trips, na.rm = TRUE)) |> 
   arrange((mean_journey_time))
-
 
 ```
 
@@ -1712,7 +1716,7 @@ Nested Data with *list-columns* and specialized functions such as `unnest()`
 
 ```
 
-#### Other packages built on top of `tidyverse`
+# Other packages built on top of `tidyverse`
 
 Other specialized packages are directly inspired from the tidyverse way of data
 manipulation:
@@ -1895,5 +1899,11 @@ scoobydoo |>
   summarize(n = n()) |> 
   pivot_wider(names_from = culprit_gender, values_from = n) |> 
   mutate(propF = Female*100/(Female+Male))
+```
+
+# sessionInfo 
+
+```{r}
+sessionInfo()
 ```
 

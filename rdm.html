@@ -2300,12 +2300,10 @@ border-radius: 5px;
   <li><a href="#recap-and-exercices-1" id="toc-recap-and-exercices-1" class="nav-link" data-scroll-target="#recap-and-exercices-1">Recap and exercices</a>
   <ul>
   <li><a href="#recap-3" id="toc-recap-3" class="nav-link" data-scroll-target="#recap-3">Recap</a></li>
-  <li><a href="#exercises-e4" id="toc-exercises-e4" class="nav-link" data-scroll-target="#exercises-e4">Exercises (E4)</a>
-  <ul>
+  <li><a href="#exercises-e4" id="toc-exercises-e4" class="nav-link" data-scroll-target="#exercises-e4">Exercises (E4)</a></li>
+  </ul></li>
+  </ul></li>
   <li><a href="#other-packages-built-on-top-of-tidyverse" id="toc-other-packages-built-on-top-of-tidyverse" class="nav-link" data-scroll-target="#other-packages-built-on-top-of-tidyverse">Other packages built on top of <code>tidyverse</code></a></li>
-  </ul></li>
-  </ul></li>
-  </ul></li>
   <li><a href="#useful-resources" id="toc-useful-resources" class="nav-link" data-scroll-target="#useful-resources">Useful resources</a>
   <ul>
   <li><a href="#posit-cheatsheets" id="toc-posit-cheatsheets" class="nav-link" data-scroll-target="#posit-cheatsheets">Posit cheatsheets</a></li>
@@ -4490,7 +4488,7 @@ Caused by error in `all_of()`:
 #   culprit_gender &lt;chr&gt;, motive &lt;chr&gt;</code></pre>
 </div>
 </div>
-<p><code>if_any(.cols, .fns, ...)</code> and `if_all(.cols, .fns, …)``: apply functions across multiple columns</p>
+<p><code>if_any(.cols, .fns, ...)</code> and <code>if_all(.cols, .fns, ...)</code>: apply functions across multiple columns</p>
 <ul>
 <li><code>if_any()</code>: Returns TRUE if at least one of the selected columns meets the condition</li>
 <li><code>if_all()</code>: Returns TRUE only if every selected column meets the condition</li>
@@ -5658,21 +5656,21 @@ override using the `.groups` argument.</code></pre>
 <pre><code># A tibble: 15 × 2
    data_name row_means
    &lt;chr&gt;         &lt;dbl&gt;
- 1 m1            1.20 
- 2 m1            0.943
- 3 m1            1.03 
- 4 m1            1.12 
- 5 m1            0.781
- 6 m2            3.11 
- 7 m2            2.91 
- 8 m2            2.47 
- 9 m2            3.19 
-10 m2            3.41 
-11 m3            6.77 
-12 m3            7.57 
-13 m3            6.77 
-14 m3            7.09 
-15 m3            7.21 </code></pre>
+ 1 m1            0.856
+ 2 m1            1.06 
+ 3 m1            1.05 
+ 4 m1            1.20 
+ 5 m1            1.05 
+ 6 m2            2.97 
+ 7 m2            2.92 
+ 8 m2            2.58 
+ 9 m2            3.12 
+10 m2            2.79 
+11 m3            7.22 
+12 m3            6.43 
+13 m3            7.12 
+14 m3            6.90 
+15 m3            7.07 </code></pre>
 </div>
 <div class="sourceCode cell-code" id="cb273"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb273-1"><a href="#cb273-1" aria-hidden="true" tabindex="-1"></a><span class="co"># note: we use map() from the purrr package (functional programming) </span></span>
 <span id="cb273-2"><a href="#cb273-2" aria-hidden="true" tabindex="-1"></a><span class="co"># to apply rowMeans to eah elements of data_matrix</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -5714,17 +5712,17 @@ override using the `.groups` argument.</code></pre>
 <span id="cb274-8"><a href="#cb274-8" aria-hidden="true" tabindex="-1"></a><span class="co"># you will need to use: separate_longer_delim, group_by, </span></span>
 <span id="cb274-9"><a href="#cb274-9" aria-hidden="true" tabindex="-1"></a><span class="co"># summarize, pivot_wider and mutate</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
-<section id="other-packages-built-on-top-of-tidyverse" class="level4">
-<h4 class="anchored" data-anchor-id="other-packages-built-on-top-of-tidyverse">Other packages built on top of <code>tidyverse</code></h4>
+</section>
+</section>
+</section>
+<section id="other-packages-built-on-top-of-tidyverse" class="level1">
+<h1>Other packages built on top of <code>tidyverse</code></h1>
 <p>Other specialized packages are directly inspired from the tidyverse way of data manipulation:</p>
 <ul>
 <li><code>tidymodels</code>: The tidy modeling “verse” is a collection of packages for modeling and statistical analysis that share the underlying design philosophy, grammar, and data structures of the tidyverse.</li>
 <li><code>tidySummarizedExperiment</code>: The tidySummarizedExperiment package provides a set of tools for creating and manipulating tidy data representations of SummarizedExperiment objects. SummarizedExperiment is a widely used data structure in bioinformatics for storing high-throughput genomic data, such as gene expression or DNA sequencing data.</li>
 <li>other bioinformatics packages: <code>tidySingleCellExperiment</code>, <code>tidybulk</code>, …</li>
 </ul>
-</section>
-</section>
-</section>
 </section>
 <section id="useful-resources" class="level1">
 <h1>Useful resources</h1>
