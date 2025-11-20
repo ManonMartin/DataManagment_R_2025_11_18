@@ -13,7 +13,7 @@ format:
     theme: cosmo
     embed-resources: true
 execute:
-  cache: refresh # true | refresh | false
+  cache: false # true | refresh | false
 project:
   execute-dir: project
 embed-resources: true

@@ -2316,6 +2316,7 @@ border-radius: 5px;
   <li><a href="#e3" id="toc-e3" class="nav-link" data-scroll-target="#e3">E3</a></li>
   <li><a href="#e4" id="toc-e4" class="nav-link" data-scroll-target="#e4">E4</a></li>
   </ul></li>
+  <li><a href="#sessioninfo" id="toc-sessioninfo" class="nav-link" data-scroll-target="#sessioninfo">sessionInfo</a></li>
   </ul>
 </nav>
 </div>
@@ -4779,55 +4780,46 @@ Caused by error in `all_of()`:
 <div class="cell">
 <div class="sourceCode cell-code" id="cb187"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb187-1"><a href="#cb187-1" aria-hidden="true" tabindex="-1"></a><span class="co"># example of group_by() with slice</span></span>
 <span id="cb187-2"><a href="#cb187-2" aria-hidden="true" tabindex="-1"></a>full_trains <span class="sc">|&gt;</span> </span>
-<span id="cb187-3"><a href="#cb187-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">slice_max</span>(num_of_canceled_trains, <span class="at">n =</span> <span class="dv">5</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb187-3"><a href="#cb187-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(departure_station, arrival_station, </span>
+<span id="cb187-4"><a href="#cb187-4" aria-hidden="true" tabindex="-1"></a>         num_of_canceled_trains) <span class="sc">|&gt;</span> </span>
+<span id="cb187-5"><a href="#cb187-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">slice_max</span>(num_of_canceled_trains, <span class="at">n =</span> <span class="dv">5</span>, <span class="at">with_ties =</span> <span class="cn">TRUE</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code># A tibble: 6 × 27
-   year month service departure_station  arrival_station    journey_time_avg
-  &lt;dbl&gt; &lt;dbl&gt; &lt;chr&gt;   &lt;chr&gt;              &lt;chr&gt;                         &lt;dbl&gt;
-1  2018     4 &lt;NA&gt;    BORDEAUX ST JEAN   PARIS MONTPARNASSE            141. 
-2  2018     5 &lt;NA&gt;    PARIS MONTPARNASSE BORDEAUX ST JEAN              140. 
-3  2018     4 &lt;NA&gt;    RENNES             PARIS MONTPARNASSE             98.7
-4  2018     5 &lt;NA&gt;    BORDEAUX ST JEAN   PARIS MONTPARNASSE            141. 
-5  2018     4 &lt;NA&gt;    PARIS MONTPARNASSE RENNES                         97.6
-6  2018     4 &lt;NA&gt;    PARIS MONTPARNASSE BORDEAUX ST JEAN              142. 
-# ℹ 21 more variables: total_num_trips &lt;dbl&gt;, num_of_canceled_trains &lt;dbl&gt;,
-#   comment_cancellations &lt;lgl&gt;, num_late_at_departure &lt;dbl&gt;,
-#   avg_delay_late_at_departure &lt;dbl&gt;, avg_delay_all_departing &lt;dbl&gt;,
-#   comment_delays_at_departure &lt;lgl&gt;, num_arriving_late &lt;dbl&gt;,
-#   avg_delay_late_on_arrival &lt;dbl&gt;, avg_delay_all_arriving &lt;dbl&gt;,
-#   comment_delays_on_arrival &lt;chr&gt;, delay_cause_external_cause &lt;dbl&gt;,
-#   delay_cause_rail_infrastructure &lt;dbl&gt;, …</code></pre>
+<pre><code># A tibble: 6 × 3
+  departure_station  arrival_station    num_of_canceled_trains
+  &lt;chr&gt;              &lt;chr&gt;                               &lt;dbl&gt;
+1 BORDEAUX ST JEAN   PARIS MONTPARNASSE                    279
+2 PARIS MONTPARNASSE BORDEAUX ST JEAN                      266
+3 RENNES             PARIS MONTPARNASSE                    258
+4 BORDEAUX ST JEAN   PARIS MONTPARNASSE                    252
+5 PARIS MONTPARNASSE RENNES                                251
+6 PARIS MONTPARNASSE BORDEAUX ST JEAN                      251</code></pre>
 </div>
 <div class="sourceCode cell-code" id="cb189"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb189-1"><a href="#cb189-1" aria-hidden="true" tabindex="-1"></a>full_trains <span class="sc">|&gt;</span> </span>
-<span id="cb189-2"><a href="#cb189-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(departure_station) <span class="sc">|&gt;</span> </span>
-<span id="cb189-3"><a href="#cb189-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">slice_max</span>(num_of_canceled_trains, <span class="at">n =</span> <span class="dv">5</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb189-2"><a href="#cb189-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">select</span>(departure_station, arrival_station, </span>
+<span id="cb189-3"><a href="#cb189-3" aria-hidden="true" tabindex="-1"></a>         num_of_canceled_trains)<span class="sc">|&gt;</span> </span>
+<span id="cb189-4"><a href="#cb189-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(departure_station) <span class="sc">|&gt;</span> </span>
+<span id="cb189-5"><a href="#cb189-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">slice_max</span>(num_of_canceled_trains, <span class="at">n =</span> <span class="dv">1</span>)</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
-<pre><code># A tibble: 341 × 27
+<pre><code># A tibble: 60 × 3
 # Groups:   departure_station [59]
-    year month service  departure_station   arrival_station    journey_time_avg
-   &lt;dbl&gt; &lt;dbl&gt; &lt;chr&gt;    &lt;chr&gt;               &lt;chr&gt;                         &lt;dbl&gt;
- 1  2018     4 &lt;NA&gt;     AIX EN PROVENCE TGV PARIS LYON                    189. 
- 2  2018     5 &lt;NA&gt;     AIX EN PROVENCE TGV PARIS LYON                    189. 
- 3  2016     6 National AIX EN PROVENCE TGV PARIS LYON                    184. 
- 4  2018     6 &lt;NA&gt;     AIX EN PROVENCE TGV PARIS LYON                    189. 
- 5  2016     3 National AIX EN PROVENCE TGV PARIS LYON                    188. 
- 6  2018     4 &lt;NA&gt;     ANGERS SAINT LAUD   PARIS MONTPARNASSE             91.0
- 7  2018     5 &lt;NA&gt;     ANGERS SAINT LAUD   PARIS MONTPARNASSE             91.7
- 8  2016     6 National ANGERS SAINT LAUD   PARIS MONTPARNASSE            109. 
- 9  2018     6 &lt;NA&gt;     ANGERS SAINT LAUD   PARIS MONTPARNASSE             91.4
-10  2018     7 &lt;NA&gt;     ANGERS SAINT LAUD   PARIS MONTPARNASSE             96.8
-# ℹ 331 more rows
-# ℹ 21 more variables: total_num_trips &lt;dbl&gt;, num_of_canceled_trains &lt;dbl&gt;,
-#   comment_cancellations &lt;lgl&gt;, num_late_at_departure &lt;dbl&gt;,
-#   avg_delay_late_at_departure &lt;dbl&gt;, avg_delay_all_departing &lt;dbl&gt;,
-#   comment_delays_at_departure &lt;lgl&gt;, num_arriving_late &lt;dbl&gt;,
-#   avg_delay_late_on_arrival &lt;dbl&gt;, avg_delay_all_arriving &lt;dbl&gt;,
-#   comment_delays_on_arrival &lt;chr&gt;, delay_cause_external_cause &lt;dbl&gt;, …</code></pre>
+   departure_station          arrival_station    num_of_canceled_trains
+   &lt;chr&gt;                      &lt;chr&gt;                               &lt;dbl&gt;
+ 1 AIX EN PROVENCE TGV        PARIS LYON                            108
+ 2 ANGERS SAINT LAUD          PARIS MONTPARNASSE                    112
+ 3 ANGOULEME                  PARIS MONTPARNASSE                     76
+ 4 ANNECY                     PARIS LYON                             72
+ 5 ARRAS                      PARIS NORD                            153
+ 6 AVIGNON TGV                PARIS LYON                            176
+ 7 BARCELONA                  PARIS LYON                             18
+ 8 BELLEGARDE (AIN)           PARIS LYON                             85
+ 9 BESANCON FRANCHE COMTE TGV PARIS LYON                             61
+10 BORDEAUX ST JEAN           PARIS MONTPARNASSE                    279
+# ℹ 50 more rows</code></pre>
 </div>
 </div>
 <p><code>summarise()</code> (or <code>summarize()</code>) is used to compute summary statistics (for each group if <code>group_by()</code> is used).</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb191"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb191-1"><a href="#cb191-1" aria-hidden="true" tabindex="-1"></a><span class="co"># summarize imdb</span></span>
+<div class="sourceCode cell-code" id="cb191"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb191-1"><a href="#cb191-1" aria-hidden="true" tabindex="-1"></a><span class="co"># summarize imdb in scoobydoo</span></span>
 <span id="cb191-2"><a href="#cb191-2" aria-hidden="true" tabindex="-1"></a>scoobydoo <span class="sc">|&gt;</span> </span>
 <span id="cb191-3"><a href="#cb191-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarize</span>(</span>
 <span id="cb191-4"><a href="#cb191-4" aria-hidden="true" tabindex="-1"></a>    <span class="at">mean_imdb =</span> <span class="fu">mean</span>(imdb, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
@@ -4891,14 +4883,15 @@ Caused by error in `all_of()`:
 10 1         Ancient               7.6          15
 # ℹ 54 more rows</code></pre>
 </div>
-<div class="sourceCode cell-code" id="cb198"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb198-1"><a href="#cb198-1" aria-hidden="true" tabindex="-1"></a><span class="co"># trains arriving to PARIS LYON: mean journey time and total trips by departure station</span></span>
-<span id="cb198-2"><a href="#cb198-2" aria-hidden="true" tabindex="-1"></a>full_trains <span class="sc">%&gt;%</span> </span>
-<span id="cb198-3"><a href="#cb198-3" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(arrival_station <span class="sc">==</span> <span class="st">&quot;PARIS LYON&quot;</span>) <span class="sc">|&gt;</span>  </span>
-<span id="cb198-4"><a href="#cb198-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(departure_station) <span class="sc">|&gt;</span> </span>
-<span id="cb198-5"><a href="#cb198-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarize</span>(</span>
-<span id="cb198-6"><a href="#cb198-6" aria-hidden="true" tabindex="-1"></a>    <span class="at">mean_journey_time =</span> <span class="fu">mean</span>(journey_time_avg, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
-<span id="cb198-7"><a href="#cb198-7" aria-hidden="true" tabindex="-1"></a>    <span class="at">total_trips =</span> <span class="fu">sum</span>(total_num_trips, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)) <span class="sc">|&gt;</span> </span>
-<span id="cb198-8"><a href="#cb198-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>((mean_journey_time))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="sourceCode cell-code" id="cb198"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb198-1"><a href="#cb198-1" aria-hidden="true" tabindex="-1"></a><span class="co"># trains arriving to PARIS LYON: mean journey time </span></span>
+<span id="cb198-2"><a href="#cb198-2" aria-hidden="true" tabindex="-1"></a><span class="co"># and total trips by departure station</span></span>
+<span id="cb198-3"><a href="#cb198-3" aria-hidden="true" tabindex="-1"></a>full_trains <span class="sc">%&gt;%</span> </span>
+<span id="cb198-4"><a href="#cb198-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">filter</span>(arrival_station <span class="sc">==</span> <span class="st">&quot;PARIS LYON&quot;</span>) <span class="sc">|&gt;</span>  </span>
+<span id="cb198-5"><a href="#cb198-5" aria-hidden="true" tabindex="-1"></a>  <span class="fu">group_by</span>(departure_station) <span class="sc">|&gt;</span> </span>
+<span id="cb198-6"><a href="#cb198-6" aria-hidden="true" tabindex="-1"></a>  <span class="fu">summarize</span>(</span>
+<span id="cb198-7"><a href="#cb198-7" aria-hidden="true" tabindex="-1"></a>    <span class="at">mean_journey_time =</span> <span class="fu">mean</span>(journey_time_avg, <span class="at">na.rm =</span> <span class="cn">TRUE</span>),</span>
+<span id="cb198-8"><a href="#cb198-8" aria-hidden="true" tabindex="-1"></a>    <span class="at">total_trips =</span> <span class="fu">sum</span>(total_num_trips, <span class="at">na.rm =</span> <span class="cn">TRUE</span>)) <span class="sc">|&gt;</span> </span>
+<span id="cb198-9"><a href="#cb198-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">arrange</span>((mean_journey_time))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <div class="cell-output cell-output-stdout">
 <pre><code># A tibble: 25 × 3
    departure_station              mean_journey_time total_trips
@@ -5656,21 +5649,21 @@ override using the `.groups` argument.</code></pre>
 <pre><code># A tibble: 15 × 2
    data_name row_means
    &lt;chr&gt;         &lt;dbl&gt;
- 1 m1            0.856
- 2 m1            1.06 
- 3 m1            1.05 
- 4 m1            1.20 
- 5 m1            1.05 
- 6 m2            2.97 
- 7 m2            2.92 
- 8 m2            2.58 
- 9 m2            3.12 
-10 m2            2.79 
-11 m3            7.22 
-12 m3            6.43 
-13 m3            7.12 
-14 m3            6.90 
-15 m3            7.07 </code></pre>
+ 1 m1            1.05 
+ 2 m1            1.23 
+ 3 m1            0.866
+ 4 m1            1.17 
+ 5 m1            1.06 
+ 6 m2            2.81 
+ 7 m2            3.37 
+ 8 m2            3.22 
+ 9 m2            3.20 
+10 m2            2.66 
+11 m3            7.07 
+12 m3            6.86 
+13 m3            7.28 
+14 m3            6.92 
+15 m3            7.20 </code></pre>
 </div>
 <div class="sourceCode cell-code" id="cb273"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb273-1"><a href="#cb273-1" aria-hidden="true" tabindex="-1"></a><span class="co"># note: we use map() from the purrr package (functional programming) </span></span>
 <span id="cb273-2"><a href="#cb273-2" aria-hidden="true" tabindex="-1"></a><span class="co"># to apply rowMeans to eah elements of data_matrix</span></span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
@@ -5890,6 +5883,48 @@ override using the `.groups` argument.</code></pre>
 <span id="cb278-31"><a href="#cb278-31" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(<span class="at">propF =</span> Female<span class="sc">*</span><span class="dv">100</span><span class="sc">/</span>(Female<span class="sc">+</span>Male))</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
 </div>
 </section>
+</section>
+<section id="sessioninfo" class="level1">
+<h1>sessionInfo</h1>
+<div class="cell">
+<div class="sourceCode cell-code" id="cb279"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb279-1"><a href="#cb279-1" aria-hidden="true" tabindex="-1"></a><span class="fu">sessionInfo</span>()</span></code><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="cell-output cell-output-stdout">
+<pre><code>R version 4.5.1 (2025-06-13)
+Platform: aarch64-apple-darwin20
+Running under: macOS Tahoe 26.0.1
+
+Matrix products: default
+BLAS:   /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRblas.0.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.5-arm64/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
+
+time zone: Europe/Brussels
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] lubridate_1.9.4 forcats_1.0.1   stringr_1.5.2   dplyr_1.1.4    
+ [5] purrr_1.1.0     readr_2.1.5     tidyr_1.3.1     tibble_3.3.0   
+ [9] ggplot2_4.0.0   tidyverse_2.0.0
+
+loaded via a namespace (and not attached):
+ [1] bit_4.6.0          gtable_0.3.6       jsonlite_2.0.0     crayon_1.5.3      
+ [5] compiler_4.5.1     tidyselect_1.2.1   parallel_4.5.1     scales_1.4.0      
+ [9] yaml_2.3.10        fastmap_1.2.0      R6_2.6.1           labeling_0.4.3    
+[13] generics_0.1.4     knitr_1.50         htmlwidgets_1.6.4  pillar_1.11.1     
+[17] RColorBrewer_1.1-3 tzdb_0.5.0         rlang_1.1.6        utf8_1.2.6        
+[21] stringi_1.8.7      xfun_0.53          S7_0.2.0           bit64_4.6.0-1     
+[25] timechange_0.3.0   cli_3.6.5          withr_3.0.2        magrittr_2.0.4    
+[29] digest_0.6.37      grid_4.5.1         vroom_1.6.6        rstudioapi_0.17.1 
+[33] hms_1.1.3          lifecycle_1.0.4    vctrs_0.6.5        writexl_1.5.4     
+[37] evaluate_1.0.5     glue_1.8.0         farver_2.1.2       rmarkdown_2.30    
+[41] tools_4.5.1        pkgconfig_2.0.3    htmltools_0.5.8.1 </code></pre>
+</div>
+</div>
 </section>
 
 </main>
