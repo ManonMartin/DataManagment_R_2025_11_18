@@ -16,6 +16,7 @@ execute:
   cache: refresh # true | refresh | false
 project:
   execute-dir: project
+embed-resources: true
 editor: 
   markdown: 
     wrap: 80
