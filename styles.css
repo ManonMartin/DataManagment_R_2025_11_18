@@ -1,0 +1,14 @@
+
+/* Inline code styling */
+code {
+  color: #007bff;
+  background-color: #f8f9fa; /* light grey */
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+/* Change background color of code chunks */
+div.sourceCode {
+  background-color: #f8f9fa; /* light grey */
+  padding: 10px;
+  border-radius: 5px;

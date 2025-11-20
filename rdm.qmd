@@ -1,0 +1,1811 @@
+---
+title: "Data management with R in Data Science"
+subtitle: "Introduction to the `tidyverse`"
+author: Manon Martin
+date: today
+format: 
+  html:
+    css: styles.css
+    code-fold: false
+    toc: true
+    toc-depth: 6
+    toc-location: left
+    theme: cosmo
+    embed-resources: true
+execute:
+  cache: refresh # true | refresh | false
+project:
+  execute-dir: project
+editor: 
+  markdown: 
+    wrap: 80
+# editor_options: 
+#   chunk_output_type: console
+editor_options: 
+  chunk_output_type: console
+---
+
+```{r}
+#| warning: false
+#| cache: false
+#| include: false
+
+rm(list=ls())
+
+library(tidyverse)
+```
+
+
+```{r}
+#| include: false
+#| eval: false
+#
+## process the raw data ==================
+
+# full_trains
+
+full_trains <- readr::read_csv("raw_data/full_trains.csv")
+
+full_trains |> select(c(year:total_num_trips, 
+                        avg_delay_all_arriving, 
+                        avg_delay_late_on_arrival,
+                        starts_with("delay_cause"), 
+                        num_range("num_greater_", 
+                                  c(15,30, 60),
+                                  suffix = "_min_late"), 
+                        num_of_canceled_trains,
+                        num_late_at_departure, 
+                        comment_delays_on_arrival))
+
+write_csv(full_trains, "data/full_trains.csv")
+
+# read scoobydoo data and change all variables in scoobydoo containing caught to logical
+
+scoobydoo <- readr::read_csv('raw_data/scoobydoo.csv',
+                             na = c("", NULL,"NA", "NULL"))
+
+# change all variables in scoobydoo containing caught to logical
+scoobydoo <- scoobydoo |> 
+  mutate(across(contains("caught"), ~ if_else(.x == "TRUE", TRUE, FALSE, missing = NA)))
+
+
+# in scoobydoo: only keep first monster name, monster gender, etc.
+scoobydoo <- scoobydoo |> 
+  mutate(monster_name = str_split(monster_name, ",") |> map_chr(1),
+         monster_gender = str_split(monster_gender, pattern = ",") |> 
+           map_chr(1),
+         monster_subtype = str_split(monster_subtype, pattern = ",") |> 
+           map_chr(1),
+         monster_species = str_split(monster_species, pattern = ",") |> 
+           map_chr(1),
+         monster_type = str_split(monster_type, pattern = ",") |> 
+           map_chr(1)
+         )
+
+scoobydoo <- scoobydoo |> 
+  select(c(series_name:imdb, monster_name:monster_type, 
+            monster_species, 
+            contains("caught"), monster_amount, 
+           culprit_name, culprit_gender, motive))
+
+write_csv(scoobydoo, "data/scoobydoo.csv")
+```
+
+
+# Notes
+
+## TODO
+
+
+-   estimer le temps pris par chaque partie + exercices
+-   ajouter tip, notes, etc. et rendre plus visuel le rmd
+-   ajouter des démos/recap exercices faciles
+
+
+# Outline
+
+- Principles of Tidy Data
+- Work Setup: Using Quarto and pipe operators
+- Import/export data with `readr` & `readxl`
+- Common String Operations with `stringr`
+- Data Transformation with `dplyr`:
+
+  + Manipulate rows (e.g., `filter`, `*_join`)
+  + Manipulate columns (e.g., `mutate`, `select`)
+  + Group and summarize data (`group_by`, `summarize`)
+  
+- Data Cleaning with `tidyr`: Function families such as `pivot_*` and `separate_*`
+
+# Introduction
+
+## What is the `tidyverse` and the principle of tidy data?
+
+The [Core `tidyverse`](http://tidyverse.org/) is a group of packages provide a
+dialect that greatly simplifies data importing, cleaning, processing, visualization
+and reproducible workflows in R.
+
+![The tidyverse components](figures/tidyverse_icons.png)
+
+Other packages than the Core `tidyverse` packages also follow the tidyverse
+philosophy and design such as `readxl` to read excel files, `broom`
+for converting statistical analysis objects into tidy tibbles, `tidymodels` for
+machine learning, etc.
+
+::: {.callout-note}
+## Why use the tidyverse?
+
+**Data cleaning and formatting** takes up to 80% of the time spent in the
+analysis — speeding up this step is the mission of this course.
+
+-   Consistent Grammar: all tidyverse packages have the same syntax and design
+    philosophy
+-   Better readability with pipe integration: The use of pipe operators (`%>%`,
+    `|>`) allows for chaining operations in a clear and sequential manner rather
+    than nested functions
+-   Contains powerful packages and functions for data wrangling
+-   Work with `tibbles`: modern data frames with better printing
+:::
+
+
+
+## What we will see and won't see
+
+**What we will see**
+
+The main functions of:
+
+-   `readr` for data import/export
+-   `stringr` for string manipulation
+-   `dplyr` for data manipulation (e.g. filtering, grouping, summarizing)
+-   `tidyr` for data tidying an reshaping
+
+
+**What we won't see** in detail because of time
+constraints but are also very important:
+
+-   Some functions from `dplyr`, `tidyr` and `stringr`
+-   `ggplot2`: for data visualization
+-   `forcats`: for factor manipulation
+-   `lubridate`: for date-time manipulation
+-   `purrr`: for functional programming
+
+
+## Main learning objectives
+
+- Use pipe operators
+- Be familiar with `tibbles`
+- Be familiar with `dplyr` main functions: rows and columns operations
+- Be able to join different tables (`dplyr`)
+- Transform data between long and wide data formats (`tidyr`)
+
+
+![Whole game: import, tidy, transform, and visualize data ; source: https://r4ds.hadley.nz/whole-game.html](figures/whole_game_Hadley.png)
+
+## Prerequisites
+
+### R/RMarkdown/Quarto
+
+-   You should have basic R knowledge
+-   R/RStudio installed on your machine (if working with it)
+-   Be familiar with RStudio and RMarkdown (rmd) or Quarto (qmd) documents:
+
+**RMarkdown/Quarto** are based on Markdown (lightweight markup language) and is extended with code chunks (here R, but could also be python, ...) that can be executed while editing the document or when rendering it. Code chunks in rmd/qmd are delimited by triple backticks (e.g. ````{r}` for R).
+
+RMarkdown/Quarto documents ensure better reproducibility and automation by
+combining narrative text and code.
+
+### Pipe operators
+
+Working with pipe operators: `%>%` (from the `magrittr` package) or `|>` (native
+pipe operator) allow to chain functions in a clear and sequential manner.
+
+```{r}
+#| eval: false
+
+# a glimpse at penguins
+glimpse(penguins)
+
+# similar to
+penguins |> glimpse()
+```
+
+### `package::function()`
+
+The use of the syntax `package::function()` will explicitly tell from which
+package the function is loaded to avoid potential conflicts.
+
+Example of conflicting functions:
+
+-   `select()` is exported from `dplyr`, but also from `biomaRt`,
+    `GenomicFeatures`, `MASS`, ...
+-   `rename()` is exported from `dplyr` and `plyr`
+
+```{r, eval=FALSE}
+# select
+dplyr::select()
+biomaRt::select()
+GenomicFeatures::select()
+
+# rename
+dplyr::rename()
+plyr::rename()
+```
+
+# Principles of tidy data
+
+**Definition of a tidy dataset**
+
+Tidy data is a standardized way to organize tabular data in a consistent data
+structure across packages.
+
+Having tidy data may need more upfront work but it enables long term benefits:
+
+-   Uniformity and consistent way to store and organize the data in R
+-   Apply tidy tools (`dplyr`, `tidyr`, `ggplot2`, etc.) on tidied data
+-   Natural way to work with vectors of values (Most built-in R functions work
+    with vectors)
+
+::: callout-tip
+## There are three interrelated rules that make a dataset tidy:
+
+-   Each variable is a column; each column is a variable.
+-   Each observation is a row; each row is an observation.
+-   Each value is a cell; each cell is a single value.
+:::
+
+
+![Tidy data ; source:
+https://r4ds.hadley.nz/data-tidy.html#fig-tidy-structure](figures/tidy-data.png)
+
+> **Observation**: A set of values that display the relationship between variables. To be an observation, values need to be measured under similar conditions, usually measured on the same observational unit at the same time.
+
+> **Variable**: A quantity, quality, or property that you can measure.
+
+> **Value**: The state of a variable that you observe when you measure it.
+
+## Example of a non tidy dataset
+
+![Example of a non tidy dataset](figures/non_tidy.png)
+
+## Examples of data formats
+
+Here is an example illustrating the difference between long and wide formats.
+
+**Long format**:
+
+```{r}
+#| echo: false
+
+fruit_long <- tibble(
+  fruit = rep(c("banana", "apple", "peach", "mango", "kiwi"), each = 3),
+  nutrient = rep(c("fiber", "Kcal", "vitaminC"), times = 5),
+  value = c(
+    2.6, 90, 8.7,    # banana
+    4.4, 75, 8.4,    # apple
+    1.5, 50, 6.6,    # peach
+    3.0, 60, 36.4,   # mango
+    2.1, 42, 92.7    # kiwi
+  )
+)
+
+fruit_long
+```
+
+
+**Wide format**:
+
+```{r}
+#| echo: false
+
+fruit_long |> 
+  pivot_wider(names_from = nutrient, 
+              values_from = value)
+```
+
+
+
+
+# Getting started
+
+- Download the training material and data from GitHub: \<...\>
+- Download the ZIP file of the repository
+- Unzip the file and store it in your working directory
+- Open a new `.Rproject` at the root of your working directory and store the
+    data in the `data` folder. This helps managing relative paths and keeps all
+    the files associated with a given project together in one directory.
+- Make sure you have `tidyverse` (and `readxl` and `writexl`) installed with a recent version (current:
+    2.0.0)
+- Load the packages
+
+```{r, eval=FALSE}
+install.packages("tidyverse")
+install.packages("readxl")
+install.packages("writexl")
+
+library(tidyverse)
+library(readxl)
+library(writexl)
+```
+
+# Import/export data - `readr`, `readxl` and `writexl`
+
+## Import data
+
+Data tables can be imported with the `read_*()` family of functions from
+different packages: `readr::read_delim()`, `readr::read_csv()`,
+`readxl::read_excel()`, ...
+
+### csv (comma separated values)
+
+```{r}
+# example of reading csv data from a string
+csv_data <- "
+fruit,fiber,Kcal
+banana,2.6,90
+apple,4.4,75
+peach,1.5,50"
+
+dat <- read_csv(csv_data, 
+                col_types = cols(fruit = col_character(), 
+                                 .default = col_number()))
+dat
+
+# example of reading csv data with missing values with formatting issues
+csv_data <- "
+fruit,fiber,Kcal
+banana,2.6,90
+,4.4,75
+NULL,1.5,na"
+
+dat <- read_csv(csv_data)
+dat
+
+# trying to read with previous read_csv command
+dat <- read_csv(
+  csv_data, 
+  col_types = cols(fruit = col_character(), .default = col_number())
+)
+problems(dat)
+
+# specifying the possible na values
+dat <- read_csv(
+  csv_data, 
+  col_types = cols(fruit = col_character(), .default = col_number()), 
+  na = c("NULL", NA, "", "na"))
+
+dat
+```
+
+### Data entry
+
+For a direct data entry, one can use `tibble()` (list-column) or `tribble()`
+(row-wise).
+
+#### `tibble`: each column is a vector of the same length
+
+```{r}
+# with tibble
+fruit_tibble <- tibble(
+  fruit = c("banana", "apple", "peach", "orange", "strawberry", "grape", "kiwi"),
+  fiber = c(2.6, 4.4, 1.5, 2.3, 2.0, 0.9, 2.1),   # grams per 100g
+  Kcal  = c(90, 75, 50, 62, 32, 69, 41),         # calories per 100g
+  vitamin_C = c(8.7, 8.4, 6.6, 53.2, 58.8, 10.8, 92.7) # mg per 100g
+)
+
+fruit_tibble
+```
+
+#### `tribble`: each row is an observation
+
+```{r}
+# with tribble (row-wise)
+fruit_tibble <- tribble(
+  ~fruit,        ~fiber, ~Kcal, ~vitamin_C,
+  "banana",       2.6,    90,    8.7,
+  "apple",        4.4,    75,    8.4,
+  "peach",        1.5,    50,    6.6,
+  "orange",       2.3,    62,    53.2,
+  "strawberry",   2.0,    32,    58.8,
+  "grape",        0.9,    69,    10.8,
+  "kiwi",         2.1,    41,    92.7
+)
+
+fruit_tibble
+```
+
+### Examples of other import functions for other formats
+
+-   `readr::read_delim()`: for delimited files with a custom delimiter
+-   `readxl::read_excel()` for Excel files
+-   `readr::read_table()`: for space-separated files
+-   `readr::read_file()`: reads a complete file into a single object, either a
+    character vector of length one, or a raw vector.
+-   `readr::read_rds()`: Read/write RDS files
+-   `data.table::fread()`: for fast reading of delimited files
+-   ...
+
+## Export data
+
+Data tables can be exported with the `write_*()` family of functions from
+different packages: `readr::write_delim()`, `readr::write_csv()`,
+`readr::write_excel_csv()`, `writexl::write_xlsx()`, ...
+
+```{r, eval=TRUE}
+# write to csv
+readr::write_csv(fruit_tibble, "data/fruit_tibble.csv")
+
+# write to excel
+writexl::write_xlsx(fruit_tibble, "data/fruit_tibble.xlsx")
+```
+
+## Import the demo data
+
+All the demo data originate from the
+[tidytuesday](https://github.com/rfordatascience/tidytuesday) initiative which
+started in 2018 and is a weekly social data project that aims to bring the R
+community together to explore and analyze interesting datasets.
+
+### Scooby Doo
+
+The data are from [tidytuesday
+2021-07-13](https://github.com/rfordatascience/tidytuesday/blob/main/data/2021/2021-07-13)
+and originate from
+[kaggle](https://www.kaggle.com/datasets/williamschooleman/scoobydoo-complete).
+It contains every Scooby-Doo episode and movie's various variables. For ease of use, only the variables used in the demo are kept here.
+
+```{r, eval=TRUE}
+path_scoobydoo <- 'data/scoobydoo.csv'
+
+scoobydoo <- readr::read_csv('data/scoobydoo.csv',
+                             na = c("", NULL,"NA", "NULL"))
+
+```
+
+Variables description:
+
+| variable         | class     | description                                                                 |
+|:-----------------|:----------|:---------------------------------------------------------------------------|
+| series_name      | character | Name of the series in which the episode takes place or movie classification |
+| network          | character | Network the TV series takes place in                                       |
+| season           | character | Season of TV Series                                                        |
+| title            | character | Title of Episode/Movie                                                     |
+| imdb             | character | Score on IMDB (NULL if recently aired)                                     |
+| monster_name     | character | Name of monster                                                            |
+| monster_gender   | character | Binary monster gender                                                      |
+| monster_type     | character | Monster type                                                               |
+| caught_fred      | character | Caught by Fred                                                             |
+| caught_daphnie   | character | Caught by Daphnie                                                          |
+| caught_velma     | character | Caught by Velma                                                            |
+| caught_shaggy    | character | Caught by Shaggy                                                           |
+| caught_scooby    | character | Caught by Scooby                                                           |
+| caught_other     | logical   | Caught by other                                                            |
+| caught_not       | logical   | Not caught                                                                 |
+| monster_amount   | double    | Monster amount                                                             |
+| culprit_name     | character | Culprit name                                                               |
+| culprit_gender   | character | Culprit binary gender                                                      |
+| motive           | character | Motive                                                                     |
+
+### French Trains stat
+
+The data are from [tidytuesday
+2019-02-26](https://github.com/rfordatascience/tidytuesday/tree/main/data/2019/2019-02-26)
+and originate from the SNCF open data portal. For ease of use, only the variables used in the demo are kept here.
+
+```{r, eval=TRUE}
+path_trains <- "data/full_trains.csv"
+
+full_trains <- readr::read_csv(path_trains,
+                             na = c("", NULL, "NA", "NULL"))
+```
+
+Columns description:
+
+| variable                               | class            | description                                                   |
+|:---------------------------------------|:-----------------|:-------------------------------------------------------------|
+| year                                   | integer/date     | Year of Observation                                          |
+| month                                  | double/date      | Month of Observation                                         |
+| service                                | factor           | Type of train service (National, International, NA)          |
+| departure_station                      | character        | Departure Station (name)                                     |
+| arrival_station                        | character        | Arrival Station (name)                                       |
+| journey_time_avg                       | double           | Average Journey time (minutes)                               |
+| total_num_trips                        | double           | Total number of trains in the time period                    |
+| num_of_canceled_trains                 | double           | Number of canceled trains                                    |
+| comment_cancellations                  | character        | Comment for Cancellations                                    |
+| num_late_at_departure                  | double           | Number of trains that were late at departure                 |
+| avg_delay_late_at_departure            | double           | The average delay (minutes) for trains late at departure     |
+| avg_delay_all_departing                | double           | The average delay (minutes) for all departing trains         |
+| comment_delays_at_departure            | character        | Comment for trains delayed at departure                      |
+| num_arriving_late                      | double           | Number of trains arriving late                               |
+| avg_delay_late_on_arrival              | double           | Average delay (minutes) for trains that were late on arrival |
+| avg_delay_all_arriving                 | double           | Average delay (minutes) for all arriving trains              |
+| comment_delays_on_arrival              | character        | Comment for delays on arrival                                |
+| delay_cause_external_cause             | double           | Cause for delay (%) - External Cause                         |
+| delay_cause_rail_infrastructure        | double           | Cause for delay (%) - Rail infrastructure                    |
+| delay_cause_traffic_management         | double           | Cause for delay (%) - Traffic management                     |
+| delay_cause_rolling_stock              | double           | Cause for delay (%) - Rolling stock                          |
+| delay_cause_station_management         | double           | Cause for delay (%) - Station management                     |
+| delay_cause_travelers                  | double           | Cause for delay (%) - Travelers                               |
+| num_greater_15_min_late                | double           | Number of trains greater than 15 min late                    |
+| avg_delay_late_greater_15_min          | double           | Average delay of trains that were late more than 15 min      |
+| num_greater_30_min_late                | double           | Number of trains greater than 30 min late                    |
+
+
+## `tibble`  *versus*  `data.frame` formats
+
+When working with tibbles, the tidy data does not use rownames, that store a
+variable outside of the columns. To keep the rownames, you first need to move
+them into a new column with `rownames_to_column()`.
+
+```{r}
+# a tibble with no rownames
+fruit_tibble
+
+# a data.frame where we extract the rownames with 
+# rownames_to_column() to create a tibble
+fruit_df <- data.frame(fiber = c(2.6, 4.4, 1.5, 2.3, 2.0, 0.9, 2.1),   
+  Kcal  = c(90, 75, 50, 62, 32, 69, 41), 
+  vitamin_C = c(8.7, 8.4, 6.6, 53.2, 58.8, 10.8, 92.7), 
+  row.names = c("banana", "apple", "peach", "orange", "strawberry", "grape", "kiwi") 
+)
+
+fruit_df
+
+fruit_df |> 
+  rownames_to_column("fruit")
+```
+
+One of the most interesting features of tibbles is their ability to store
+hierarchical data structures through list embeddings. Unlike base data frames,
+where each column must contain atomic vectors (e.g., numeric, character),
+tibbles allow columns to contain lists. These are called *list-columns*.
+
+We discuss this feature in the `tidyr` section. Here is an example of creating a
+tibble with a list-column.
+
+```{r}
+fruit_tibble <- tibble(
+  fruit = c("banana", "apple", "date"),
+  fiber = c(2.6, 4.4, 6.7),
+  kcal = c(90, 75, 282),
+  characteristics = list(
+    c("sweet", "creamy", "yellow"),
+    c("sweet", "crisp", "red"),
+    c("rich", "caramel-like", "brown")
+  )
+)
+
+fruit_tibble 
+```
+
+
+# `stringr` - String manipulation
+
+A **string** is a sequence of characters enclosed in quotation marks.
+
+```{r}
+example <- "this is a string"
+```
+
+`stringr` is designed to make pattern matching and string manipulation simple, consistent, and intuitive. It provides a set of functions that work seamlessly with character data.
+
+
+## The `str_*()` functions
+
+The functions in `stringr` all start with the prefix `str_`.
+
+The key functions are meant for different tasks:
+
+- Pattern Matching: `str_detect()`, `str_subset()`, `str_match()`
+- String Modification: `str_replace()`, `str_remove()`
+- Splitting and Joining: `str_split()`, `str_c()`
+- Length and Position: `str_length()`, `str_sub()`
+- Formatting Text: `str_pad()`, `str_wrap()`
+- Count number of matches: `str_count()`
+
+### Pattern matching
+
+```{r}
+fruit <- c("apple", "banana", "cherry")
+
+# Pattern matching
+str_detect(fruit, pattern = "a")      # Detect if 'a' is present
+str_subset(fruit, pattern = "a")      # Subset strings containing 'a'
+str_match(fruit, pattern = "a")       # Extract first match of 'a'
+```
+
+When you want to check how a pattern matches within strings, you can use the
+`str_view()` function from the `stringr` package. This function provides a
+visual representation of the matches.
+
+```{r}
+str_view(fruit, pattern = "a")  # Visualize matches for 'a'
+```
+
+### Other string operations
+
+```{r}
+# String modification
+str_replace(fruit, "a", "@") # Replace first 'a' with '@'
+str_remove(fruit, "a")      # Remove first 'a'
+str_remove_all(fruit, "a")      # Remove all 'a'
+
+# Length and position
+str_length(fruit)            # Get length of each string
+str_sub(fruit, 1, 3)        # Extract substring from position 1 to 3
+
+# Splitting and joining
+fruits <- c("apples and oranges and pears and bananas",
+            "pineapples and mangos and guavas")
+
+str_split(fruits, " and ")            # Split strings at ' and '
+str_c(fruits, collapse = "; ")
+
+# Formatting Text
+fruit <- c("apples and oranges and pears and bananas")
+
+str_pad(fruit, width = 70, side = "both", pad = "-") # Pad strings to width 10
+str_wrap(fruit, width = 12) |> cat() # Wrap text to width 20
+
+# Count number of matches:
+str_count(fruit, "r") # Count occurrences of 'and'
+```
+
+## Regular expressions
+
+Regular expressions (regex) are a concise language for describing patterns in
+strings. This is a powerful tool for pattern matching and text manipulation.
+They allow you to define complex search patterns using special characters and
+syntax.
+
+Inside `str_*()` functions, regular expression are specified with the `regex()`
+function in the pattern argument.
+
+Main regular expression patterns:
+
+| Pattern  | Meaning                               | Example Match                   |
+|----------|---------------------------------------|---------------------------------|
+| `.`      | Any single character                  | `a.c` → matches `abc`           |
+| `\\d`    | Digit (0–9)                           | `\\d+` → `123`                  |
+| `\\w`    | Word character (letters, digits, `_`) | `\\w+` → `hello123`             |
+| `\\s`    | Whitespace (space, tab, newline)      | `\\s+` → spaces                 |
+| `^`      | Start of string                       | `^apple` → `apple pie`          |
+| `$`      | End of string                         | `pie$` → `apple pie`            |
+| `[abc]`  | Any of a, b, or c                     | `b[aeiou]t` → `bat`, `bet`      |
+| `[^abc]` | Not a, b, or c                        | `[^0-9]` → non-digit            |
+| `*`      | Zero or more occurrences              | `a*` → `aaa` or empty           |
+| `+`      | One or more occurrences               | `a+` → `aaa`                    |
+| `?`      | Zero or one occurrence                | `colou?r` → `color` or `colour` |
+| `{n}`    | Exactly n occurrences                 | `\\d{3}` → `123`                |
+| `{n,}`   | n or more occurrences                 | `a{2,}` → `aa`, `aaa`           |
+| `{n,m}`  | Between n and m occurrences           | `\\d{2,4}` → `12`, `1234`       |
+| `|`      | OR operator                           | `cat|dog` → `cat` or `dog`      |
+| `()`     | Grouping                              | `(ab)+` → `abab`                |
+
+
+```{r}
+# Examples of regex with stringr
+fruit <- c("apple", "banana", "cherry", "apricot", "blueberry")
+
+# Matches 'ap' in all words
+str_detect(fruit, "ap")        
+
+# words starting with 'd'
+str_view(fruit, pattern = regex("^b"))  # Visualize words starting with 'd'
+str_detect(fruit, regex("^b"))        # Matches words starting with 'd'
+
+# words ending with 'y'
+str_view(fruit, pattern = regex("y$"))  # Visualize words ending with 'y'
+str_detect(fruit, regex("y$"))        # Matches words ending with 'y'
+
+# words containing 'b' or 'r'
+str_view(fruit, pattern = regex("b|r"))  # Visualize words containing 'b' or 'r'
+str_detect(fruit, regex("b|r"))       # Matches words containing 'b' or '
+```
+
+[regexplain](https://www.garrickadenbuie.com/project/regexplain/) is an addinn for RStudio that helps to understand regular expressions by providing explanations for each part of the
+regex pattern.
+
+
+## Recap and exercices
+
+### Recap
+
+- Definition of a string
+- `str_*()` functions for string manipulation
+  - Pattern matching with `str_detect()`, `str_subset()`, `str_match()`
+  - String modification with `str_replace()`, `str_remove()`
+  - Splitting and joining strings with `str_split()`, `str_c()`
+  - Length and position with `str_length()`, `str_sub()`
+- Use of regular expressions with `regex()` for advanced pattern matching
+
+
+### Exercises
+ 
+```{r}
+# compute the length of scoobydoo episode titles
+
+
+# create a binary vector to detect if monster_species contains "Human"
+
+
+# extract the first 10 elements of scoobydoo episode titles
+
+
+# split the culprit name with ,
+
+
+# count the number of culprits in scoobydoo based on the number of culprit_names
+
+
+# create a binary vector to detect if monster_species contains "Ghost" or Zombie (use regex)
+
+
+```
+
+
+
+
+```{r, include=FALSE}
+# solutions
+
+# compute the length of scoobydoo episode titles
+str_length(scoobydoo$title) 
+
+# create a binary vector to detect if monster_species contains "Human"
+str_detect(scoobydoo$monster_species, "Human")
+
+# extract the first 10 elements of scoobydoo episode titles
+str_sub(scoobydoo$title, 1, 10)
+
+# split the culprit name with ,
+str_split(scoobydoo$culprit_name, pattern = ",")
+
+# count the number of culprits in scoobydoo based on the number of culprit_names
+str_count(scoobydoo$culprit_name, ",") + 1
+
+# create a binary vector to detect if monster_species contains "Ghost" or Zombie (use regex)
+str_detect(scoobydoo$monster_name, "Ghost|Zombie")
+
+```
+
+
+
+# `dplyr` - Data wrangling
+
+## Introduction
+
+`dplyr` is a grammar of data manipulation, providing a consistent set of verbs that help you solve the most common data manipulation challenges. It aims to dissect the data manipulation into easy and readable steps with practical functions. With `tidyr`, it replaces the outdated `reshape`, `reshape2` and `plyr` packages.
+
+### Main verbs in `dplyr`
+
+Examples of row and column operations
+
+![Examples of row and column operations, grouping and
+summarizing; source: https://perso.ens-lyon.fr/lise.vaudor/dplyr/](figures/dplyr_schema.png)
+
+
+- Row operations: works on the observations
+    - `filter()`: filter rows based on conditions
+    - `slice()`: select rows by position
+    - `arrange()`: reorder rows
+    - `distinct()`: remove duplicate rows
+    
+- Column operations: works on the variables
+    - `select()`: select columns by name
+    - `rename()`: rename columns
+    - `mutate()`: create or transform columns
+    - `transmute()`: create new columns, dropping existing ones
+    
+- Grouping and summarizing: works on grouped data
+    - `group_by()`: group data by one or more variables
+    - `summarize()`: summarize data within groups
+    
+- Joins: combine datasets based on common keys
+    - `inner_join()`, `left_join()`, `right_join()`, `full_join()`: merge datasets based on common keys
+    - `bind_rows()`, `bind_cols()`: combine datasets by rows or columns
+
+### General
+
+Some particularities of `dplyr`:
+
+#### Tidy evaluation
+
+`dplyr` uses tidy evaluation, allowing you to refer to columns directly by their names without quotes. 
+    
+#### Lifecycle stages
+
+The package is actively evolving, with frequent updates that may occasionally introduce breaking changes. However, similar to other tidyverse packages, each function is assigned a clearly defined lifecycle stage, ensuring transparency about its stability and future (see the [lifecycle](https://lifecycle.r-lib.org/articles/stages.html) package).
+
+```{r}
+# Example of lifecycle stages
+lifecycle::pkg_lifecycle_statuses("dplyr") |> 
+  group_by(lifecycle) |> 
+  slice_head(n = 2)
+
+# Example of a deprecated function: 
+# will be removed in the future
+dplyr::funs("mean", mean(., na.rm = TRUE))
+
+# Example of a superseded function: 
+# Superseded functions are still valid and will not be deprecated but alternative solutions are recommended
+# They do not print a warning when used
+scoobydoo %>% dplyr::filter_all(all_vars(!is.na(.)))
+```
+
+
+#### Common to all dplyr verbs:
+
+The first argument is always a data frame or tibble. The subsequent arguments
+typically describe which columns to operate on using the variable names (without
+quotes). 
+The output is always a new data frame.
+
+By default, argument `.data` refers to a tibble (or data.frame) and argument
+`...` refers to a *tidyselect* expression.
+
+Verbs are combined with the pipe (`|>`) operators.
+
+```{r, eval=FALSE}
+# example
+full_trains |> 
+  filter(service == "National") |> 
+  select(year, month, departure_station, arrival_station) |> 
+  group_by(departure_station) |> 
+  summarize(avg_delay = mean(avg_delay_all_arriving, na.rm = TRUE))
+
+
+# equivalent to:
+summarize(
+  group_by(
+    select(
+      filter(full_trains, service == "National"),
+      year, month, departure_station, arrival_station
+    ),
+    departure_station
+  ),
+  avg_delay = mean(avg_delay_all_arriving, na.rm = TRUE)
+)
+
+```
+
+Two supplementary advantages of pipes is that:
+
+- Intermediate results do not need to be stored in temporary variables
+- Each step can be set to a comment line (#) to remove it temporary
+
+```{r, eval=FALSE}
+full_trains |> 
+  # filter(service == "National") |> 
+  select(year, month, departure_station, arrival_station) |> 
+  group_by(departure_station) |> 
+  summarize(avg_delay = mean(avg_delay_all_arriving, na.rm = TRUE))
+
+```
+
+#### Other packages built on top of `tidyverse`
+
+Other specialized packages are directly inspired from the tidyverse way of data
+manipulation:
+
+-   `tidymodels`: The tidy modeling "verse" is a collection of packages for
+    modeling and statistical analysis that share the underlying design
+    philosophy, grammar, and data structures of the tidyverse.
+-   `tidySummarizedExperiment`: The tidySummarizedExperiment package provides a
+    set of tools for creating and manipulating tidy data representations of
+    SummarizedExperiment objects. SummarizedExperiment is a widely used data
+    structure in bioinformatics for storing high-throughput genomic data, such
+    as gene expression or DNA sequencing data. 
+-   other bioinformatics packages: `tidySingleCellExperiment`, `tidybulk`, ...
+
+
+## Inspect tibbles (and data.frames)
+
+Column-wise description with `glimpse()`, similar to the `utils::str()`
+function.
+
+```{r}
+full_trains |> glimpse() 
+
+scoobydoo |> glimpse()
+```
+
+## Variable (column) operations
+
+### Select columns
+
+Columns are selected and reordered by name with the `select(.data, ...)` function where `.data` is a tibble or data.frame and `...` is a `tidy-select` expression.
+
+Here we do not select by index but by name to ensure reproducibility.
+
+```{r}
+dplyr::select(full_trains, departure_station, arrival_station) 
+
+# same as:
+full_trains |> dplyr::select(departure_station, arrival_station)
+```
+
+#### `tidy-select`
+
+
+::: {.callout-tip}
+## `tidy-select`
+
+`tidy-select` expressions are functions to select columns from a set of strings. it creates selecting verbs that are consistent with other tidyverse packages. There are **operators** and **helpers** to facilitate the selection of columns.
+:::
+
+
+
+You can use the following **operators** in `tidyselect` expressions:
+
+- `:` for selecting a range of consecutive variables
+- `!` for taking the complement of a set of variables
+- `&` and `|` for selecting the intersection or the union of two sets of variables
+- `c()` for combining selections
+
+```{r}
+# select with operators
+scoobydoo |> dplyr::select(c(season, monster_species:monster_amount))
+
+scoobydoo |> dplyr::select(c(monster_species:monster_amount, season))
+```
+
+The output column's order depends on the order in the `tidy-select` expression.
+
+
+Selection **helpers** are functions that match variable names based on specific patterns. Here are some commonly used ones:
+
+- `contains()`: Contains a literal string 
+- `starts_with()`: Starts with an exact prefix 
+- `ends_with()`: Ends with an exact suffix 
+- `matches()`: Matches a regular expression 
+- `num_range()`: Matches a numerical range like x01, x02, x03
+- `everything()`: Selects all variable 
+- `last_col()`: Selects the last variable
+
+Selection with a character vector of column names: 
+
+- `any_of()`: Allows missing variables
+- `all_of()`: Does not allow missing variables
+
+Note: use of select with an argument's function (`vars`): `select(df, {{ vars }})`
+
+
+```{r, error=TRUE}
+# select with selection helpers
+scoobydoo |> dplyr::select(contains("monster"))
+scoobydoo |> dplyr::select(ends_with("_name"))
+scoobydoo |> dplyr::select(matches("monster(.*)type"))
+scoobydoo |> dplyr::select(any_of(c("culprit_name", "motive"))) 
+scoobydoo |> dplyr::select(any_of(c("culprit_name", "motivation"))) # allow missing variables
+scoobydoo |> dplyr::select(all_of(c("culprit_name", "motive"))) 
+scoobydoo |> dplyr::select(all_of(c("culprit_name", "motivation"))) # does not allow missing variables
+
+full_trains |> dplyr::select(starts_with("delay_cause"))
+full_trains |> dplyr::select(num_range("num_greater_", 
+                                       c(15,30, 60),
+                                       suffix = "_min_late"))
+full_trains |> dplyr::select(everything())
+full_trains |> dplyr::select(last_col())
+```
+
+
+```{r}
+# with operators and selection helpers
+full_trains |> dplyr::select(c(journey_time_avg, starts_with("delay_cause")))
+
+scoobydoo |> dplyr::select(contains("culprit") & ! contains("gender"))
+```
+
+
+### Change column order
+
+Change column order with `relocate(.data, ..., .before = NULL, .after = NULL)`. `.before` or `.after` indicate the destination of columns selected.
+
+```{r}
+scoobydoo |> 
+  select(series_name:imdb) |> 
+  relocate(imdb, .before = series_name)
+```
+
+Note that here, `select()` and `relocate()` are combined sequentially with the pipe operator. 
+
+### Add columns
+
+`mutate(.data, ...)` is used to create, modify, and delete columns. Multiple columns can be created with one mutate statement and the new columns are directly
+available. Note that the newly created columns can overwrite existing columns if they have the same name. Arguments `.after` and `.before` will control where the new columns should appear.
+
+```{r}
+# add new columns: number of late or canceled departures and their proportion
+full_trains |> 
+  mutate(num_late_canceled_departure = num_of_canceled_trains + num_late_at_departure,
+         prop_late_canceled_departure = num_late_canceled_departure*100/total_num_trips, 
+         .after = arrival_station)
+
+# add new column: number of monsters in each episode
+
+scoobydoo |> 
+  mutate(num_monsters = (str_count(monster_name, ",") + 1), .after = imdb) |> 
+  arrange(desc(num_monsters))
+```
+
+You can use *vectorized functions* to operate on entire vectors: they take vectors as input and return vectors of the same length as output. Common examples include:
+
+- `if_else()`: Handles binary conditions
+- `case_when()`: A more general approach for conditional transformations. It evaluates conditions sequentially using logical expressions
+- `case_match()`: A vectorized alternative to switch(). It matches values against specified cases and is often used to recode factors (it supersedes `dplyr::recode()`)
+
+```{r}
+# is there multiple culprits in scoobydoo?
+scoobydoo |> 
+  mutate(multiple_culprits = if_else(str_detect(culprit_name, ","),TRUE, FALSE), 
+         .after = imdb)
+  
+# use case_when to categorize the imdb score
+scoobydoo |> 
+  mutate(imdb_category = case_when(
+    imdb < 3 ~ "Very Poor",
+    imdb < 5 ~ "Poor",
+    imdb < 7 ~ "Average",
+    imdb < 8 ~ "Good",
+    imdb < 9 ~ "Very Good",
+    imdb <= 10 ~ "Excellent",
+    .default = "missing rating"
+  ), .after = imdb)
+
+  
+
+table(scoobydoo$motive) |> sort()
+scoobydoo |> mutate(categ_motive = case_match(motive,
+          c("Theft","Trespassing", "Counterfeit", 
+            "Bully", "Extortion", "Abduction", "Smuggling") ~ "Crime",
+          .default = motive
+            ), .after = imdb) 
+
+```
+
+
+If you want to apply a function across multiple columns, you can use the `across(.cols, .fns, ...)` function where `.fns` are the functions to apply to each of the selected columns. It will apply the same transformation to multiple columns. This function can be used with with `mutate()` and `summarize()`.
+
+
+```{r}
+# overwrite avg times from minutes to seconds
+full_trains |> 
+  mutate(across(contains("avg"), ~ .x * 60))
+
+
+# Equivalent to but work with a character string as column names
+col_sel <- c("journey_time_avg", 
+             "avg_delay_late_on_arrival")
+full_trains |> 
+  mutate(across(all_of(col_sel), ~ .x * 60))
+
+
+# to specify new columns and not overwrite
+full_trains |> 
+  mutate(across(all_of(col_sel), ~ .x*60, 
+                .names = "{.col}_sec"))
+
+```
+
+### Rename column names
+
+Columns can be renamed with `rename()` (for individual variables) and `rename_with()` functions. `rename()` works on individual variables and `rename_with()` renames columns using a function.
+
+
+Tip: Help with the syntax: the symbol `=` stands for "was": `rename(data, new_name = old_name)`
+
+```{r}
+# mean_journey_time was journey_time_avg
+# total_trips was total_num_trips
+full_trains |> 
+  dplyr::select(year:total_num_trips) |> 
+  dplyr::rename(mean_journey_time = journey_time_avg, 
+                total_trips = total_num_trips)
+  
+full_trains |> 
+  dplyr::rename_with(toupper, year:arrival_station)
+
+full_trains |> 
+  dplyr::rename_with(~ str_replace(string = .x, 
+                                   pattern = "avg", 
+                                   replacement = "mean"))
+```
+
+## Case (row) operations
+
+### Filter rows
+
+`filter()` filters rows based on conditions.
+
+```{r}
+# one condition
+full_trains |> 
+  filter(departure_station == "FRANCFORT")
+
+# multiple conditions
+full_trains |> 
+  filter(departure_station == "FRANCFORT" & 
+           str_detect(arrival_station, "PARIS") & journey_time_avg > 100)
+```
+
+The *helper* functions are:
+
+-   `==`, `>`, `>=`, etc.
+-   `&`, `|`, `!`, `xor()`
+-   `is.na()`
+-   `between()`, `near()`
+
+```{r}
+# illustration of helper functions with ! and is.na
+full_trains |> 
+  select(c(year:arrival_station, comment_delays_on_arrival)) |> 
+  filter(!is.na(comment_delays_on_arrival))
+
+scoobydoo |> filter(between(imdb,8,9))
+```
+
+`if_any(.cols, .fns, ...)` and `if_all(.cols, .fns, ...)``: apply functions across multiple columns
+
+- `if_any()`: Returns TRUE if at least one of the selected columns meets the condition
+- `if_all()`: Returns TRUE only if every selected column meets the condition
+
+
+```{r}
+# Find rows where ANY of fiber and Kcal columns are missing in fruit_tibble
+
+fruit_tibble <- tibble(
+  fruit = c("banana", "apple", "peach", "orange", "strawberry", "grape", "kiwi"),
+  fiber = c(2.6, NA, 1.5, NA, 2.0, 0.9, NA),   # grams per 100g
+  Kcal  = c(90, 75, 50, NA, 32, 69, NA),         # calories per 100g
+  vitamin_C = c(8.7, 8.4, 6.6, 53.2, 58.8, 10.8, NA) # mg per 100g
+)
+
+fruit_tibble
+
+fruit_tibble |> 
+  filter(if_any(c(fiber, Kcal), is.na)) 
+
+fruit_tibble |> 
+  filter(!if_any(c(fiber, Kcal), is.na)) 
+
+
+# Find rows where BOTH fiber and Kcal are missing
+
+fruit_tibble |> 
+  filter(if_all(c(fiber, Kcal), is.na)) 
+
+fruit_tibble |> 
+  filter(!if_all(c(fiber, Kcal), is.na)) 
+
+```
+
+### Sort rows based on column values
+
+`arrange()` orders rows using column values. The `desc()` function will sort in descending order.
+
+```{r}
+# arrange by the num_of_canceled_trains
+full_trains |> 
+  select(c(year:arrival_station, 
+           num_of_canceled_trains)) |> 
+  arrange(num_of_canceled_trains)
+
+# use of desc()
+full_trains |> 
+  select(c(year:arrival_station, 
+           num_of_canceled_trains)) |> 
+  arrange(desc(num_of_canceled_trains))
+
+# arrange by both num_of_canceled_trains and total_num_trips
+full_trains |> 
+  select(c(year:arrival_station, 
+           num_of_canceled_trains, total_num_trips)) |> 
+  arrange(desc(num_of_canceled_trains), total_num_trips)
+```
+
+### Keep distinct rows
+
+`distinct()` removes duplicated rows.
+
+```{r}
+scoobydoo |> 
+  select(season, motive) |> 
+  distinct() |> 
+  arrange(motive, season)
+```
+
+### Select top (or bottom) n rows
+
+`slice()` and `slice_*()` functions are used to select rows by their location.
+
+
+```{r}
+# slice takes the first row
+full_trains |> slice(1)
+# slice_head: same as slice
+full_trains |> slice_head(n = 1)
+
+# slice_tail
+full_trains |> slice_tail(n = 3)
+
+# slice_max
+full_trains |> 
+  slice_max(num_of_canceled_trains, n = 5)
+
+```
+
+
+## Recap and exercices on rows and columns operations
+
+### Recap
+
+`glimpse()` to get an overview of each column’s content 
+
+Column operations:
+
+- `select()` to pick and/or omit columns helper functions 
+- `relocate()` re-arrange columns order 
+- `mutate()` Add columns
+- `rename()` Rename column names
+
+Row operations:
+
+- `filter()` to subset AND/OR conditions (,, \|) 
+- `arrange()` to sort combine with desc() to reverse the sorting ...
+- `distinct()` Keep distinct rows
+- `slice()` Select top (or bottom) n rows
+
+### Exercises
+
+```{r}
+# In the train dataset, select the following variables: year to departure_station, journey_time_avg, variables starting with "comment" and order them based on the num_late_at_departure (descending order)
+
+full_trains |> 
+  select(c(year:departure_station), 
+         journey_time_avg, 
+         starts_with("comment")) |>
+  arrange(desc(num_late_at_departure))
+
+
+# In the train dataset, add a variable that combines departure_station and arrival_station and place it before departure_station
+
+full_trains |> 
+  mutate(all_stations = paste0(departure_station," > ",arrival_station), 
+         .before = departure_station)
+
+
+# to reduce name length, select specific columns in full_trains containing avg_delay_ and rename them by replacing avg_delay_ by avDel_ using rename_with() 
+full_trains |> 
+  select(c(year:arrival_station, contains("avg_delay_"))) |> 
+  rename_with(.fn = ~ str_replace(string = .x, 
+                                pattern = "avg_delay_", replacement = "avDel_"),.cols = contains("avg_delay_"))
+
+
+# in scoobydoo, select the top 5 of imdb scores
+scoobydoo |> slice_max(imdb, n = 5)
+
+# in scoobydoo, select the best episode by season based on the imdb scores
+scoobydoo |> 
+  group_by(season) |> 
+  slice_max(imdb, n = 1)
+```
+
+## Grouping and summarizing
+
+Grouping and summarizing will organize your data into categories and then calculate summary statistics for each category. 
+
+`group_by()` is a row operation and will group the data according to grouping variable(s).
+
+```{r}
+# example of group_by() with slice
+full_trains |> 
+  slice_max(num_of_canceled_trains, n = 5)
+
+full_trains |> 
+  group_by(departure_station) |> 
+  slice_max(num_of_canceled_trains, n = 5)
+```
+
+`summarise()` (or `summarize()`) is used to compute summary statistics (for each group if `group_by()` is used).
+
+```{r}
+# summarize imdb
+scoobydoo |> 
+  summarize(
+    mean_imdb = mean(imdb, na.rm = TRUE),
+    n_episodes = n()) 
+
+# summarize imdb by monster_type
+scoobydoo |>  
+  group_by(monster_type) |> 
+  summarize(
+    mean_imdb = mean(imdb, na.rm = TRUE),
+    n_episodes = n()) |> 
+  arrange(desc(mean_imdb))
+
+
+# group by both season and monster_type
+scoobydoo |>  
+  group_by(season, monster_type) |> 
+  summarize(
+    mean_imdb = mean(imdb, na.rm = TRUE),
+    n_episodes = n()) |> 
+  arrange(desc(mean_imdb))
+
+
+# trains arriving to PARIS LYON: mean journey time and total trips by departure station
+full_trains %>% 
+  filter(arrival_station == "PARIS LYON") |>  
+  group_by(departure_station) |> 
+  summarize(
+    mean_journey_time = mean(journey_time_avg, na.rm = TRUE),
+    total_trips = sum(total_num_trips, na.rm = TRUE)) |> 
+  arrange((mean_journey_time))
+
+
+```
+
+## Combine (join) tables
+
+Combining (joining) tables in R means merging two data frames based on common variables (keys).
+
+Several joins are possible with `dplyr`:
+
+- `inner_join()`: Return rows with keys in both x and y.
+- `left_join()`: Return all rows from x, and all columns from x and y.
+- `right_join()`: Return all rows from y, and all columns from x and y.
+- `full_join()`: Return all rows and all columns from both x and y.
+- `semi_join()`: Return rows of x that have a match in y.
+- `anti_join()`: Return rows of x that do not have a match in y.
+- `setdiff()`: Rows that appear in x but not y. Useful to see what will NOT be joined
+
+Illustration of join operations:
+![joins](figures/joins.png)
+Source: https://statisticsglobe.com/r-dplyr-join-inner-left-right-full-semi-anti
+
+
+
+
+```{r}
+# dummy example with joins with fruit data
+# we have two datasets to be merged, 
+# df1 contains fiber, Kcal and vitamin_C values
+# df2 contains taste values
+
+df1 <- tibble(
+  fruit = c("banana", "apple", "peach", "orange", "strawberry", "grape", "kiwi"),
+  fiber = c(2.6, 4.4, 1.5, 2.3, 2.0, 0.9, 2.1),   # grams per 100g
+  Kcal  = c(90, 75, 50, 62, 32, 69, 41),         # calories per 100g
+  vitamin_C = c(8.7, 8.4, 6.6, 53.2, 58.8, 10.8, 92.7) # mg per 100g
+)
+
+df2 <- tibble(
+  fruit = c("banana", "apple", "peach", "orange", "grape", "kiwi", "date"),
+  taste = c("sweet and creamy", 
+            "sweet and crisp", 
+            "juicy and fragrant",
+            "citrusy and refreshing", 
+            "bursting with sweetness", 
+            "tart and vibrant",
+            "rich caramel-like sweetness")) 
+
+# setdiff: rows that appear in df1 but not in df2 
+setdiff(df1$fruit, df2$fruit)
+
+# setdiff: rows that appear in df2 but not in df1
+setdiff(df2$fruit, df1$fruit)
+
+# full join: keep all rows from both tables
+full_join(df1, df2, by = "fruit")
+
+# left join: keep all rows from the left table (df1)
+left_join(df1, df2, by = "fruit")
+
+# right join: keep all rows from the right table (df2)
+right_join(df1, df2, by = "fruit")
+
+# inner join: keep only rows with keys in both tables
+inner_join(df1, df2, by = "fruit")
+
+# semi join: keep rows from df1 that have a match in df2
+semi_join(df1, df2, by = "fruit")
+
+# semi join: keep rows from df2 that have a match in df1
+semi_join(df2, df1, by = "fruit")
+
+# anti join: keep rows from df1 that do not have a match in df2
+anti_join(df1, df2, by = "fruit")
+
+# anti join: keep rows from df2 that do not have a match in df1
+anti_join(df2, df1, by = "fruit")
+```
+
+
+```{r}
+# we create a join exercice with scoobydo by splitting the dataset in two
+scoobydoo1 <- scoobydoo |> 
+  select(season, title, imdb, monster_name, monster_species)
+
+scoobydoo2 <- scoobydoo |> 
+  select(season, title, imdb, culprit_name, motive)
+
+# merge scoobydoo1 and scoobydoo2 with an inner join  
+inner_join(scoobydoo1, scoobydoo2, by = c("season", "title", "imdb"))
+
+# only keep season 2 in scoobydoo2 and do the inner join again
+scoobydoo2_sub <- scoobydoo2 |> 
+  filter(season == 2)
+
+inner_join(scoobydoo1, scoobydoo2_sub, by = c("season", "title", "imdb"))
+
+# same as:
+scoobydoo2 |> 
+  filter(season == 2) |> 
+  inner_join(scoobydoo1, by = c("season", "title", "imdb"))
+
+# left_join
+left_join(scoobydoo1, scoobydoo2_sub, by = c("season", "title", "imdb"))
+
+# setdiff: all but season 2
+setdiff(scoobydoo1$season, scoobydoo2_sub$season)
+```
+
+## Recap and exercices for grouping, summarizing and joins
+
+### Recap
+
+Grouping and summarizing 
+
+- `group_by()`: Groups data by one or more columns
+- `summarise()`: Calculates summary statistics (for each group)
+
+Joins (Combining Tables)
+
+- `left_join(x, y, by = ...)`: Keep all rows from x, add matches from y
+- `right_join(x, y, by = ...)`: Keep all rows from y, add matches from x
+- `inner_join(x, y, by = ...)`: Keep only rows that match in both
+- `full_join(x, y, by = ...)`: Keep all rows from both tables
+
+### Exercices
+
+```{r}
+# In scoobydoo, identify, for each season, the monster type that appears most frequently
+
+scoobydoo |> 
+  group_by(monster_type, season) |> 
+  filter(!is.na(monster_type)) |> 
+  summarize(num = n()) |> 
+  group_by(season) |> 
+  slice_max(num, n=1) |> 
+  arrange(desc(num))
+
+# join exercise based on penguins, compare dim of penguins_inner and penguins_left
+
+species_status <- tibble(
+  species = c("Adelie", "Chinstrap"),
+  status = c("Least Concern", "Near Threatened")
+)
+
+# Inner join
+penguins_inner <- penguins |> 
+  inner_join(species_status, by = "species")
+
+# Left join, update status variable to be set to Unknown if status in NA
+penguins_left <- penguins |> 
+  left_join(species_status, by = "species") |> 
+  mutate(status = if_else(is.na(status), "Unknown", status))
+
+
+# Create a new categorical variable called culprit_gender_all using case_when() based on the culprit_gender (both if Female and Male, Male if only Male,  if only Female, None if missing) and summarize counts by culprit_gender_all.
+df <- scoobydoo |> 
+  mutate(culprit_gender_all = case_when(
+    str_detect(culprit_gender, "Male") & str_detect(culprit_gender, "Female") ~ "both",
+    str_detect(culprit_gender, "Male") ~ "Male",
+    str_detect(culprit_gender, "Female") ~ "Female",
+    str_detect(culprit_gender, "None") ~ "None",
+    .default = ""
+  ), .after = title)
+
+df |> 
+  group_by(culprit_gender_all) |> 
+  summarize(n())
+
+# in train dataset, filter to keep only PARIS LYON as the arrival_station; then reshape (pivot_longer), and summarize data to find the most significant delay causes by departure_station for that specific arrival station.
+full_trains |> 
+  filter(arrival_station == "PARIS LYON") |> 
+  select(c(year, month, departure_station, arrival_station, contains("delay_cause_"))) |> 
+  pivot_longer(cols = contains("delay_cause_"), names_to = "delay_cause") |> 
+  group_by(departure_station, delay_cause) |> 
+  summarize(sum_delay = sum(value, na.rm=TRUE)*100/n()) |> 
+  slice_max(sum_delay) |> 
+  arrange(desc(sum_delay))
+```
+
+
+# `tidyr` - Tidy data reshaping
+
+## Reshape Data with pivots
+
+Pivot data are used to reorganize values into a new layout.
+
+`pivot_longer()` converts data from wide to long format by collapsing multiple columns into two: *names_to* (original column names become values in a new column) and *values_to* (original cell values become values in another new column).
+
+`pivot_longer(data, cols, names_to = "name", values_to = "value", ...)`
+
+`pivot_wider()` is the opposite of `pivot_longer()`. It converts data from long to wide format by spreading two columns into multiple: One column provides the new column names (*names_from*). Another column provides the values (*values_from*).
+
+`pivot_wider(data, names_from = "name", values_from = "value", ...)`
+
+```{r}
+# dummy example
+
+# long format
+fruit_long <- tibble(
+  fruit = rep(c("banana", "apple", "peach", "mango", "kiwi"), each = 3),
+  nutrient = rep(c("fiber", "Kcal", "vitaminC"), times = 5),
+  value = c(
+    2.6, 90, 8.7,    # banana
+    4.4, 75, 8.4,    # apple
+    1.5, 50, 6.6,    # peach
+    3.0, 60, 36.4,   # mango
+    2.1, 42, 92.7    # kiwi
+  )
+)
+fruit_long
+
+fruit_long |> 
+  pivot_wider(names_from = nutrient, values_from = value)
+# same as fruit_tibble that was in long format already
+
+# wide versus long format with scoobydoo
+scoobydoo |> 
+  select(season, title, contains("caught"))
+
+scoobydoo |> 
+  select(season, title, contains("caught")) |> 
+  pivot_longer(cols = contains("caught"), 
+               names_to = "caught_who", 
+               values_to = "caught", 
+               names_prefix = "caught_")
+
+# pivot_longer delay_cause in trains
+full_trains |> 
+  filter(arrival_station == "PARIS LYON") |> 
+  select(c(year, month, departure_station, 
+           arrival_station, contains("delay_cause_"))) |> 
+  pivot_longer(cols = contains("delay_cause_"), 
+               names_to = "delay_cause") |> 
+  group_by(departure_station, delay_cause)
+```
+
+
+The long format is especially useful for visualization with `ggplot2()`:
+```{r}
+# show that long format is especially useful for ggplot2 based on trains or scoobidoo data
+library(ggplot2)
+full_trains |> 
+  filter(arrival_station == "PARIS LYON") |> 
+  select(c(year, month, departure_station, arrival_station, contains("delay_cause_"))) |> 
+  pivot_longer(cols = contains("delay_cause_"), names_to = "delay_cause") |> 
+  group_by(departure_station, delay_cause, month) |> 
+  summarize(sum_delay = sum(value, na.rm=TRUE)*100/n()) |> 
+  ggplot(aes(x = month, y = sum_delay, color = delay_cause, group = delay_cause)) +
+  geom_line() +
+  facet_wrap(~departure_station)
+
+# show that long format is especially useful for ggplot2 based on scoobydoo data
+scoobydoo |> 
+  select(season, title, contains("caught")) |> 
+  pivot_longer(cols = contains("caught"), 
+               names_to = "caught_who", 
+               values_to = "caught", 
+               names_prefix = "caught_") |> 
+  group_by(season, caught_who) |>
+  summarize(num_caught = sum(caught, na.rm=TRUE)) |> 
+  ggplot(aes(x = season, y = num_caught, color = caught_who, group = caught_who)) +
+  geom_line()
+```
+
+
+
+## Expand Tables
+
+`expand()` creates a new tibble with all possible combinations of variables or identify implicit missing values
+(combinations of variables not present in the data).
+
+
+```{r}
+fruit_data <- tibble(
+  fruit = c("apple", "banana"),
+  color = c("red", "yellow")
+)
+
+# expand and complete functions
+scoobydoo |> 
+  select(season, monster_type) |> 
+  distinct() |> 
+  expand(season, monster_type)
+
+
+scoobydoo |> 
+  select(season, monster_type) |> 
+  distinct() |> 
+  complete(season, monster_type)
+
+full_trains |> 
+  select(arrival_station, departure_station) |> 
+  distinct() |> 
+  expand(arrival_station, departure_station) 
+```
+
+## Fill all combinations
+
+`complete()` adds missing possible combinations of values of variables.
+
+```{r}
+
+```
+
+
+
+## Split Cells
+
+`separate_longer_delim()` separates each cell in a
+column into several rows. `separate_wider_delim() `separates each cell in a column into several columns.
+
+![separate_wider_delim](figures/separate_wider_delim.png)
+
+![separate_longer_delim](figures/separate_longer_delim.png)
+
+```{r}
+# separate_longer_delim with monster_type
+scoobydoo |> 
+  select(title, culprit_name, culprit_gender) |> 
+  slice_tail(n = 10) |> 
+  separate_longer_delim(cols = culprit_name, delim = ",")
+
+# separate_longer_delim with multiple columns
+scoobydoo |> 
+  select(title, culprit_name, culprit_gender) |> 
+  slice_tail(n = 10) |> 
+  separate_longer_delim(cols = culprit_name:culprit_gender, delim = ",")
+
+
+# df|> 
+#   select(title, culprit_name, culprit_gender) |> 
+#   slice_tail(n = 10) |> 
+#   separate_longer_delim(cols = culprit_name:culprit_gender, delim = ",")
+# 
+# 
+# df <- scoobydoo |> 
+#   select(title, culprit_name, culprit_gender) |> 
+#   mutate(num1 = (str_count(culprit_name, ",")+1), 
+#          num2 = (str_count(culprit_gender, ",")+1), 
+#          diff = ifelse(!is.na(num1-num2),num1-num2,0)) |> 
+#     rowwise() |>
+#   mutate(culprit_name = case_when(
+#     diff < 0 ~ paste(culprit_name, rep(str_split_i(string = culprit_name, pattern = ",", i=1), abs(diff)), collapse = ","), 
+#     .default = culprit_name),
+#     culprit_gender = case_when(
+#     diff > 0 ~ paste(culprit_gender, rep(str_split_i(string = culprit_gender, pattern = ",", i=1), abs(diff)), collapse = ","), 
+#     .default = culprit_gender)
+#     )
+
+
+```
+
+## Nested Data
+
+A *list-column* is a column where each cell can hold:
+
+-   A vector of varying length
+-   Another tibble or data frame
+-   A model object
+-   Any R object
+
+This makes tibbles extremely flexible for complex or nested data, such as:
+
+-   Multiple measurements per observation
+-   Nested tables for grouped data
+-   Storing results of computations (e.g., models, plots)
+
+```{r}
+fruit_tibble <- tibble(
+  fruit = c("banana", "apple", "date"),
+  fiber = c(2.6, 4.4, 6.7),
+  kcal = c(90, 75, 282),
+  characteristics = list(
+    c("sweet", "creamy", "yellow"),
+    c("sweet", "crisp", "red"),
+    c("rich", "caramel-like", "brown")
+  )
+)
+
+fruit_tibble %>% unnest(characteristics)
+
+# create a tibble with list-column embedding
+
+m1 <- matrix(nrow = 5, rnorm(n = 50, mean = 1, sd = 0.5))
+m2 <- matrix(nrow = 5, rnorm(n = 100, mean = 3, sd = 1))
+m3 <- matrix(nrow = 5, rnorm(n = 150, mean = 7, sd = 1.5))
+
+listColumn_tibble <- tibble(
+  data_name = c("m1", "m2", "m3"),
+  data_matrix = list(m1, m2, m3), 
+  ncol = c(10, 20, 30),
+  mean = c(1, 3, 7),
+  sd = c(0.5, 1, 1.5)
+)
+
+listColumn_tibble
+
+
+listColumn_tibble |> 
+  mutate(row_means = map(data_matrix, rowMeans)) |> 
+  select(data_name, row_means) |> 
+  unnest(row_means)
+
+# note: we use map() from the purrr package (functional programming) 
+# to apply rowMeans to eah elements of data_matrix
+
+```
+
+Specific functions deal with the list-columns such as `unnest_wider()` or
+`unnest_longer()` that will transform the tibble to remove ("unnest") a
+list-column.
+
+Note that it is also possible to put a list in a column of a `data.frame`, but
+much less intuitive and it does not print nicely, contrarily to tibble that
+treats lists like vectors.
+
+```{r}
+# make subsets of scoobydoo and full_trains with only the variables we will use
+# save them as csv in data/data folder  
+
+
+```
+
+
+## Recap and exercices
+
+```{r}
+fruit_long |> 
+  pivot_wider(names_from = nutrient, 
+              values_from = value)
+
+
+scoobydoo |> 
+  select(culprit_gender) |> 
+  separate_longer_delim(culprit_gender, delim = ",") |> 
+  distinct()
+```
+
+
+# Extra material
+
+# Other packages from the `Tidyverse`
+
+core : ggplot2: incentive for long formats and fct_reorder forcats (in detail):
+Dealing with categorical variables lubridate (in detail): Dates and times purrr:
+map, pmap, list_rbind, safely, possibly ...?
+
+non core
+
+## glimpse at some other packages
+
+-   `ggplot2`: incentive for using long formats
+-   `forcats` fct_reorder (in detail): Dealing with categorical variables
+-   `lubridate` (in detail): Dates and times
+-   `purrr`: functionnal programming: map, pmap, list_rbind, safely, possibly
+
+# Useful resources
+
+Posit [cheatsheets](https://posit.co/resources/cheatsheets/) 
+
+Example of cheatsheet for `dplyr`:
+![Cheatsheet for dplyr](figures/cheatsheet_dplyr_1)
+![Cheatsheet for dplyr](figures/cheatsheet_dplyr_2)
+
+
+https://r4ds.hadley.nz/workflow-style.html
+

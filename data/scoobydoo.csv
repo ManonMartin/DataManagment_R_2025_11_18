@@ -1,0 +1,604 @@
+series_name,network,season,title,imdb,monster_name,monster_gender,monster_type,monster_species,caught_fred,caught_daphnie,caught_velma,caught_shaggy,caught_scooby,caught_other,caught_not,monster_amount,culprit_name,culprit_gender,motive
+"Scooby Doo, Where Are You!",CBS,1,What a Night for a Knight,8.1,Black Knight,Male,Possessed Object,Object,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,Mr. Wickles,Male,Theft
+"Scooby Doo, Where Are You!",CBS,1,A Clue for Scooby Doo,8.1,Ghost of Cptn. Cuttler,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,1,Cptn. Cuttler,Male,Theft
+"Scooby Doo, Where Are You!",CBS,1,Hassle in the Castle,8,Phantom,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Bluestone the Great,Male,Treasure
+"Scooby Doo, Where Are You!",CBS,1,Mine Your Own Business,7.8,Miner 49'er,Male,Ancient,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Hank,Male,Natural Resource
+"Scooby Doo, Where Are You!",CBS,1,Decoy for a Dognapper,7.5,Indian Witch Doctor,Female,Ancient,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Buck Master,Male,Competition
+"Scooby Doo, Where Are You!",CBS,1,What the Hex Going On?,8.4,Ghost of Elias Kingston,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Uncle Stuart,Male,Extortion
+"Scooby Doo, Where Are You!",CBS,1,Never Ape an Ape Man,7.6,Ape Man,Male,Animal,Ape,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Carl,Male,Competition
+"Scooby Doo, Where Are You!",CBS,1,Foul Play in Funland,8.2,Charlie the Robot,Male,Mechanical,Robot,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Sarah Jenkins,Female,Safety
+"Scooby Doo, Where Are You!",CBS,1,The Backstage Rage,8.1,Puppet Master,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,1,Mr. Pietro,Male,Counterfeit
+"Scooby Doo, Where Are You!",CBS,1,Bedlam in the Big Top,8,Ghost Clown,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,Harry the Hypnotist,Male,Competition
+"Scooby Doo, Where Are You!",CBS,1,A Gaggle of Galloping Ghosts,8.5,Werewolf,Male,Animal,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,3,Big Bob Oakly,Male,Treasure
+"Scooby Doo, Where Are You!",CBS,1,"Scooby-Doo and a Mummy, Too",8.2,Mummy of Ankha,Male,Undead,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Dr. Najib,Male,Theft
+"Scooby Doo, Where Are You!",CBS,1,Which Witch is Which,8.4,Zombie,Male,Undead,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,"Zeke,Zeb Perkins","Male,Male",Theft
+"Scooby Doo, Where Are You!",CBS,1,Go Away Ghost Ship,8.1,Ghost of Redbeard,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,Mr. Magnus,Male,Theft
+"Scooby Doo, Where Are You!",CBS,1,Spooky Space Kook,8.4,Spooky Space Kook,Male,Extraterrestrial,Alien,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Henry Bascombe,Male,Competition
+"Scooby Doo, Where Are You!",CBS,1,A Night of Fright Is No Delight,8.7,Green Ghost,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,2,"Cosgood Creeps,Mr. Crawls","Male,Male",Inheritance
+"Scooby Doo, Where Are You!",CBS,1,That's Snow Ghost,8,Snow Ghost,Male,Ghost,Yeti,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,1,Mr. Greenway,Male,Theft
+"Scooby Doo, Where Are You!",CBS,2,Nowhere to Hyde,8.3,Ghost of Mr. Hyde,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Dr. Jekyll,Male,Theft
+"Scooby Doo, Where Are You!",CBS,2,Mystery Mask Mix-Up,7.8,Ghost of Zen Tuo,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,3,A. Fong,Male,Smuggling
+"Scooby Doo, Where Are You!",CBS,2,Scooby's Night with a Frozen Fright,7.7,Caveman,Male,Ancient,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,Prof. Wayne,Male,Theft
+"Scooby Doo, Where Are You!",CBS,2,"Jeepers, It's the Creeper",8.5,Creeper,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Mr. Carswell,Male,Theft
+"Scooby Doo, Where Are You!",CBS,2,Haunted House Hang-Up,8.4,Headless Specter,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Penrod Stillwall,Male,Treasure
+"Scooby Doo, Where Are You!",CBS,2,A Tiki Scare Is No Fair,7.9,Witch Doctor,Female,Ancient,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,2,John Simms,Male,Theft
+"Scooby Doo, Where Are You!",CBS,2,Who's Afraid of the Big Bad Werewolf?,8.2,Werewolf,Male,Animal,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,Sheep Rustler,Male,Smuggling
+"Scooby Doo, Where Are You!",CBS,2,Don't Fool with a Phantom,7.9,Wax Phantom,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Mr. Rodger Stevens,Male,Theft
+The New Scooby-Doo Movies,CBS,1,The Ghastly Ghost Town,6.9,Giant Bat,Male,Animal,Bat,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,2,"Rhino,Amos Crunch","Male,Male",Natural Resource
+The New Scooby-Doo Movies,CBS,1,The Dynamic Scooby-Doo Affair,7.8,Hooded Man,Male,Disguised,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,2,Mrs. Baker,Female,Counterfeit
+The New Scooby-Doo Movies,CBS,1,Wednesday Is Missing,7.9,The Vulture,Female,Animal,Vulture,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"House Keeping, Couple","Male,Female",Safety
+The New Scooby-Doo Movies,CBS,1,The Frickert Fracas,7.9,Scarecrow,Male,Possessed Object,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Simon Shakey,Male,Treasure
+The New Scooby-Doo Movies,CBS,1,Guess Who's Knott Coming to Dinner?,7.9,Ghost of Captain Moody,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,2,"Captain Moody's Nephews,Captain Moody's Nephews","Male,Male",Inheritance
+The New Scooby-Doo Movies,CBS,1,A Good Medium Is Rare,7.7,The Gargoyle,Male,Possessed Object,Gargoyle,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,3,Alberto,Male,Theft
+The New Scooby-Doo Movies,CBS,1,Sandy Duncan's Jekyll and Hyde,7.8,Ghost,Male,Ghost,Human,TRUE,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,9,Zalia Z. Fairchild,Male,Preservation
+The New Scooby-Doo Movies,CBS,1,The Secret of Shark Island,8.5,Shark Men,Male,Animal,Shark,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,Milo Meekly,Male,Treasure
+The New Scooby-Doo Movies,CBS,1,The Spooky Fog of Juneberry,7.7,Skeleton Man,Male,Undead,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,7,Gene Haultrey,Male,Theft
+The New Scooby-Doo Movies,CBS,1,The Ghost of Bigfoot,8.3,The Ghost of Bigfoot,Male,Ghost,Big Foot,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Jonathan Crabtree,Male,Theft
+The New Scooby-Doo Movies,CBS,1,The Ghost of the Red Baron,7.6,Ghost of the Red Baron,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Mr. Siegfried,Male,Competition
+The New Scooby-Doo Movies,CBS,1,The Ghostly Creep from the Deep,7.4,Ghost of Redbeard,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,4,Oil Pirate,Male,Natural Resource
+The New Scooby-Doo Movies,CBS,1,The Haunted Horseman of Hagglethorn Hall,7.8,Haunted Horseman,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,"Duke of Strathmore,Cyrus Wheedly","Male,Male",Competition
+The New Scooby-Doo Movies,CBS,1,The Phantom of the Country Music Hall,7.6,Possessed Viking Mannequin,Male,Possessed Object,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,"Bertha,Ben Bing","Female,Male",Theft
+The New Scooby-Doo Movies,CBS,1,The Caped Crusader Caper,7.2,Dryad,Male,Mythical,Dryad,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,2,"The Joker,The Penguin","Male,Male",Theft
+The New Scooby-Doo Movies,CBS,1,The Lochness Mess,7.9,Sea Serpent,Male,Mythical,Serpent,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,4,"Morgan,Winslow,Selby","Male,Male,Male",Treasure
+The New Scooby-Doo Movies,CBS,2,The Mystery of Haunted Island,7.4,Hooded Ghosts,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,3,"Scorpions Owner,Scorpions Coach,Scorpions Trainer","Male,Male,Male",Competition
+The New Scooby-Doo Movies,CBS,2,The Haunted Showboat,7.9,Ghost of Injun Joe,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,2,"Jack Canna,Jack Canna's Partner","Male,Male",Counterfeit
+The New Scooby-Doo Movies,CBS,2,Mystery in Persia,7.5,Jadal,Male,Mythical,Genie,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Abdullah,Male,Competition
+The New Scooby-Doo Movies,CBS,2,The Spirited Spooked Sports Show,7.4,Spirit of Fireball McPhan,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,1,"Jesse Finster,Mr Griffith's Twin Brother","Male,Male",Competition
+The New Scooby-Doo Movies,CBS,2,The Exterminator,7.6,Cat Creature,Male,Animal,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,8,"Otto,Lorne Chumley","Male,Male",Competition
+The New Scooby-Doo Movies,CBS,2,The Weird Winds of Winona,7.3,Windmakers,Male,Disguised,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,4,P.J. Peabody,Male,Competition
+The New Scooby-Doo Movies,CBS,2,The Haunted Candy Factory,7.8,Green Globs,Male,Possessed Object,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,2,"Mr. Crink,Sterling Smith","Male,Male",Smuggling
+The New Scooby-Doo Movies,CBS,2,The Haunted Carnival,7.6,Ghostly Strongman,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,Masked Marvel,Male,Competition
+The Scooby-Doo Show,ABC,1,High Rise Hair Raiser,7.6,Specter of Ebenezer Crabbe,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,2,"Jim Rivets,Red Sparks","Male,Male",Theft
+"Dynomutt, Dogwonder",ABC,Crossover,Everyone Hyde!,7.2,Mr. Hyde,Male,Disguised,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Willie the Weasel,Male,Theft
+The Scooby-Doo Show,ABC,1,The Fiesta Host is an Aztec Ghost,7.4,Ghost of King Katazuma,Male,Ghost,Human,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,2,"Prof. Stonehack,Elina Stonehack","Male,Female",Treasure
+"Dynomutt, Dogwonder",ABC,Crossover,"What Now, Lowbrow?",6.9,Lowbrow,Male,Super-Villain,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,3,NA,NA,Theft
+The Scooby-Doo Show,ABC,1,The Gruesome Game of the Gator Ghoul,7.5,Ghost of Gator Ghoul,Male,Ghost,Alligator,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Alice Dovely,Female,Competition
+The Scooby-Doo Show,ABC,1,Whatta Shocking Ghost,8,10000 Volt Ghost,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,"Mr. Voltner,Mayor Dudley","Male,Male",Competition
+The Scooby-Doo Show,ABC,1,The Headless Horseman of Halloween,8,Headless Horseman,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Elwood Crane,Male,Theft
+The Scooby-Doo Show,ABC,1,Scared a Lot in Camelot,7.6,Ghost of Merlin,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,2,Zarko,Male,Theft
+The Scooby-Doo Show,ABC,1,The Harum-Scarum Sanitarium,8.2,Ghost of Dr. Coffin,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Officer Oldfield,Male,Smuggling
+The Scooby-Doo Show,ABC,1,The No-Face Zombie Chase Case,7.7,No-Face Zombie,Male,Undead,Human,TRUE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,2,Mr. Dilly,Male,Theft
+The Scooby-Doo Show,ABC,1,Mamba Wamba and the Voodoo Hoodoo,7,Mamba Wamba,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,3,"Rodger,Lila","Male,Female",Extortion
+The Scooby-Doo Show,ABC,1,A Frightened Hound Meets Demons Underground,7.4,Demon,Male,Mythical,Demon,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,3,Sam Crenshaw,Male,Theft
+"Dynomutt, Dogwonder",ABC,Crossover,The Wizard of Ooze,6.3,Swamp Rat,Male,Animal,Rat,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Mudmouth,Male,Theft
+The Scooby-Doo Show,ABC,1,A Bum Steer for Scooby,6.8,Tamuka the Ghost Bull,Male,Ghost,Bull,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,3,"Sam Farren,Lenny,Sam Farren's Foreman","Male,Male,Male",Theft
+The Scooby-Doo Show,ABC,1,There's a Demon Shark in the Foggy Dark,7.2,Demon Shark,Male,Mythical,Shark,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Mr. Wells,Male,Smuggling
+The Scooby-Doo Show,ABC,1,"Scooby-Doo, Where's the Crew?",7.3,Ghost of Captain Pescado,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,3,Mr. Carp,Male,Treasure
+The Scooby-Doo Show,ABC,1,The Ghost That Sacked the Quarterback,6.8,Rambling Ghost,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Buck Bender,Male,Competition
+The Scooby-Doo Show,ABC,1,The Ghost of the Bad Humor Man,7.7,Strawberry Technicolor Phantom,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,3,Sammy the Shrimp,Male,Theft
+The Scooby-Doo Show,ABC,1,The Spirits of '76,7.5,Ghost of Benedict Arnold,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,3,"Mr. Clive,Mr. Wilit","Male,Male",Counterfeit
+The Scooby-Doo Show,ABC,2,The Curse of the Viking Lake,7.4,Viking Ghost,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,3,Mr. Hansen,Male,Natural Resource
+Laff-a-Lympics,ABC,1,The Swiss Alps,6.9,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,"Tokyo, Japan",6.9,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+The Scooby-Doo Show,ABC,2,Vampire Bats and Scaredy Cats,8.2,Gramps the Vamp,Male,Undead,Human,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,1,Leon Vanaugh,Male,Competition
+Laff-a-Lympics,ABC,1,Acapulco,6.3,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,England,6.3,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+The Scooby-Doo Show,ABC,2,"Hang in There, Scooby-Doo",7.4,Pterodactyl Ghost,Male,Ghost,Dinosaur,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,Mr Bohannon,Male,Theft
+Laff-a-Lympics,ABC,1,Florida,7.1,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,China,7.1,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+The Scooby-Doo Show,ABC,2,The Chiller Diller Movie Thriller,7.9,Phantom of Milo Booth,Male,Ghost,Human,TRUE,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,1,Jim Moss,Male,Competition
+Laff-a-Lympics,ABC,1,The Sahara Desert,7.2,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,Scotland,7.2,Lochness Monster,Female,Animal,Lochness Monster,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,NA
+The Scooby-Doo Show,ABC,2,The Spooky Case of the Grand Prix Race,7.4,Phantom Racer,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,1,Ken Rodgers,Male,Theft
+Laff-a-Lympics,ABC,1,France,6.8,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,Australia,6.8,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+The Scooby-Doo Show,ABC,2,The Ozrk Witch,8.1,Ghost of Witch McCoy,Female,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,"Aggie Wilkins,Zeke Harkins","Female,Male",Smuggling
+Laff-a-Lympics,ABC,1,"Athens, Greece",6.8,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,The Ozarks,6.8,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+The Scooby-Doo Show,ABC,2,Creepy Cruise,7.7,Futuristic Monster,Male,Animal,Insect,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"Professor Von Klamp,Simon Grady","Male,Male",Theft
+Laff-a-Lympics,ABC,1,Italy,6.6,NA,NA,NA,NA,NA,NA,NA,FALSE,NA,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,"Kitty Hawk, North Carolina",6.6,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+The Scooby-Doo Show,ABC,2,The Creepy Heap from the Deep,7.4,Creepy Heap from the Deep,Male,Animal,Sea-Monster,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,"Bank Robber,Captain Clements","Male,Male",Smuggling
+Laff-a-Lympics,ABC,1,Egypt,6.4,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,Sherwood Forest,6.4,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,Spain,6,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,The Himalayas,6,Abominable Snowman,Male,Animal,Snow-Monster,NA,NA,NA,NA,FALSE,FALSE,FALSE,2,NA,NA,NA
+Laff-a-Lympics,ABC,1,India,6.7,NA,NA,NA,NA,NA,NA,NA,FALSE,NA,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,Israel,6.7,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,Africa,6.4,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,San Francisco,6.4,NA,NA,NA,NA,NA,NA,NA,FALSE,NA,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,The Grand Canyon,6.3,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,Ireland,6.3,Leprechaun,Male,Mythical,Leprechaun,NA,NA,NA,NA,NA,FALSE,FALSE,1,NA,NA,NA
+Laff-a-Lympics,ABC,1,Hawaii,6.9,Prehistoric Dinosaur,Male,Animal,Dinosaur,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,NA
+Laff-a-Lympics,ABC,1,Norway,6.9,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,North Pole,6.8,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,Tahiti,6.8,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,Arizona,6.9,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,Holland,6.9,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,Quebec,7,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,1,Baghdad,7,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+The Scooby-Doo Show,ABC,3,Watch Out! The Willawa!,7.5,Willawa,Male,Animal,Owl,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,3,Grey Fox,Male,Smuggling
+Laff-a-Lympics,ABC,2,Russia,6.7,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,2,Caribbean,6.7,Ghost of Blue Beard,Male,Ghost,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,NA
+The Scooby-Doo Show,ABC,3,A Creepy Tangle in the Bermuda Triangle,7.3,Skeleton Men,Male,Undead,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,3,Dr. Grimsley,Male,Theft
+Laff-a-Lympics,ABC,2,New York,6.9,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,2,Turkey,6.9,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+The Scooby-Doo Show,ABC,3,A Scary Night with a Snow Beast Fright,7.1,Snow Beast,Male,Animal,Snow-Monster,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Jean Pierre Baptiste,Male,Natural Resource
+Laff-a-Lympics,ABC,2,South America,6.6,Annabelle,Female,Mythical,Amazonian,NA,NA,NA,NA,NA,FALSE,FALSE,1,NA,NA,NA
+Laff-a-Lympics,ABC,2,Transylvania,6.6,Frankenstein's Monster,Male,Undead,Human,NA,NA,NA,NA,NA,FALSE,FALSE,4,NA,NA,NA
+The Scooby-Doo Show,ABC,3,To Switch a Witch,8,Ghost Witch of Old Salem,Female,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"Arlene Wilcox's Sister,Gar Mooney","Female,Male",Inheritance
+Laff-a-Lympics,ABC,2,French Riviera,6.6,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,2,New Zealand,6.6,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,0,NA,NA,NA
+The Scooby-Doo Show,ABC,3,The Tar Monster,7.6,Tar Monster,Male,Possessed Object,Creature,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Mr. Stoner,Male,Treasure
+Laff-a-Lympics,ABC,2,New Orleans,6.5,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,2,Atlantis,6.5,Giant Squid,Male,Animal,Squid,NA,NA,NA,NA,NA,FALSE,FALSE,1,NA,NA,NA
+The Scooby-Doo Show,ABC,3,A Highland Fling with a Monstrous Thing,7.7,Ghost of Finnyan McDuff,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,2,Jamie Craigmore,Male,Smuggling
+Laff-a-Lympics,ABC,2,Morocco,6.4,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,2,Washington D.C.,6.4,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+The Scooby-Doo Show,ABC,3,The Creepy Case of Old Iron Face,7.7,Old Iron Face,Male,Disguised,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Mama Mione,Female,Smuggling
+Laff-a-Lympics,ABC,2,Canada,6.2,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,2,"Warsaw, Poland",6.2,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+The Scooby-Doo Show,ABC,3,"Jeepers, It's the Jaguaro!",7.2,Jaguaro,Male,Animal,Jungle-Monster,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,"Barney,Luis","Male,Male",Natural Resource
+Laff-a-Lympics,ABC,2,Siam,6.8,NA,NA,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,0,NA,NA,NA
+Laff-a-Lympics,ABC,2,The Moon,6.8,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+The Scooby-Doo Show,ABC,3,Make a Beeline Away from that Feline,8,Cat Creature,Male,Animal,Cat,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Mr. Bixby,Male,Theft
+The Scooby-Doo Show,ABC,3,The Creepy Creature of Vulture's Claw,7.5,Mantis,Male,Animal,Mantis,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Proff. Greer,Male,Natural Resource
+The Scooby-Doo Show,ABC,3,The Diabolical Disc Demon,7.5,Phantom,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Ace Decade,Male,Smuggling
+The Scooby-Doo Show,ABC,3,Scooby's Chinese Fortune Kooky Caper,7.5,Moon Monster,Male,Ghost,Beast,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Chin Wong Sing,Male,Theft
+The Scooby-Doo Show,ABC,3,A Menace in Venice,7.5,Ghostly Gondolier,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Mario,Male,Treasure
+The Scooby-Doo Show,ABC,3,Don't Go Near the Fortress of Fear,7.2,Ghost of Juan Carlos,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Cptn. Eddy,Male,Treasure
+The Scooby-Doo Show,ABC,3,The Warlock of Wimbledon,6.8,Anthos,Male,Ancient,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,2,"Nick Thomas,John Thomas","Male,Male",Competition
+The Scooby-Doo Show,ABC,3,The Beast is Awake in Bottomless Lake,7.1,Beast of Bottomless Lake,Male,Animal,Sea-Monster,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Julie Johnson,Female,Smuggling
+Scooby-Doo and Scrappy-Doo (first series),ABC,1,The Scarab Lives!,7.6,Blue Scarab,Male,Disguised,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,Howard Gruger,Male,Competition
+Scooby-Doo and Scrappy-Doo (first series),ABC,1,The Night Ghoul of Wonderworld,7.6,Night Ghoul,Male,Undead,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,Mr. Marino,Male,Theft
+Scooby-Doo and Scrappy-Doo (first series),ABC,1,Strange Encounters of a Scooby Kind,7.6,Alien,Male,Extraterrestrial,Alien,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Tessie,Female,Smuggling
+Scooby-Doo and Scrappy-Doo (first series),ABC,1,The Neon Phantom of the Roller Disco!,7.4,Neon Phantom,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,1,Bill Walker,Male,Competition
+Scooby-Doo and Scrappy-Doo (first series),ABC,1,"Shiver and Shake, That Demon's a Snake",7.5,Snake Demon,Male,Animal,Snake,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,2,First Mate Defarge,Male,Smuggling
+Scooby-Doo and Scrappy-Doo (first series),ABC,1,The Scary Sky Skeleton,7.4,Sky Skeleton,Male,Undead,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Eddie Drake,Male,Natural Resource
+Scooby-Doo and Scrappy-Doo (first series),ABC,1,The Demon of the Dugout,7.5,Dragon Beast,Male,Mythical,Dragon,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Mr. Husai,Male,Theft
+Scooby-Doo and Scrappy-Doo (first series),ABC,1,The Hairy Scare of the Devil Bear,7.3,Devil Bear,Male,Animal,Bear,FALSE,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE,1,Chuck Hunt,Male,Treasure
+Scooby-Doo and Scrappy-Doo (first series),ABC,1,Twenty Thousand Screams Under the Sea,7.6,Sea Beast of the Aztecs,Male,Animal,Sea-Monster,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Tiger Morris,Male,Treasure
+Scooby-Doo and Scrappy-Doo (first series),ABC,1,I Left My Neck in San Francisco,8,Lady Vampire of the Bat,Female,Undead,Human,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,Lefty Callahan,Female,Theft
+Scooby-Doo and Scrappy-Doo (first series),ABC,1,When You Wish Upon a Star Creature,7.2,Star Creature,Male,Extraterrestrial,Star,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,Mr. Greenfield,Male,Theft
+Scooby-Doo and Scrappy-Doo (first series),ABC,1,"The Ghoul, the Bat and the Ugly",7.7,Shadow Creature,Male,Animal,Creature,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Brandon Davies,Male,Theft
+Scooby Goes Hollywood,ABC,Movie,Scooby Goes Hollywood,6.1,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Scooby-Doo and Scrappy-Doo (first series),ABC,1,Rocky Mountain Yiiiii!,7.5,Ghost of Jeremiah Pratt,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Will Henry Pratt,Male,Treasure
+Scooby-Doo and Scrappy-Doo (first series),ABC,1,The Sorcerer's a Menace,7.3,Ghost of the Great Haldane,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,Morgan the Magician,Male,Theft
+Scooby-Doo and Scrappy-Doo (first series),ABC,1,"Lock the Door, It's a Minotaur!",7.5,Minotaur,Male,Mythical,Minotaur,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Nick Papas,Male,Treasure
+Scooby-Doo and Scrappy-Doo (first series),ABC,1,The Ransom of Scooby Chief,6.5,NA,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,0,"Carl,Tony","Male,Male",Extortion
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,A Close Encounter with a Strange Kind,7.1,Aliens,Male,Extraterrestrial,Alien,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,2,NA,NA,Experimentation
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,A Fit Night Out for Bats,7.1,Sylvester,Male,Undead,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Food
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,The Chinese Food Factory,7.1,Chinese Food Factory Burglar,Male,Disguised,Human,NA,NA,NA,FALSE,FALSE,TRUE,FALSE,1,Chinese Food Factory Burglar,Male,Theft
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Scooby's Desert Dilemma,7.2,Arabian Magician,Male,Magician,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Experimentation
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,The Old Cat and Mouse Game,7.2,Cat Man,Male,Animal,Cat,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Food
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Stow-Aways,6.8,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,Sailor,Male,Trespassing
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Mummy's the Word,7.2,Mummy,Male,Undead,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Trespassing
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,"Hang in There, Scooby",7.2,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Stuntman Scooby,7.2,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Scooby's Three Ding-a-Ling Circus,7.2,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,Boss,Male,Competition
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Scooby's Fantastic Island,7.1,Caveman,Male,Ancient,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Assistance
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Long John Scrappy,6.8,Pirate,Male,Ancient,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Abduction
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Scooby's Bull Fright,6.8,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Scooby Ghosts West,6.7,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,Inkeeper,Male,Haunt
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,A Bungle in the Jungle,7.1,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,Nazrat of the Jungle,Male,Trespassing
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Scooby's Fun Zone,7.1,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,Killer Krunch,Male,Anger
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Swamp Witch,6.7,Swamp Witch,Female,Magician,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Food
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Sir Scooby and the Black Knight,7,Knight,Male,Ancient,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Trespassing
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Waxworld,6.7,Wax Master,Male,Possessed Object,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Abduction
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Scooby in Wonderland,7,Evil Trees,Male,Plant,Tree,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,4,NA,NA,Imagination
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Scrappy's Birthday,7,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,Orderly,Male,Anger
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,South Seas Scare,7,Lava Monster,Male,Possessed Object,Lava,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Trespassing
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Scooby's Swiss Miss,6.7,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,Bulldog,Male,Competition
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Alaskan King Coward,7,Alaskan Monster,Male,Animal,Snow-Monster,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Food
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,"Et Tu, Scoob?",6.7,Rocky Maximus,Male,Ancient,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Competition
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Soggy Bog Scooby,6.7,Swamp Monster,Male,Animal,Swamp-Monster,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Food
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Scooby Gumbo,7,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,Cheft,Male,Trespassing
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Way Out Scooby,7,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Strongman Scooby,7,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,Bulldog,Male,Bully
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Moonlight Madness,7,Shaggy,Male,Animal,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,Adolf,Male,Loneliness
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Dog Tag Scooby,7.1,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,Sergent,Male,Training
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Scooby at the Center of the World,7.1,Rock Monsters,Male,Possessed Object,Cave-Monster,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,2,NA,NA,Trespassing
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Scooby's Trip to Ahz,7.1,Wicked Witch of the North by Southeast,Female,Magician,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Imagination
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,A Fright at the Opera,7.2,Phantom of the Sewers,Male,Disguised,Human,NA,NA,NA,FALSE,FALSE,TRUE,FALSE,1,NA,NA,Trespassing
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Robot Ranch,7.1,Rawhide Red,Male,Mechanical,Object,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Abduction
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Surprised Spies,7.1,Enemy Spy,Male,Disguised,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Theft
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,The Invasion of the Scooby Snatchers,7.2,Alien,Male,Extraterrestrial,Alien,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Conquer
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Scooby Dooby Guru,7.1,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,Taj Mahal Gaurd,Male,Trespassing
+Scooby-Doo and Scrappy-Doo (second series),ABC,1,Scooby and the Bandit,7.2,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,"Bandit,Wilbur","Male,Male",Anger
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Scooby-Nocchio,7.4,Pleasure Island Man,Male,Magician,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Imagination
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Lighthouse Keeper Scooby,7.4,Pirate,Male,Ghost,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Trespassing
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Scooby's Roots,7.4,Sheet Ghost,Male,Ghost,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,Great-Grandpa Scooby,Male,Mistake
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Scooby's Escape from Atlantis,7.2,Centaur,Male,Animal,Centaur,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Trespassing
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Excalibur Scooby,7.2,Merlin,Male,Magician,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,2,NA,NA,Assistance
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Scooby Saves the World,7.1,Alien,Male,Extraterrestrial,Alien,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Conquer
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Scooby-Dooby Goo,7.1,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Rickshaw Scooby,7.1,Dragon,Male,Mythical,Dragon,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Trespassing
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Scooby's Luck of the Irish,7.2,Pat O'Wiley,Male,Mythical,Leprechaun,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Trespassing
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Backstage Scooby,7.1,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Scooby's House of Mystery,7.1,Madame Olga,Female,Magician,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Experimentation
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Sweet Dreams Scooby,7.1,Red Baron,Male,Ancient,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,2,NA,NA,Imagination
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Scooby-Doo 2000,7.1,Toy Gorilla,Male,Mechanical,Gorilla,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Automated
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Punk Rock Scooby,7.1,Plutonian,Male,Extraterrestrial,Hound,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Abduction
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Canine to Five,7.4,Dr. Wolf,Male,Animal,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,Dr. Wolf,Male,Food
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Hard Hat Scooby,7.1,Vampire Foreman,Male,Undead,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Food
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Hothouse Scooby,7.1,Carnivorous Plants,Male,Plant,Venus Fly Trap,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,Gardener,Male,Food
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Pigskin Scooby,7.1,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Sopwith Scooby,7.4,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,Baron Lundwaft,Male,Competition
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Tenderbigfoot,7.1,Bigfoot,Male,Animal,Bigfoot,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Theft
+Scooby-Doo and Scrappy-Doo (second series),ABC,2,Scooby and the Beanstalk,7.1,Giant,Male,Mythical,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Food
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Maltese Mackerel,7.4,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,"Big Thug,Small Thug","Male,Male",Theft
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Dumb Waiter Caper,7.4,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,"Bruiser,Bugsy Burton","Male,Male",Theft
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Catfish Burglar Caper,7.1,Catfish Burglar,Male,Disguised,Human,NA,NA,NA,FALSE,FALSE,TRUE,FALSE,1,Mrs. Higgins,Female,Theft
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Movie Monster Menace,7.3,Gargoyle,Male,Possessed Object,Gargoyle,NA,NA,NA,TRUE,FALSE,FALSE,FALSE,5,"Von Scareheim,Cameraman","Male,Male",Production
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Super Teen Shaggy,6.9,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Basketball Bumblers,7.4,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,Big Ed,Male,Competition
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Beauty Constest Caper,7.3,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,"Ms. Bulgravia,Bruno","Female,Male",Competition
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Stake-out at the Take-out,6.9,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,TRUE,FALSE,0,"Hamburger Haven Owner,Otto,Ivan","Male,Male,Male",Smuggling
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Who's Scooby-Doo?,7.3,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,"Tank,Squeak","Male,Male",Theft
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Double Trouble Date,7.3,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Cable Car Caper,7.4,NA,NA,NA,NA,NA,NA,NA,FALSE,TRUE,FALSE,FALSE,0,"Vendetta,Bruno","Female,Male",Theft
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Muscle Trouble,7.1,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Comic Book Caper,7.4,Slime Boy,Male,Disguised,Human,NA,NA,NA,TRUE,TRUE,FALSE,FALSE,1,Mr. Morley,Male,Theft
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Misfortune Teller,7.3,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,A Gem of a Case,7.1,NA,NA,NA,NA,NA,NA,NA,TRUE,TRUE,FALSE,FALSE,0,Fingers Malone,Male,Theft
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,From Bad to Curse,7.3,NA,NA,NA,NA,NA,NA,NA,TRUE,TRUE,FALSE,FALSE,0,Michelos,Male,Competition
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Disappearing Car Caper,7,NA,NA,NA,NA,NA,NA,NA,TRUE,TRUE,TRUE,FALSE,0,Pistons McGee,Male,Theft
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Scooby-Doo and Genie-Poo,7.1,Jasmine,Female,Mythical,Genie,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Abduction
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Close Encounter of the Worst Kind,7.2,Alien Scavenger Hunter,Male,Extraterrestrial,Alien,NA,NA,NA,FALSE,FALSE,TRUE,FALSE,3,NA,NA,Abduction
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Captain Canine Caper,7.2,Dognapper,Male,Disguised,Human,NA,NA,NA,FALSE,TRUE,FALSE,FALSE,1,Johnathan Johnson,Male,Extortion
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,The Incredible Cat Lady Caper,7,Cat Lady,Female,Animal,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Theft
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Picnic Poopers,7.1,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,One Million Years Before Lunch,7.1,Wonga,Male,Ancient,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Abduction
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Where's the Wolf,7.4,Scooby-Doo,Male,Animal,Hound,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Food
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Hoedown Showdown,6.8,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Scooby-Doo and Scrappy-Doo (second series),ABC,3,Snow Job Too Small,6.8,Abominable Snowman,Male,Animal,Snow-Monster,NA,NA,NA,TRUE,TRUE,FALSE,FALSE,1,Cousin Sherwood,Male,Inheritance
+The New Scooby and Scrappy Doo Show,ABC,1,Scooby the Barbarian,7.4,Olaf the Terrible,Male,Ancient,Human,NA,FALSE,NA,FALSE,FALSE,FALSE,FALSE,1,Professor Busby,Male,Theft
+The New Scooby and Scrappy Doo Show,ABC,1,No Sharking Zone,7.4,Great White Shark,Male,Animal,Shark,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,2,Cowabunga Carlyle,Male,Treasure
+The New Scooby and Scrappy Doo Show,ABC,1,Scoobygeist,7.5,Face in the Fireplace,Male,Ghost,Human,NA,FALSE,NA,FALSE,FALSE,FALSE,FALSE,6,NA,NA,Trespassing
+The New Scooby and Scrappy Doo Show,ABC,1,The Quagmire Quake Caper,7.5,Mud Monster,Male,Possessed Object,Mud,NA,FALSE,NA,FALSE,FALSE,TRUE,FALSE,1,Quanto,Male,Theft
+The New Scooby and Scrappy Doo Show,ABC,1,Hound of the Scoobyvilles,7.5,Hound of the Barkervilles,Male,Animal,Hound,NA,TRUE,NA,FALSE,FALSE,FALSE,FALSE,1,Bentley,Male,Inheritance
+The New Scooby and Scrappy Doo Show,ABC,1,The Dinosaur Deception,7.5,Dinosaur,Male,Animal,Dinosaur,NA,FALSE,NA,FALSE,TRUE,TRUE,FALSE,1,Dr. LaRue,Male,Treasure
+The New Scooby and Scrappy Doo Show,ABC,1,The Creature Came from The Chemlab,7.7,Creature from Chem Lab,Male,Possessed Object,Chem,NA,FALSE,NA,FALSE,FALSE,TRUE,FALSE,1,Toby Wallace,Male,Theft
+The New Scooby and Scrappy Doo Show,ABC,1,"No Thanks, Masked Manx",7.7,Masked Manx,Male,Animal,Gorilla,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,1,Milo Damp,Male,Theft
+The New Scooby and Scrappy Doo Show,ABC,1,Scooby of the Jungle,7.2,Randar the Ape Man,Male,Animal,Ape,NA,FALSE,NA,FALSE,FALSE,FALSE,FALSE,2,Randal Bakko,Male,Smuggling
+The New Scooby and Scrappy Doo Show,ABC,1,"Scooby-Doo and Cyclops, Too",7.2,Maid Zombie,Female,Undead,Human,NA,FALSE,NA,FALSE,FALSE,TRUE,FALSE,4,"Mr. Cyclops,Amy Simons","Male,Male",Natural Resource
+The New Scooby and Scrappy Doo Show,ABC,1,Scooby Roo,7.5,Neanderthal Monster of Devil's Rock,Male,Animal,Beast,NA,FALSE,NA,FALSE,FALSE,FALSE,FALSE,1,Darcy,Male,Natural Resource
+The New Scooby and Scrappy Doo Show,ABC,1,Scooby's Gold Medal Gambit,7.5,NA,NA,NA,NA,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,0,Chameleon,Male,Theft
+The New Scooby and Scrappy Doo Show,ABC,1,Wizards and Warlocks,7.3,Tower Wizard,Male,Magician,Human,NA,FALSE,NA,FALSE,FALSE,FALSE,FALSE,2,NA,NA,Competition
+The New Scooby and Scrappy Doo Show,ABC,1,Scoobsie,7.3,Phantom of the Soaps,Male,Ghost,Human,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,1,Danny Divine,Male,Competition
+The New Scooby and Scrappy Doo Show,ABC,1,The Mark of Scooby,7.1,NA,NA,NA,NA,NA,FALSE,NA,FALSE,FALSE,FALSE,FALSE,0,Commandante,Male,Imagination
+The New Scooby and Scrappy Doo Show,ABC,1,The Crazy Carnival Caper,7.1,Clown,Male,Disguised,Human,NA,FALSE,NA,TRUE,FALSE,FALSE,FALSE,1,Jerry,Male,Theft
+The New Scooby and Scrappy Doo Show,ABC,1,Scooby and the Minotaur,7.4,Minotaur,Male,Mythical,Minotaur,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,1,Mr. Kronos,Male,Treasure
+The New Scooby and Scrappy Doo Show,ABC,1,Scooby Pinch Hits,7.4,Ghost of Casey O'Reilly,Male,Ghost,Human,NA,TRUE,NA,TRUE,TRUE,FALSE,FALSE,1,Reggie Rungout,Male,Competition
+The New Scooby and Scrappy Doo Show,ABC,1,The Fall Dog,7.2,Gremlin,Male,Mythical,Gremlin,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,1,Mickey Hack,Male,Competition
+The New Scooby and Scrappy Doo Show,ABC,1,The Scooby Coupe,7.2,Specter of the Sports Cars,Male,Ghost,Human,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,1,Crocker Pitt,Male,Competition
+The New Scooby and Scrappy Doo Show,ABC,1,Who's Minding the Monster,6.5,Frankenstein's Monster,Male,Undead,Human,NA,FALSE,NA,FALSE,FALSE,FALSE,FALSE,4,NA,NA,Experimentation
+The New Scooby and Scrappy Doo Show,ABC,1,Scooby ala Mode,6.5,Ghost of Chef Maras,Male,Ghost,Human,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,1,Chef Gustav,Male,Competition
+The New Scooby and Scrappy Doo Show,ABC,1,Where's Scooby-Doo?,6.5,Mummy,Male,Undead,Human,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,1,"Sidney Gasper,Dr. Natasha,Little Guy,Beatrice Whimsey","Male,Female,Male,Female",Smuggling
+The New Scooby and Scrappy Doo Show,ABC,1,Wedding Bell Boos!,6.5,Ghost of McBaggy Rodgers,Male,Ghost,Human,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,1,Alex Anders,Male,Treasure
+The New Scooby-Doo Mysteries,ABC,1,"Happy Birthday, Scooby-Doo",7.2,Red Skull,Male,Disguised,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Stuyvesant,Male,Theft
+The New Scooby-Doo Mysteries,ABC,1,Scooby's Peep-Hole Pandemonium,7.2,Maid Mummy,Female,Undead,Human,NA,FALSE,NA,FALSE,FALSE,FALSE,FALSE,1,Orson Kane,Male,Theft
+The New Scooby-Doo Mysteries,ABC,1,The Hand of Horror,7.2,Helping Hands,Male,Possessed Object,Object,NA,FALSE,NA,FALSE,FALSE,TRUE,FALSE,1,Ratfield,Male,Theft
+The New Scooby-Doo Mysteries,ABC,1,Scoo-Be or Not Scoo-Be?,7.5,Sea Demon,Male,Animal,Sea-Monster,NA,FALSE,NA,FALSE,FALSE,TRUE,FALSE,2,"Rosey Crans,Gilly Stern","Female,Male",Natural Resource
+The New Scooby-Doo Mysteries,ABC,1,The Stoney Glare Stare,7.5,Cyclops,Male,Mythical,Human,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,1,"Thaddeus Blimp,Wilmer,Proff. Mikos","Male,Male,Male",Treasure
+The New Scooby-Doo Mysteries,ABC,1,Mission: Un-Doo-Able,7,Master Mind,Male,Super-Villain,Human,NA,FALSE,NA,TRUE,TRUE,FALSE,FALSE,1,Cecil,Male,Conquer
+The New Scooby-Doo Mysteries,ABC,1,The Bee Team,7,Giant Bees,Male,Animal,Bee,NA,FALSE,NA,FALSE,FALSE,TRUE,FALSE,1,Harley Finster,Male,Competition
+The New Scooby-Doo Mysteries,ABC,1,Doom Service,7.1,Ghost of Ebenezer Overview,Male,Ghost,Human,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,1,Mrs. Van Loon,Female,Theft
+The New Scooby-Doo Mysteries,ABC,1,A Code in the Nose,7.1,NA,NA,NA,NA,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,0,Codefinger,Male,Theft
+The New Scooby-Doo Mysteries,ABC,1,Ghost of the Ancient Astronauts,6.9,Zombies,Male,Undead,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,4,"Harriet Mullins,Harriet Mullin's Associate,Abdul,Punjab","Female,Male,Male,Male",Treasure
+The New Scooby-Doo Mysteries,ABC,1,The Night of Living Toys,7.2,Evil Elf,Male,Mythical,Elf,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,1,Katerina Kobald,Female,Treasure
+The New Scooby-Doo Mysteries,ABC,1,South Pole Vault,7.2,Mad Sea Lion,Male,Animal,Sea Lion,NA,FALSE,NA,FALSE,FALSE,FALSE,FALSE,1,Dr. Carlin,Male,Competition
+The New Scooby-Doo Mysteries,ABC,1,A Halloween Hassle at Dracula's Castle,8,Ghost of Dr. Van Helsing,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,"Igor,Chandra","Male,Female",Theft
+The New Scooby-Doo Mysteries,ABC,1,A Night Louse at the White House,7.5,Ghost of Abraham Lincoln,Male,Ghost,Human,NA,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,4,"Ambassador of Klopstokia,Ambassador's Wife","Male,Female",Theft
+The New Scooby-Doo Mysteries,ABC,1,Showboat Scooby,7.3,Ghost of Colonel Beauregard,Male,Ghost,Human,NA,FALSE,NA,FALSE,FALSE,TRUE,FALSE,1,Pops Baloney,Male,Treasure
+The New Scooby-Doo Mysteries,ABC,1,The 'Dooby Dooby Doo' Ado,7.3,NA,NA,NA,NA,NA,FALSE,NA,FALSE,FALSE,FALSE,FALSE,0,Lesser Band Thief,Female,Smuggling
+The New Scooby-Doo Mysteries,ABC,1,Sherlock Doo,7.6,Ghost of Sherlock Holmes,Male,Ghost,Human,FALSE,FALSE,NA,FALSE,TRUE,FALSE,FALSE,1,Mr. Stapleton,Male,Theft
+The New Scooby-Doo Mysteries,ABC,1,A Scarey Duel with a Cartoon Ghoul,7,Monster Mutt,Male,Animal,Hound,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,1,Dimwittie,Male,Theft
+The New Scooby-Doo Mysteries,ABC,1,E*I*E*I*O,7,Monster Mouse,Male,Animal,Mouse,NA,FALSE,NA,FALSE,FALSE,FALSE,FALSE,1,Parker,Male,Competition
+The New Scooby-Doo Mysteries,ABC,1,The Nutcracker Scoob,7.9,Ghost of Christmas Never,Male,Ghost,Human,FALSE,FALSE,NA,TRUE,TRUE,FALSE,FALSE,1,Nanette Musette,Female,Treasure
+The 13 Ghosts of Scooby-Doo,ABC,1,To All the Ghouls I've Loved Before,7.7,Bogle,Male,Ghost,Cartoon,NA,FALSE,NA,FALSE,FALSE,FALSE,FALSE,5,NA,NA,Assistance
+The 13 Ghosts of Scooby-Doo,ABC,1,Scoobra Kadoobra,7.6,Maldore the Malevolent,Male,Mythical,Demon,NA,FALSE,NA,FALSE,FALSE,TRUE,FALSE,6,NA,NA,Conquer
+The 13 Ghosts of Scooby-Doo,ABC,1,Me and My Shadow Demon,7.3,Shadow Demon,Male,Mythical,Demon,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,2,NA,NA,Conquer
+The 13 Ghosts of Scooby-Doo,ABC,1,Reflections in the Ghoulish Eye,7.2,Bogle,Male,Ghost,Cartoon,NA,FALSE,NA,FALSE,FALSE,TRUE,FALSE,3,NA,NA,Conquer
+The 13 Ghosts of Scooby-Doo,ABC,1,That's Monstertainment,7.9,Zomba,Female,Mythical,Demon,NA,FALSE,NA,FALSE,FALSE,TRUE,FALSE,2,NA,NA,Conquer
+The 13 Ghosts of Scooby-Doo,ABC,1,Ship of Ghouls,7.5,Bogel,Male,Ghost,Cartoon,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,4,NA,NA,Conquer
+The 13 Ghosts of Scooby-Doo,ABC,1,A Spooky Little Ghoul Like You,7.6,Bogel,Male,Ghost,Cartoon,NA,FALSE,NA,FALSE,FALSE,TRUE,FALSE,3,NA,NA,Conquer
+The 13 Ghosts of Scooby-Doo,ABC,1,When You Witch Upon a Star,7.1,Marcella,Female,Magician,Human,NA,FALSE,NA,FALSE,FALSE,TRUE,FALSE,4,NA,NA,Conquer
+The 13 Ghosts of Scooby-Doo,ABC,1,It's a Wonderful Scoob,7.4,Time Slime,Male,Magician,Human,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,3,NA,NA,Conquer
+The 13 Ghosts of Scooby-Doo,ABC,1,Scooby in Kwacky Land,7.7,Demondo,Male,Mythical,Demon,NA,FALSE,NA,FALSE,TRUE,FALSE,FALSE,3,NA,NA,Conquer
+The 13 Ghosts of Scooby-Doo,ABC,1,Coast-to-Ghost,7.4,Rankor,Male,Undead,Goblin,NA,FALSE,NA,FALSE,FALSE,TRUE,FALSE,5,NA,NA,Conquer
+The 13 Ghosts of Scooby-Doo,ABC,1,The Ghouliest Show on Earth,7.4,Porff. Phantazmo,Male,Magician,Human,NA,FALSE,NA,FALSE,FALSE,TRUE,FALSE,3,NA,NA,Conquer
+The 13 Ghosts of Scooby-Doo,ABC,1,Horror-Scope Scoob,7.4,Zimbulu,Male,Mythical,Demon,NA,FALSE,NA,FALSE,FALSE,TRUE,FALSE,7,NA,NA,Conquer
+Hanna-Barbera Superstars 10,Syndication,Special,Scooby-Doo Meets the Boo Brothers,7.1,Headless Horseman,Male,Undead,Human,NA,NA,NA,FALSE,FALSE,TRUE,FALSE,4,T.J. Buzby,Male,Treasure
+A Pup Named Scooby-Doo,ABC,1,A Bicycle Built for Boo,7.3,Ghost,Male,Ghost,Human,FALSE,FALSE,TRUE,FALSE,TRUE,FALSE,FALSE,1,Mr. Conrad,Male,Counterfeit
+A Pup Named Scooby-Doo,ABC,1,The Sludge Monster from the Earth's Core,7.5,Sludge Monster from the Earth's Croe,Male,Possessed Object,Sludge-Monster,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Mr. Buckston,Male,Theft
+A Pup Named Scooby-Doo,ABC,1,The Schnoock Who Took My Comic Book,8,Dr. Croaker,Male,Animal,Frog,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Wendel McWendel,Male,Theft
+A Pup Named Scooby-Doo,ABC,1,Wanted Cheddar Alive,7.5,Cheese Monster,Male,Possessed Object,Cheese,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,Larry P. Acme,Male,Competition
+A Pup Named Scooby-Doo,ABC,1,For Letter or Worse,7.4,Ghost of Al Cabone,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,1,Prestina,Female,Competition
+A Pup Named Scooby-Doo,ABC,1,The Babysitter from Beyond,7.6,Boogedy Bones,Male,Undead,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,"Molly the Moll,Manny the Mauler","Female,Male",Theft
+Hanna-Barbera Superstars 10,Syndication,Special,Scooby-Doo and the Ghoul School,6.9,Revolta,Female,Magician,Human,NA,NA,NA,FALSE,TRUE,TRUE,FALSE,4,NA,NA,Abduction
+A Pup Named Scooby-Doo,ABC,1,Snow Place Like Home,7.8,Ice Demon,Male,Possessed Object,Ice,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Mr. Forester,Male,Natural Resource
+A Pup Named Scooby-Doo,ABC,1,"Now Museum, Now You Don't",7.7,Samurai Ghost,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Dr. Dayton,Male,Theft
+A Pup Named Scooby-Doo,ABC,1,Scooby Dude,7,Headless Skateboarder,Male,Undead,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,"Sandy Sneakers,Al","Female,Male",Smuggling
+A Pup Named Scooby-Doo,ABC,1,Ghost Who's Coming to Dinner,7.5,Boobeard,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Jack,Male,Competition
+Hanna-Barbera Superstars 10,Syndication,Special,Scooby-Doo! and the Reluctant Werewolf,6.9,Count Dracula,Male,Undead,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,19,NA,NA,Competition
+A Pup Named Scooby-Doo,ABC,1,The Story Stick,6.9,Totem Spirit,Male,Possessed Object,Totem,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,Mr. Ryan,Male,Competition
+A Pup Named Scooby-Doo,ABC,1,Robopup,7.2,Ghost of Chef Pierre Goulash,Male,Ghost,Human,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,1,Mr. Gordon,Male,Theft
+A Pup Named Scooby-Doo,ABC,1,Lights...Camera...Monster,7.5,Stinkweed,Male,Plant,Plant-Monster,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Vincent Thorn,Male,Theft
+A Pup Named Scooby-Doo,ABC,2,Curse of the Collar,7.7,Ghost of Buster McMutt Mauler,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Mr. Trixenstuff,Male,Theft
+A Pup Named Scooby-Doo,ABC,2,The Return of Commander Cool,7.7,Alien,Male,Extraterrestrial,Alien,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Barbara Simone,Female,Theft
+A Pup Named Scooby-Doo,ABC,2,The Spirit of Rock'n Roll,7.8,Ghost of Purvis Parker,Male,Undead,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Mr. Dilton,Male,Theft
+A Pup Named Scooby-Doo,ABC,2,Chickenstein Lives,7.5,Chickenstein,Male,Undead,Chicken,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Casmer Codwaller,Male,Smuggling
+A Pup Named Scooby-Doo,ABC,2,Night of the Living Burger,7.6,Burger Monster,Male,Possessed Object,Burger,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Skippy Johnson,Male,Competition
+A Pup Named Scooby-Doo,ABC,2,The Computer Walks Among Us,7.7,Dinkley 2000,Male,Mechanical,Computer,FALSE,FALSE,TRUE,FALSE,TRUE,FALSE,FALSE,1,Bruce Wormsley,Male,Competition
+A Pup Named Scooby-Doo,ABC,2,Don Gone Scooby,7.2,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,0,Paula P. Casso,Female,Assistance
+A Pup Named Scooby-Doo,ABC,2,"Terror, Thy Name is Zombo",7.8,Ghost of Zombo,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,Joey Jipner,Male,Competition
+A Pup Named Scooby-Doo,ABC,3,Night of the Boogey Biker,7.1,Boogey Biker,Male,Undead,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Red Herring,Male,Assistance
+A Pup Named Scooby-Doo,ABC,3,Dawn of the Spooky Shuttle Scare,7.1,Astronaut Ghost,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Simon Simons,Male,Competition
+A Pup Named Scooby-Doo,ABC,3,Horror of the Haunted Hairpiece,6.9,Bigwig,Male,Possessed Object,Hair,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Crusty Baker,Male,Competition
+A Pup Named Scooby-Doo,ABC,3,Wrestle Maniacs,7.2,Ghost of the Hooded Heifer,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Herbert Blaum,Male,Competition
+A Pup Named Scooby-Doo,ABC,4,The Were-Doo of Doo Manor,7.2,Nasty-Doo,Male,Animal,Hound,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Proff. Digmi,Male,Treasure
+A Pup Named Scooby-Doo,ABC,4,Catcher on the Sly,6.6,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,Buster McMuttMauler,Male,Abduction
+A Pup Named Scooby-Doo,ABC,4,The Ghost of Mrs. Shusham,6.6,Ghost of Mrs. Shusham,Female,Ghost,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,Bernice Binder,Female,Theft
+A Pup Named Scooby-Doo,ABC,4,The Wrath of Waitro,6.6,NA,NA,NA,NA,NA,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,0,NA,NA,NA
+A Pup Named Scooby-Doo,ABC,4,Mayhem of the Moving Mollusk,7.2,Moving Mollusk,Male,Animal,Snail,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Lester Leonard,Male,Competition
+TV Special,TBC,Special,Arabian Nights,5.8,NA,NA,NA,NA,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,0,NA,NA,NA
+Johnny Bravo,Cartoon Network,Crossover,Bravo Dooby-Doo,8.4,Ghostly Gardener,Male,Undead,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Jebidisa Bravo,Female,Trespassing
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo on Zombie Island,7.8,Ghost of Morgan Moonscar,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,7,NA,NA,Food
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo and the Witch's Ghost,7.3,Ben Ravencroft,Male,Magician,Human,TRUE,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,5,NA,NA,Conquer
+The Scooby-Doo Project,Cartoon Network,Special,The Scooby-Doo Project,7.4,Casper County Monster,Male,Animal,Forest-Monster,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,Some Guy,Male,Entertainment
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo and the Alien Invaders,6.9,Aliens,Male,Extraterrestrial,Alien,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,3,"Max,Steve,Laura,Fake MP 1,Fake MP 2","Male,Male,Female,Male,Male",Natural Resource
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo and the Cyber Chase,7,Phantom Virus,Male,Possessed Object,Electric,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Bill McLemore,Male,Competition
+Night of the Living Doo,Cartoon Network,Special,Night of the Living Doo,7.2,Zombie,Male,Undead,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,3,Jabberjaw,Male,Competition
+Warner Bros. Picture,Warner Bros. Picture,Movie,Scooby-Doo,5.1,Demons,Male,Mythical,Demon,FALSE,TRUE,FALSE,FALSE,TRUE,FALSE,FALSE,10,"Scrappy-Doo,N' Goo Tuana,Zarkos,Short Henchman","Male,Male,Male,Male",Conquer
+"Harvey Birdman, Attorney at Law",Adult Swim,Crossover,Shaggy Busted,8.1,Green Monster,Male,Plant,Weed,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,Old Man Bakov,Male,Competition
+What's New Scooby-Doo?,The WB,1,There's No Creature Like Snow Creature,7.5,Snow Creature,Male,Animal,Ice-Monster,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,Avalanche Anderson,Male,Competition
+What's New Scooby-Doo?,The WB,1,3-D Struction,7.4,Dinosaur Spirit,Male,Animal,Dinosaur,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,"Luis Cepeda,Heather Lane","Male,Female",Natural Resource
+What's New Scooby-Doo?,The WB,1,Space Ape and the Cape,7.6,The Alien,Male,Extraterrestrial,Alien,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Janet Lawrence,Female,Competition
+What's New Scooby-Doo?,The WB,1,Big Scare in the Big Easy,7.7,Ghost of the Leland Brothers,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,2,Crawdad Mike,Male,Competition
+What's New Scooby-Doo?,The WB,1,"It's Mean, It's Green, It's the Mystery Machine",7.6,The Mystery Machine,Female,Possessed Object,Vehicle,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,Susan Dinwiddle,Female,Competition
+What's New Scooby-Doo?,The WB,1,Riva Ras Regas,7.5,Ghost of Rufus Raucaus,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Phylidia Flanders,Female,Competition
+What's New Scooby-Doo?,The WB,1,Roller Ghoster Ride,7.7,Roller Ghoster,Male,Animal,Beast,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Terry,Female,Competition
+What's New Scooby-Doo?,The WB,1,"Safari, So Goodie!",7.1,Jungle Demons,Male,Animal,Animal,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,"Honey Honsecker,Henry Honsecker","Female,Male",Smuggling
+What's New Scooby-Doo?,The WB,1,She Sees Sea Monsters by the Sea Shore,7.1,Motoshondu,Female,Animal,Sea-Monster,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Crunch Granville,Male,Preservation
+What's New Scooby-Doo?,The WB,1,A Scooby-Doo! Christmas,7.5,Headless Snowman,Male,Possessed Object,Snow-Man,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Proff. William Fagen Higginson,Male,Treasure
+What's New Scooby-Doo?,The WB,1,Toy Scary Boo,7.7,Spaceman Swintons,Male,Mechanical,Toy,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,3,Walter Claphammer,Male,Treasure
+What's New Scooby-Doo?,The WB,1,Lights! Camera! Mayhem!,7.5,Faceless Phantom,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,1,Vincent Wong,Male,Competition
+What's New Scooby-Doo?,The WB,1,Pompii and Circumstance,7.1,Undead,Male,Ancient,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"Captain Guzman,Ugo DiRinaldi","Male,Male",Competition
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! and the Legend of the Vampire,6.6,Yowie Yahoo,Male,Undead,Human,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,4,"Russell,Harry,Barry","Male,Male,Male",Competition
+What's New Scooby-Doo?,The WB,1,The Unnatural,7.3,Baseball Specter,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,1,Bob Taylor,Male,Competition
+What's New Scooby-Doo?,The WB,2,Big Appetite in Little Tokyo,7.2,Ancient One,Male,Magician,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,2,Proff. Pomfrit,Male,Competition
+What's New Scooby-Doo?,The WB,2,Mummy Scares Best,7.6,Mummy of Pharaoh Scamses,Male,Undead,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,8,"Qasl Al-Famir,Madamoiselle Chantal","Male,Female",Competition
+What's New Scooby-Doo?,The WB,2,The Fast and the Wormious,7.4,Gusano Grande,Male,Animal,Worm,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Gibby Norton,Male,Competition
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! and the Monster of Mexico,6.5,Chupacabra,Male,Animal,Chupacabra,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,7,"Mr. Smiley,Charlene","Male,Female",Competition
+What's New Scooby-Doo?,The WB,2,High-Tech House of Horrors,7.5,Jeevens,Male,Mechanical,Robot,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,NA,NA,Competition
+What's New Scooby-Doo?,The WB,2,The Vampire Strikes Back,7.4,Baron Fortescu,Male,Undead,Human,TRUE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,"Baron Fortescu,Steve Fortescu","Male,Male",Competition
+What's New Scooby-Doo?,The WB,2,A Scooby-Doo Halloween,7.6,Scarecrows,Male,Possessed Object,Human,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,2,Marcy,Female,Competition
+What's New Scooby-Doo?,The WB,2,Homeward Hound,7.2,Cat Creature,Male,Animal,Cat,FALSE,TRUE,FALSE,TRUE,TRUE,FALSE,FALSE,1,"Meadow,Scar,Skull","Female,Male,Male",Competition
+What's New Scooby-Doo?,The WB,2,The San Franpsycho,7.3,San Franpsycho,Male,Ancient,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Rutie Banez,Female,Competition
+What's New Scooby-Doo?,The WB,2,Simple Plan and the Invisible Madman,7.5,Invisible Man,Male,Disguised,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"Zeke Zillon,Jack Hunter,Gibby Norton,Eve De La Faye","Male,Male,Male,Female",Competition
+What's New Scooby-Doo?,The WB,2,Recipe for Disaster,7.5,Scooby Snack Monster,Male,Possessed Object,Scooby Snack,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,2,"Penelope Bailey,Trudey Lowe","Female,Female",Competition
+What's New Scooby-Doo?,The WB,2,Large Dragon at Large,7.5,Glasburgh Dragon,Male,Mythical,Dragon,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Jamison Steven Ripley,Male,Treasure
+What's New Scooby-Doo?,The WB,2,Uncle Scooby and Antarctica,7.4,Fish Creature,Male,Animal,Fish,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Monroe Hopper,Male,Preservation
+What's New Scooby-Doo?,The WB,2,"New Mexico, Old Monster",7.2,Wakumi,Male,Animal,Bird,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,2,Henry Thornwald,Male,Preservation
+Warner Bros. Picture,Warner Bros. Picture,Movie,Scooby-Doo 2: Monsters Unleashed,5.1,Masked Figure,Male,Disguised,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,11,"Dr. Jonathan Jacobo,Ned","Male,Male",Competition
+What's New Scooby-Doo?,The WB,2,It's All Greek to Scooby,7.4,Centaur,Male,Mythical,Centaur,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,1,Susie Smythe,Female,Treasure
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! and the Loch Ness Monster,6.7,Loch Ness Monster,Female,Mythical,Dinosaur,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,2,"Prof. Fiona Pembrooke,Colin Haggard,Angus Haggard","Female,Male,Male",Competition
+What's New Scooby-Doo?,The WB,3,Fright House of a Lighthouse,8,Creepy Keeper,Male,Undead,Human,TRUE,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,2,"Crusty McPeet,Verona Dempsey","Male,Female",Competition
+What's New Scooby-Doo?,The WB,3,"Go West, Young Scoob",7.2,Sheriff,Male,Mechanical,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,3,Gibby Norton,Male,Competition
+Warner Home Video,Warner Home Video,Movie,"Aloha, Scooby-Doo!",6.4,Wiki-Tiki,Male,Ancient,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,2,"Snookie Waeawa,Manu Tuiama","Female,Male",Competition
+What's New Scooby-Doo?,The WB,3,A Scooby-Doo Valentine,7.5,Clone Fred,Male,Mechanical,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,5,J.C. Chasez,Male,Competition
+What's New Scooby-Doo?,The WB,3,Wrestle Maniacs,7.4,Titanic Twist,Male,Undead,Human,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,"Curt Crunch,Connie Crunch","Male,Female",Competition
+What's New Scooby-Doo?,The WB,3,Ready to Scare,7.5,Gargoyle,Male,Possessed Object,Gargoyle,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"Danica LeBlake,Guy L'Avorton","Female,Male",Competition
+What's New Scooby-Doo?,The WB,3,Farmed & Dangerous,7.3,Demon Farmer,Male,Undead,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Neville Poppenbacher,Male,Competition
+What's New Scooby-Doo?,The WB,3,Diamonds Are a Ghoul's Best Friend,7,Frozen Fiend,Male,Undead,Human,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Galina Korzhakov,Female,Theft
+What's New Scooby-Doo?,The WB,3,A Terrifying Round with a Menacing Metallic Clown,7.6,Menacing Metallic Clown,Male,Mechanical,Human,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,Mayor Smith Snipper,Male,Competition
+What's New Scooby-Doo?,The WB,3,Camp Comeoniwannascareya,7.5,Toxic Terror,Male,Possessed Object,Toxic,NA,NA,NA,TRUE,TRUE,FALSE,FALSE,1,Grey,Female,Preservation
+What's New Scooby-Doo?,The WB,3,Block-Long Hong Kong Terror,7.4,Dragon,Male,Mythical,Dragon,TRUE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,Wu,Male,Competition
+What's New Scooby-Doo?,The WB,3,"Gentlemen, Start Your Monsters!",7.3,Skeleton Driver,Male,Undead,Human,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,"Jimmy,Cindy","Male,Female",Competition
+What's New Scooby-Doo?,The WB,3,Gold Paw,7.4,Gold Monster,Male,Possessed Object,Gold,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Drill Sergeant Payne,Male,Competition
+What's New Scooby-Doo?,The WB,3,Reef Grief!,7.5,Coral Creature,Male,Plant,Coral,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,Spencer Johnson,Male,Competition
+Warner Home Video,Cartoon Network,Movie,Scooby-Doo! in Where's my Mummy?,6.7,Ghost of Cleopatra,Female,Undead,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,3,"Velma Dinkley,Prince Omar Karam","Female,Male",Preservation
+What's New Scooby-Doo?,Cartoon Network,3,E-Scream,7.4,Osomons,Male,Animal,Osomons,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Simulation
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! Pirates Ahoy!,6.7,Cptn. Skunk Beard,Male,Undead,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,4,"Biff Wellington,Mr. Mysterio","Male,Male",Natural Resource
+Shaggy & Scooby-Doo Get a Clue!,The CW,1,Shags to Riches,6.1,Dr. Phineus Phibes,Male,Super-Villain,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,15,NA,NA,Theft
+Shaggy & Scooby-Doo Get a Clue!,The CW,1,More Fondue for Scooby-Doo,5,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,13,NA,NA,Conquer
+Shaggy & Scooby-Doo Get a Clue!,The CW,1,High Society Scooby,6,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,7,NA,NA,Conquer
+Shaggy & Scooby-Doo Get a Clue!,The CW,1,Party Arty,5.9,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,4,NA,NA,Abduction
+Shaggy & Scooby-Doo Get a Clue!,The CW,1,Smart House,5.9,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,7,NA,NA,Conquer
+Shaggy & Scooby-Doo Get a Clue!,The CW,1,Lightning Strikes Twice,5.5,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,11,NA,NA,Conquer
+Shaggy & Scooby-Doo Get a Clue!,The CW,1,Don't Feed the Animals,5.8,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,TRUE,FALSE,7,NA,NA,Treasure
+Shaggy & Scooby-Doo Get a Clue!,The CW,1,Mysterty of the Missing Mystery Solvers,6.9,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,TRUE,FALSE,FALSE,3,NA,NA,Abduction
+Shaggy & Scooby-Doo Get a Clue!,The CW,1,Chefs of Steel,5.1,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,6,NA,NA,Competition
+Shaggy & Scooby-Doo Get a Clue!,The CW,1,Almost Ghosts,6.1,Dr. Phineus Phibes,Male,Super-Villain,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,6,NA,NA,Theft
+Shaggy & Scooby-Doo Get a Clue!,The CW,1,Pole to Pole,6.1,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,11,NA,NA,Conquer
+Shaggy & Scooby-Doo Get a Clue!,The CW,1,Big Trouble,5.9,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,9,NA,NA,Conquer
+Shaggy & Scooby-Doo Get a Clue!,The CW,1,Operation Dog and Hippy Boy,5.1,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,FALSE,5,NA,NA,Conquer
+Warner Home Video,Cartoon Network,Movie,"Chill Out, Scooby-Doo!",6.7,Abominable Snowman,Male,Animal,Ice-Monster,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,1,Minga Sherpa,Female,Competition
+Shaggy & Scooby-Doo Get a Clue!,The CW,2,Shaggy and Scooby World,5.3,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,10,NA,NA,Conquer
+Shaggy & Scooby-Doo Get a Clue!,The CW,2,Almost Purr-fect,5.2,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,8,NA,NA,Theft
+Shaggy & Scooby-Doo Get a Clue!,The CW,2,Inside Job,5.9,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,10,NA,NA,Conquer
+Shaggy & Scooby-Doo Get a Clue!,The CW,2,Zoinksman,5.5,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,13,NA,NA,Conquer
+Shaggy & Scooby-Doo Get a Clue!,The CW,2,The Many Faces of Evil,5.4,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,11,NA,NA,Conquer
+Shaggy & Scooby-Doo Get a Clue!,The CW,2,Crusin' for a Brusin',5.6,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,4,NA,NA,Conquer
+Shaggy & Scooby-Doo Get a Clue!,The CW,2,There's a Doctor in the House,5.5,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,8,NA,NA,Conquer
+Shaggy & Scooby-Doo Get a Clue!,The CW,2,Super Scary Movie Night,5.4,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,12,NA,NA,Conquer
+Shaggy & Scooby-Doo Get a Clue!,The CW,2,Runaway Robi,4.8,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,13,NA,NA,Conquer
+Shaggy & Scooby-Doo Get a Clue!,The CW,2,Don't Get a Big Head,4.6,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,9,NA,NA,Conquer
+Shaggy & Scooby-Doo Get a Clue!,The CW,2,Scooby Dudes,6.2,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,9,NA,NA,Conquer
+Shaggy & Scooby-Doo Get a Clue!,The CW,2,Zoinks the Wonder Dog,5.1,Zoinks,Male,Mechanical,Robot,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,8,NA,NA,Conquer
+Shaggy & Scooby-Doo Get a Clue!,The CW,2,Uncle Albert Alert,5.8,Dr. Phineus Phibes,Male,Super-Villain,Human,NA,NA,NA,FALSE,FALSE,FALSE,TRUE,12,NA,NA,Conquer
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! and the Goblin King,6.4,Amazing Krudsky,Male,Mythical,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,6,NA,NA,Conquer
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! and the Samurai Sword,6.5,Black Samurai,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,2,"Mirimoto,Miyumi,Sojo","Female,Female,Male",Conquer
+Warner Home Video,Cartoon Network,Movie,Scooby-Doo! The Mystery Begins,5.3,Specter,Male,Disguised,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,3,Principal Deedle,Male,Treasure
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! Abracadabra-Doo,7.1,Gryphon,Male,Mythical,Griffin,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,2,"Marlon Merlin,Amos,Calvin Curdles","Male,Male,Male",Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,Beware the Beast From Below,7.9,Slime Mutant,Male,Possessed Object,Slime-Monster,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Professor Emmanuel Raffalo,Male,Theft
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,The Creeping Creatures,7.8,Creeping Creatures,Male,Animal,Alligator,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,3,"Grady Gator,Greta Gator,Gunther Gator","Male,Female,Male",Counterfeit
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,The Secret of the Ghost Rig,7.7,Ghost Truck,Male,Possessed Object,Truck,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Rung Ladderton,Male,Theft
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,Revenge of the Man Crab,7.7,Man-Crab,Male,Animal,Crab,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Bud Shelton,Male,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,The Song of Mystery,8,Que Horrifico,Male,Ancient,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,Mary Anne Gleardan,Female,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,The Legend of Alice May,8.5,Ghost Girl,Female,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Alice May,Female,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,In Fear of the Phantom,8.2,Phantom,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Daniel Prezette,Male,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,The Grasp of the Gnome,7.8,Gnome,Male,Mythical,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Gill Littlefoot,Male,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,Battle of the Humungonauts,7.6,Green Humungonaut,Male,Animal,Ape,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,"Max Minner,Jax Minner","Male,Male",Competition
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! Camp Scare,7.3,Woodsman,Male,Undead,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,3,"Babyface Boretti,Ranger Knudsen","Male,Male",Treasure
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,Howl of the Fright Hound,8.2,Fright Hound,Male,Mechanical,Hound,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Mrs. Wyatt,Female,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,The Secret Serum,8.1,Vampire,Female,Undead,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Sheila Altoonian,Female,Theft
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,The Shrieking Madness,8.4,Char Gar Gothakon,Male,Extraterrestrial,Squid,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Howard E. Roberts,Male,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,When the Cicada Calls,8,Cicada Creature,Male,Animal,Cicada,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Grandma Moonbeam,Female,Preservation
+Warner Home Video,Cartoon Network,Movie,Scooby-Doo! Curse of the Lake Monster,4.9,Wanda Grubwort,Female,Magician,Human,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,2,NA,NA,Conquer
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,Mystery Solvers Club State Finals,8.2,Lord Infernicus,Male,Undead,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Funky Phantom,Male,Imagination
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,The Wild Brood,7.7,Shadowy Orc,Male,Mythical,Orc,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Maxwell,Male,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,Where Walks Aphrodite,8.2,Aphrodite,Female,Mythical,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Amanda Smythe,Female,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,Escape from Mystery Manor,8.8,Danny Darrow,Male,Ancient,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Preservation
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,The Dragon's Secret,8.2,White Wizard,Male,Magician,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"Mr. Wang,Mai Le","Male,Female",Theft
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,Nightfright,8.5,Nightfright,Male,Mythical,Demon,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Argus Fentonpoof,Male,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,The Siren's Song,8.1,Fish Freaks,Male,Animal,Fish,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,4,Ernesto,Male,Natural Resource
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,Menace of the Manticore,8.2,Manticore,Male,Mythical,Manticore,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Hotdog Water,Female,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,Attack of the Headless Horror,8.1,Headless Horror,Male,Ancient,Jungle-Monster,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Marion Spartan,Female,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,A Haunting in Crystal Cove,8.6,Shadowy Figure,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Professor Pericles,Male,Theft
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,Dead Justice,8.2,Ghost of Dead Justice,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Deputy Bucky,Male,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,Pawn of Shadows,8.8,Obliteratrix,Female,Undead,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Alice May,Female,Theft
+Scooby-Doo Mystery Incorporated,Cartoon Network,1,All Fear the Freak,9.2,Freak of Crystal Cove,Male,Ancient,Beast,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Mayor Fred Jones Sr.,Male,Theft
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! Legend of the Phantosaur,6.8,Phantosaurs,Male,Ghost,Appalachiosaurus,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,"Prof. Svankmajer,Winsor,Ms. Deitch,Mr. Babbit,Grad Students","Female,Male,Female,Male,Male",Natural Resource
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! Music of the Vampire,6.5,Lord Valdronya,Male,Undead,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"Vincent Van Helsing,Bram","Male,Male",Competition
+Warner Home Video,Warner Home Video,Special,Scooby-Doo! Spooky Games,6.9,Fortius,Male,Possessed Object,Human,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,FALSE,1,Jack Riggens,Male,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,The Night the Clown Cried,8.5,Crybaby Clown,Male,Disguised,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,1,NA,NA,NA
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,The House of the Nightmare Witch,7.9,Baba Yaga House,Male,Possessed Object,House,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,Curator Vronsky,Male,Smuggling
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,The Night the Clown Cried II - Tears of Doom,8.4,Crybaby Clown,Male,Disguised,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Baylor Hotner,Male,Abduction
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,Web of the Dreamweaver!,8.2,Dreamweaver,Male,Magician,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Horbert Feist,Male,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,The Hodag of Horror,8.4,Hodag of Horror,Male,Animal,Beast,TRUE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Ned Fussbuster,Male,Theft
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,Art of Darkness,7.7,Junk,Male,Mechanical,Trash,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Butch Firbanks,Male,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,The Gathering Gloom,8.2,Graveyard Ghoul,Male,Undead,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Evallo von Meanskrieg,Male,Natural Resource
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,Night on Haunted Mountain,8.3,Dark Lilith,Female,Mythical,Demon,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,TRUE,1,Hotdog Water,Female,Treasure
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,Grrim Judgment,8.3,Hebediah Grim,Male,Undead,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,"Gary,Ethan","Male,Male",Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,Night Terrors,9.1,Fiend,Male,Mythical,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Dan Fluunk,Male,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,The Midnight Zone,8.7,Kriegstaffebot,Male,Mechanical,Robot,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,2,Professor Pericles,Male,Theft
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,Scarebear,8.2,Scarebear,Male,Animal,Bear,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Benson Fuhrman,Male,Preservation
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,Wrath of the Krampus,8.9,Krampus,Male,Mythical,Krampus,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,1,"Fred Jones Jr.,Daphnie Blake,Velma Dinkley,Shaggy Rodgers,Scooby-Doo,Sheriff Bronson Stone,Mayor Janet Nettles,Mary Anne Gleardan,Fred Jones Sr.,Jason Wyatt,Hotdog Water","Male,Female,Female,Male,Male,Male,Female,Female,Male,Male,Female",Theft
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,Heart of Evil,7.6,Dragon,Male,Mechanical,Dragon,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"Dr. Zin,Jenny","Male,Female",Theft
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,Theater of Doom,8.6,Mummy of Friar Serra,Male,Undead,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,George Avocados,Male,Theft
+Warner Home Video,Warner Home Video,Movie,Big Top Scooby-Doo!,6.9,Werewolf,Male,Animal,Human,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,FALSE,4,"Whitney Doubleday,Archambault","Male,Male",Theft
+Warner Home Video,Warner Home Video,Special,Scooby-Doo! Haunted Holidays,7,Sinister Snowman,Male,Possessed Object,Snow-Man,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,Fabian Menkle,Male,Competition
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! Mask of the Blue Falcon,6.8,Mr. Hyde,Male,Super-Villain,Human,TRUE,TRUE,TRUE,FALSE,TRUE,FALSE,FALSE,1,Jack Rabble,Male,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,Aliens Among Us,8,Grey Alien,Male,Extraterrestrial,Alien,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,3,"Traveler O'Flaherty,Connor O'Flaherty,Sheela O'Flaherty","Male,Male,Female",Theft
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,The Horrible Herd,8.3,Skull Cattles,Male,Undead,Bull,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,Professor Pericles,Male,Theft
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,Dance of the Undead,8,Rude Boy and the Ska-Tastics,Male,Undead,Human,FALSE,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE,4,"Rude Boy and the Ska-Tastics,Rude Boy and the Ska-Tastics,Rude Boy and the Ska-Tastics,Rude Boy and the Ska-Tastics","Male,Male,Male,Male",Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,The Devouring,7.8,Gluton Demon,Male,Mythical,Demon,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,Francilee Jackson,Female,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,Stand and Deliver,8.3,Dandy Highwayman,Male,Disguised,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Librarian,Male,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,The Man in the Mirror,8.9,Evil Fred,Male,Disguised,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,"Brad Chiles,Judy Reeves","Male,Female",Theft
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,Nightmare in Red,8.9,Monstrous Freak,Male,Animal,Beast,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Fernando El Aguirre,Male,Preservation
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,Dark Night of Hunters,8.4,Priestess,Female,Magician,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Prof. Enrique Andelusossa,Male,Competition
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,Gates of Gloom,8.7,Kriegstaffebot,Male,Mechanical,Robot,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,1,Professor Pericles,Male,Treasure
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,Through the Curtain,9,Evil Entity,Male,Mythical,Element,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Conquer
+Scooby-Doo Mystery Incorporated,Cartoon Network,2,Come Undone,9.3,Evil Entity,Male,Mythical,Element,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,2,NA,NA,Conquer
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo Adventure: The Mystery Map!,5.1,Ye Phantom Parrot,Male,Animal,Bird,TRUE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,2,"Stu Stukowski,Shirley Stukowski","Male,Female",Treasure
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! Stage Fright,7.1,Phantom,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"Steve Trilby,Lance Damon,Mel Richmond,Dewey Ottoman,Brick Pimiento","Male,Male,Male,Male,Male",Theft
+Warner Home Video,Warner Home Video,Special,Scooby-Doo! and the Spooky Scarecrow,7.3,Cornfield Clem,Male,Possessed Object,Scarecrow,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Abner,Male,Theft
+Warner Home Video,Warner Home Video,Special,Scooby-Doo! Mecha Mutt Menace,6.5,Mecha Mutt,Male,Mechanical,Hound,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,1,Melanie Staples,Female,Competition
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! Wrestlemania Mystery,6.3,Ghost Bear,Male,Ghost,Bear,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,1,Cookie,Male,Competition
+Warner Home Video,Warner Home Video,Special,Scooby-Doo! Ghastly Goals!,6.6,Eshu,Male,Animal,Beast,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Reynaldo,Male,Theft
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! Frankencreepy,6.7,Ghost of the Baron,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,"C.L. Magnus,Lila,Cuthbert Crawls,Mama Miones","Male,Female,Male,Female",Competition
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! Moon Monster Madness,6.5,Alien,Male,Extraterrestrial,Alien,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Shannon Lucas,Female,Competition
+Warner Home Video,Warner Home Video,Special,Scooby-Doo! and the Beach Beastie,7.1,Sea Monster,Male,Possessed Object,Water,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Grafton Brownstone,Male,Theft
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! KISS: Rock and Roll Mystery,6.5,Witch,Female,Magician,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,4,Delilah Domino,Female,Theft
+"Be Cool, Scooby-Doo!",Cartoon Network,1,Mystery 101,7.9,Ghost of Elias Kingston,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"Mitchell Simons,Joe Simons","Male,Male",Competition
+"Be Cool, Scooby-Doo!",Cartoon Network,1,Game of Chicken,7.2,Spirit of the Zatari Warrior,Male,Ancient,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Chuck Mangum,Male,Treasure
+"Be Cool, Scooby-Doo!",Cartoon Network,1,All Pawns on Deck,7.4,Sea Creature,Male,Animal,Sea-Monster,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,2,"Thorn,Dahlia","Male,Female",Treasure
+"Be Cool, Scooby-Doo!",Cartoon Network,1,Poodle Justice,7.3,Gargoyle,Male,Possessed Object,Gargoyle,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Carli,Female,Competition
+"Be Cool, Scooby-Doo!",Cartoon Network,1,Grand Scam,7.3,Ghost of Chip Braverton,Male,Ghost,Human,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Dustin Wallswreath,Male,Competition
+"Be Cool, Scooby-Doo!",Cartoon Network,1,Trading Chase,7.6,Sobek,Male,Mythical,Crocodile,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Prof. Salazar,Female,Theft
+"Be Cool, Scooby-Doo!",Cartoon Network,1,"Be Quiet, Scooby-Doo!",7.5,Crystal Crawler,Male,Animal,Cave-Monster,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,Colson McCready,Male,Competition
+"Be Cool, Scooby-Doo!",Cartoon Network,1,Party Like It's 1899,8.2,Headless Count,Male,Undead,Human,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,Bradwick Haverall,Male,Theft
+"Be Cool, Scooby-Doo!",Cartoon Network,1,Screama Donna,7.4,Ghost of the Prima Donna,Female,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Jasper Crawl,Male,Competition
+"Be Cool, Scooby-Doo!",Cartoon Network,1,Kitchen Frightmare,7.5,Yeti,Male,Animal,Yeti,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,Jack Howard,Male,Competition
+"Be Cool, Scooby-Doo!",Cartoon Network,1,"Me, Myself, and A.I.",7.5,Butler 3000,Male,Mechanical,Robot,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Mallory O'Neill,Female,Competition
+"Be Cool, Scooby-Doo!",Cartoon Network,1,Area 51 Adjacent,7.4,Alien,Male,Extraterrestrial,Alien,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,General Stall,Male,Competition
+"Be Cool, Scooby-Doo!",Cartoon Network,1,"Where There's a Will, There's a Wraith",7.5,Phantom,Male,Ghost,Human,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,1,"Ruby Lutz, Trudy Lutz","Female,Female",Inheritance
+Lego,Cartoon Network,Special,Scooby-Doo! Knight Time Terror,6.6,Black Knight,Male,Possessed Object,Object,TRUE,TRUE,TRUE,FALSE,FALSE,TRUE,FALSE,1,Kyle Grimsley,Male,Treasure
+"Be Cool, Scooby-Doo!",Cartoon Network,1,Scary Christmas,7.4,Pterodactyl,Male,Ancient,Pterodactyl,TRUE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,"David,Alistair Leventhal","Male,Male",Theft
+"Be Cool, Scooby-Doo!",Cartoon Network,1,"If You Can't Scooby-Doo the Time,Don't Scooby-Doo the Crime",7.7,Ghost of Stealin' Stan,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Stealin' Stan,Male,Theft
+"Be Cool, Scooby-Doo!",Cartoon Network,1,Gremlin on a Plane,7.8,Gremlin,Male,Mythical,Gremlin,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,1,Ed Johnson,Male,Competition
+"Be Cool, Scooby-Doo!",Cartoon Network,1,Sorcerer Snacks Scare,7.9,Sorcerer,Male,Magician,Human,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Piero,Male,Competition
+"Be Cool, Scooby-Doo!",Cartoon Network,1,Saga of the Swamp Beast,8.2,Swamp Monster,Male,Plant,Swamp-Monster,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Dwayne,Male,Theft
+"Be Cool, Scooby-Doo!",Cartoon Network,1,"Be Cold, Scooby-Doo!",7.5,Snow Monster,Male,Possessed Object,Snow-Man,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Heidi Ho Swift,Female,Preservation
+Lego,Warner Home Video,Movie,LEGO Scooby-Doo! Haunted Hollywood,5.9,Headless Horseman,Male,Undead,Human,FALSE,FALSE,TRUE,FALSE,TRUE,FALSE,FALSE,3,"Atticus Fink,Boris Carnac Jr.","Male,Male",Competition
+"Be Cool, Scooby-Doo!",Cartoon Network,1,Giant Problems,7.4,Giant,Male,Mythical,Cyclops,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Colin McQuaid,Male,Competition
+"Be Cool, Scooby-Doo!",Boomerang,1,Eating Crow,7.4,Scarecrow,Male,Possessed Object,Scarecrow,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,"Jonathan,Old Tom","Male,Male",Natural Resource
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! and WWE: Curse of the Speed Demon,6.2,Inferno,Male,Undead,Demon,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,"Triple H,Stephanie McMahon","Male,Female",Competition
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! Shaggy's Showdown,6.8,Ghost of Dapper Jack Rogers,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,1,"Kyle,Rafe","Male,Male",Theft
+"Be Cool, Scooby-Doo!",Boomerang,1,I Scooby Dooby Do,7.2,Ghost of the Cliff Bride,Female,Undead,Human,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"Kimmy's Mother,Nate's Mother","Female,Female",Competition
+"Be Cool, Scooby-Doo!",Boomerang,1,El Bandito,7.6,Spirit of El Bandito,Male,Undead,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Gustavo,Male,Treasure
+"Be Cool, Scooby-Doo!",Boomerang,1,Into the Mouth Madcap,7.2,Madcap the Killer Clown,Male,Disguised,Human,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,Oopsy,Male,Competition
+"Be Cool, Scooby-Doo!",Boomerang,1,The Norse Case Scenario,7.3,Viking Ghosts,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,3,"Donald,Edith,Ranger Mark","Male,Female,Male",Natural Resource
+"Be Cool, Scooby-Doo!",Boomerang,1,The People vs. Fred Jones,7.7,Toxic Mutant,Male,Undead,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Dayton Knight,Male,Theft
+Lego,Warner Home Video,Movie,LEGO Scooby-Doo! Blowout Beach Bash,5.6,Ghost Pirate,Male,Ghost,Human,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,2,"Rob Holdout,Laura Holdout,Chad Holdout,Krissy Holdout,Sheriff,Deputy","Male,Female,Male,Female,Male,Male",Treasure
+"Be Cool, Scooby-Doo!",Boomerang,2,Some Fred Time,8.2,Dorsal Foot,Male,Animal,Shark,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Bellington,Male,Competition
+"Be Cool, Scooby-Doo!",Boomerang,2,There Wolf,7.5,Werewolf,Male,Animal,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Miguel,Male,Theft
+"Be Cool, Scooby-Doo!",Boomerang,2,Renn Scare,7.4,Jester Monster,Male,Disguised,Human,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,Harvey,Male,Competition
+"Be Cool, Scooby-Doo!",Boomerang,2,How to Train Your Coward,7.6,Vampire,Male,Undead,Human,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,FALSE,1,"Sheriff Boon,Paco","Male,Male",Theft
+"Be Cool, Scooby-Doo!",Boomerang,2,Worst in Show,7.1,Houndbeast,Male,Animal,Hound,FALSE,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,1,Estelle Brady,Female,Competition
+"Be Cool, Scooby-Doo!",Boomerang,2,Mysteries on the Disorient Express,7.5,Grim Reaper,Male,Undead,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,8,"Tobor,Ichi,Other Spies","Male,Female,Male",Theft
+"Be Cool, Scooby-Doo!",Boomerang,2,Halloween,7.4,Baba Yaga,Female,Magician,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,2,"Mrs. Clune,Mr. Clune","Female,Male",Competition
+"Be Cool, Scooby-Doo!",Boomerang,2,The Curse of Kaniaku,7.5,Kaniaku,Male,Animal,Crab,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Mr. Kagawa,Male,Competition
+"Be Cool, Scooby-Doo!",Boomerang,2,Vote Velma,6.6,Ghost of Amos Littlefield,Male,Ghost,Human,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,Violet Oberon,Female,Competition
+"Be Cool, Scooby-Doo!",Boomerang,2,Scroogey Doo,7.7,Ghost of Jacob Marley,Male,Ghost,Human,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,4,Dr. Buggly,Male,Theft
+"Be Cool, Scooby-Doo!",Boomerang,2,In Space,8,Space Kook,Male,Extraterrestrial,Alien,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Officer Soung,Male,Natural Resource
+"Be Cool, Scooby-Doo!",Boomerang,2,Doo Not Distrub,7.9,Ghost of Mother,Female,Undead,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Josh,Male,Competition
+"Be Cool, Scooby-Doo!",Boomerang,2,Silver Scream,7.4,Ghost of Archie Barnes,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Lori Logan,Female,Competition
+"Be Cool, Scooby-Doo!",Boomerang,2,Fright of Hand,7.2,Mutant Rabbit,Male,Animal,Rabbit,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"Saul Twinkelshine,Greg Twinkelshine","Male,Male",Competition
+"Be Cool, Scooby-Doo!",Boomerang,2,Greece in the World,6.7,Arachne,Female,Mythical,Spider,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"Aeslop,Prince Shlemielius","Male,Male",Competition
+Warner Home Video,Cartoon Network,Movie,Batman: The Brave and the Bold: Bat-Mite Presents: Batman's Strangest Cases!,6.6,Crimson Cloak,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,"Clayface,The Riddler","Male,Male",Conquer
+"Be Cool, Scooby-Doo!",Boomerang,2,American Goth,7.1,Plant Monster,Male,Plant,Bush,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Dorbin,Male,Competition
+"Be Cool, Scooby-Doo!",Boomerang,2,Omelettes Are Forever,7.2,Minus,Male,Disguised,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"Bubby,Dillingsley","Female,Male",Competition
+"Be Cool, Scooby-Doo!",Boomerang,2,Ghost in the Mystery Machine,7.4,The Mystery Machine,Female,Possessed Object,Vehicle,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"Dr. Blum,Lori Walsh","Male,Female",Competition
+"Be Cool, Scooby-Doo!",Boomerang,2,Naughty or Ice,7.4,Ice Man,Male,Ancient,Human,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Mrs. Anja,Female,Theft
+"Be Cool, Scooby-Doo!",Boomerang,2,Night of the Upsetting Shorts,7.3,Ape Man,Male,Animal,Ape,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Grammy Rodgers,Female,Competition
+"Be Cool, Scooby-Doo!",Boomerang,2,Junkyard Dogs,6.9,Trash Monster,Male,Mechanical,Robot,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,Officer Mike,Male,Theft
+"Be Cool, Scooby-Doo!",Boomerang,2,Protein Titans 2,6.7,Ghost Chef,Male,Ghost,Human,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,"Zara,Megan Flemmming","Female,Female",Competition
+"Be Cool, Scooby-Doo!",Boomerang,2,World of Witchcraft,6.9,Demon of Salem,Male,Mythical,Demon,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,"Mrs. Baker,Carl Baker","Male,Female",Theft
+"Be Cool, Scooby-Doo!",Boomerang,2,Professor Huh? Part 1,7.8,Professor Huh?,Male,Disguised,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,1,NA,NA,NA
+"Be Cool, Scooby-Doo!",Boomerang,2,Professor Huh? Part 6 3/4,7.9,Professor Huh?,Male,Disguised,Human,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,1,"Rose,Rose Henchman,Rose Henchman","Female,Male, Male",Competition
+"Be Cool, Scooby-Doo!",Boomerang,2,Pizza O'Possumm's,6.8,Pizza O'Possum,Male,Mechanical,Rat,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,1,Lydia,Female,Competition
+"Be Cool, Scooby-Doo!",Boomerang,2,The Curse of Half-Beard's Booty,6.8,Half-Beard's Ghost,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,"Dr.Cutler,Oft-Injured Willy,Karen","Male,Male,Female",Treasure
+Supernatural,The CW,Crossover,Scoobynatural,9.6,Phantasm,Male,Undead,Human,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,2,Jay,Male,Competition
+Warner Home Video,Warner Home Video,Movie,Daphne & Velma,4.2,NA,NA,NA,NA,NA,FALSE,FALSE,NA,NA,FALSE,FALSE,0,"Carol,Tobias Bloom","Female,Male",Theft
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! and the Gourmet Ghost,7.3,Red Ghost,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Henry Metcalf,Male,Competition
+OK K.O.!,Cartoon Network,Crossover,Monster Party,8.1,Living Tree,Male,Plant,Tree,NA,NA,NA,NA,NA,FALSE,TRUE,1,NA,NA,NA
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! and the Curse of the 13th Ghost,6.5,Asmodeus,Male,Mythical,Demon,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Mortifer Quinch,Male,Treasure
+Scooby-Doo and Guess Who?,Boomerang,1,Revenge of the Swamp Monster,7,Swamp Monster,Male,Animal,Swamp-Monster,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Caddy,Male,Competition
+Scooby-Doo and Guess Who?,Boomerang,1,A Mystery Solving Gang Divided,7.9,Civil War Zombie Ghosts,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Jebb,Male,Treasure
+Scooby-Doo and Guess Who?,Boomerang,1,Peebles' Pet Show of Terrible Terrors!,7.9,Fish Monster,Male,Animal,Fish,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Mr. Peebles,Male,Competition
+Scooby-Doo and Guess Who?,Boomerang,1,"Elementary, My Dear Shaggy!",8.1,Screaming Skulls of London,Male,Ghost,Skull,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"Security Gaurd,Beefeater","Male,Male",Theft
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! Return to Zombie Island,5.7,Zombies,Male,Undead,Human,TRUE,TRUE,TRUE,TRUE,TRUE,FALSE,FALSE,5,"Jack,Linda,Mona,Alan Smithee,Ferry Captain,Male Greeter,Female Greeter","Male,Female,Female,Male,Male,Male,Female",Treasure
+Scooby-Doo and Guess Who?,Boomerang,1,Ollie Ollie In-Come Free!,7.3,Cat Mummy,Male,Undead,Cat,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Antique Dealer,Male,Theft
+Scooby-Doo and Guess Who?,Boomerang,1,The Scooby of a Thousand Faces!,8.1,Minotaur,Male,Mythical,Minotaur,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Curator,Male,Treasure
+Scooby-Doo and Guess Who?,Boomerang,1,The Cursed Cabinet of Professor Madds Markson,8.3,Ghost of Madds Markson,Male,Undead,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,2,Teller,Male,Entertainment
+Scooby-Doo and Guess Who?,Boomerang,1,When Urkel-Bots Go Bad!,6.5,Technomancer,Male,Magician,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Janitor,Female,Natural Resource
+Scooby-Doo and Guess Who?,Boomerang,1,The Fastest Food Fiend!,7.5,Spectral Speedster,Male,Ghost,Monster,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Bill Tally,Male,Competition
+Scooby-Doo and Guess Who?,Boomerang,1,Attack of the Weird Al-Osaurus!,7.5,Dinosaur,Male,Animal,Dinosaur,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,2,"Pete,Pete","Male,Male",Natural Resource
+Scooby-Doo and Guess Who?,Boomerang,1,"Now You Sia, Now You Don't!",7.4,Sia Doppelganger,Female,Disguised,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Sia's Trainer,Female,Theft
+Scooby-Doo and Guess Who?,Boomerang,1,Quit Clowning!,7.4,Pazzo the Ghost Clown,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,A.J. Dobbs,Male,Competition
+Scooby-Doo and Guess Who?,Boomerang,1,"What a Night, for a Dark Knight",8.7,Man-Bat,Male,Animal,Bat,FALSE,FALSE,FALSE,TRUE,TRUE,FALSE,FALSE,1,Joker,Male,Theft
+Teen Titans,Cartoon Network,Crossover,Cartoon Feud,6.4,Control Freak,Male,Super-Villain,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,NA,NA,Competition
+Warner Bros. Picture,Warner Bros. Picture,Movie,SCOOB!,5.7,Rotten Robots,Male,Mechanical,Robot,FALSE,FALSE,FALSE,TRUE,TRUE,TRUE,FALSE,4,NA,NA,Treasure
+Scooby-Doo and Guess Who?,Boomerang,1,The Nightmare Ghost of Psychic U!,8.1,Nightmare Ghost,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Cafeteria Lady,Female,Inheritance
+Scooby-Doo and Guess Who?,Boomerang,1,"The Sword, the Fox and the Scooby-Doo!",8.8,Fox Monster,Male,Animal,Fox,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Coach Roachner,Male,Theft
+Scooby-Doo and Guess Who?,Boomerang,1,One Minuite Mysteries!,7.9,Miner Forty-Niner,Male,Ancient,Human,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,12,"Hank,Captain Cutler,Henry Bascomb,Mr. Greenway,C.L. Magnus,Mr.Wickles,Simone,Buck Masters,Bluestone the Great,Mr. Carswell,Trickster","Male,Male,Male,Male,Male,Male,Female,Male,Male,Male,Male",Competition
+Scooby-Doo and Guess Who?,Boomerang,1,Hollywood Knights!,8.1,Ghost of the Doom Bringer,Male,Possessed Object,Suit,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Jimmy,Male,Inheritance
+Scooby-Doo and Guess Who?,Boomerang,1,The New York Underground!,7.8,Gator Man Monster,Male,Animal,Alligator,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Poetry Slam Promoter,Male,Treasure
+Scooby-Doo and Guess Who?,Boomerang,1,Fear the Fire Beast!,7.7,Fire Monster of Mount Etna,Male,Animal,Fire-Monster,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Nana,Female,Competition
+Scooby-Doo and Guess Who?,Boomerang,1,Too Many Dummies!,8.2,Crazy Carl,Male,Possessed Object,Puppet,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Baz Bozzington,Male,Competition
+Scooby-Doo and Guess Who?,Boomerang,1,Dance Matron of Mayhem,7.6,Ghost of Madame Zobrinsky,Female,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Madame Zobrinsky,Female,Competition
+Scooby-Doo and Guess Who?,Boomerang,1,The Wedding Witch of Wainsly Hall!,8.6,Wedding Witch of Wainsly Hall,Female,Magician,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Food Truck Chef Lady,Female,Theft
+Scooby-Doo and Guess Who?,Boomerang,1,A Run Cycle Through Time!,7.9,Chronobeast,Male,Animal,Chronobeast,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,2,Malcolm McDowell,Male,Simulation
+Scooby-Doo and Guess Who?,Boomerang,1,I Put a Hex on You!,8.4,Ghost of Ester Moonkiller,Female,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Xander,Female,Competition
+Scooby-Doo and Guess Who?,Boomerang,1,The High School Wolfman's Musical Lament!,7.6,Werewolf,Male,Animal,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Christian Slater,Male,Competition
+Scooby-Doo and Guess Who?,Boomerang,1,Space Station Scooby,8.2,Tardigrade Monster,Male,Animal,Tardigrade,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,"Jacques Pierre,Pierre Jacques","Male,Male",Theft
+Scooby-Doo and Guess Who?,Boomerang,2,"The Phantom, the Talking Dog and the Hot Hot Hot Sauce!",NA,Ghost of Tallis Taggert,Male,Ghost,Human,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,1,John Lupointe,Male,Treasure
+Scooby-Doo and Guess Who?,Boomerang,2,The Last Inmate!,NA,Ghost of Jean Lebeau,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,"Jeremy Snickerson,Jeanene Snickersen","Male,Female",Treasure
+Scooby-Doo and Guess Who?,Boomerang,2,The Horrible Haunted Hospital of Dr. Phineas Phrag!,NA,Phineas Phrag Monster,Male,Animal,Beast,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Big Bob McAllister,Male,Natural Resource
+Scooby-Doo and Guess Who?,Boomerang,2,The Hot Dog Dog!,NA,Gnarled One,Male,Plant,Tree,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Big Eddy Eats,Male,Competition
+Scooby-Doo and Guess Who?,Boomerang,2,A Moveable Mystery!,NA,Gargoyle,Male,Possessed Object,Gargoyle,TRUE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Cache Blanc,Male,Theft
+Scooby-Doo and Guess Who?,Boomerang,2,The Feast of Dr. Frankenfooder!,NA,Frankenfooder Monster,Male,Possessed Object,Fruit,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,Alton Brown,Male,Competition
+Scooby-Doo and Guess Who?,Boomerang,2,A Fashion Nightmare,NA,Elevator Operator Ghost,Male,Ghost,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Marla,Female,Theft
+Scooby-Doo and Guess Who?,Boomerang,2,Scooby on Ice!,NA,Snow Devil,Male,Animal,Yeti,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Johann Stever,Male,Natural Resource
+Scooby-Doo and Guess Who?,Boomerang,2,Caveman on the Half-Pipe,NA,Caveman,Male,Ancient,Human,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Ski Instructor,Male,Treasure
+Scooby-Doo and Guess Who?,Boomerang,2,The Crown Jewel of Boxing!,NA,Robot,Male,Mechanical,Robot,FALSE,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,1,Caterer,Male,Treasure
+Scooby-Doo and Guess Who?,Boomerang,2,The Internet on Haunted House Hill!,NA,Ghost of Charles M. Thraber,Male,Ghost,Human,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,FALSE,1,Caretaker,Male,Treasure
+Scooby-Doo and Guess Who?,Boomerang,2,The 7th Inning Scare!,NA,Zombie Mascot,Male,Undead,Yak,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,"Macklemore,Bevin","Male,Male",Entertainment
+Scooby-Doo and Guess Who?,Boomerang,2,The Dreaded Remake of Jekyll & Hyde!,NA,Hyde Monster,Male,Disguised,Human,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,FALSE,4,Tabitha,Female,Theft
+Warner Home Video,Warner Home Video,Movie,"Happy Halloween, Scooby-Doo!",6.3,Alpha Jackal-Lantern,Male,Plant,Pumpkin,FALSE,FALSE,TRUE,FALSE,FALSE,TRUE,FALSE,2,"Dr. Crain,Sheriff","Male,Male",Natural Resource
+Warner Home Video,Warner Home Video,Movie,Scooby-Doo! The Sword and the Scoob,6.2,Morgan le Fay,Female,Magician,Human,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,2,Mrs. Wentworth,Female,Competition
+Scooby-Doo and Guess Who?,Boomerang,2,Dark Diner of Route 66!,NA,Mud Men,Male,Possessed Object,Mud,FALSE,FALSE,FALSE,FALSE,TRUE,FALSE,FALSE,1,"Waitress,Cook,Janitor","Female,Male,Male",Treasure
+Scooby-Doo and Guess Who?,Boomerang,2,Total Jeopardy!,NA,Max Kilobyte,Male,Mechanical,Robot,FALSE,FALSE,TRUE,FALSE,FALSE,FALSE,FALSE,1,Cameraman,Male,Competition
