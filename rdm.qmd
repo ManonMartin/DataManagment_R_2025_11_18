@@ -93,16 +93,6 @@ write_csv(scoobydoo, "data/scoobydoo.csv")
 ```
 
 
-# Notes
-
-## TODO
-
-
--   estimer le temps pris par chaque partie + exercices
--   ajouter tip, notes, etc. et rendre plus visuel le rmd
--   ajouter des démos/recap exercices faciles
-
-
 # Outline
 
 - Principles of Tidy Data
@@ -180,7 +170,7 @@ constraints but are also very important:
 - Transform data between long and wide data formats (`tidyr`)
 
 
-![Whole game: import, tidy, transform, and visualize data ; source: https://r4ds.hadley.nz/whole-game.html](figures/whole_game_Hadley.png)
+![Whole game: import, tidy, transform, and visualize data ; source: <https://r4ds.hadley.nz/whole-game.html>](figures/whole_game_Hadley.png)
 
 ## Prerequisites
 
@@ -256,7 +246,7 @@ Having tidy data may need more upfront work but it enables long term benefits:
 
 
 ![Tidy data ; source:
-https://r4ds.hadley.nz/data-tidy.html#fig-tidy-structure](figures/tidy-data.png)
+<https://r4ds.hadley.nz/data-tidy.html#fig-tidy-structure>](figures/tidy-data.png)
 
 > **Observation**: A set of values that display the relationship between variables. To be an observation, values need to be measured under similar conditions, usually measured on the same observational unit at the same time.
 
@@ -308,7 +298,7 @@ fruit_long |>
 
 # Getting started
 
-- Download the training material and data from GitHub: \<...\>
+- Download the training material and data from GitHub: <https://github.com/ManonMartin/DataManagment_R_2025_11_18>
 - Download the ZIP file of the repository
 - Unzip the file and store it in your working directory
 - Open a new `.Rproject` at the root of your working directory and store the
@@ -386,21 +376,21 @@ For a direct data entry, one can use `tibble()` (list-column) or `tribble()`
 
 ```{r}
 # with tibble
-fruit_tibble <- tibble(
+fruit_data <- tibble(
   fruit = c("banana", "apple", "peach", "orange", "strawberry", "grape", "kiwi"),
   fiber = c(2.6, 4.4, 1.5, 2.3, 2.0, 0.9, 2.1),   # grams per 100g
   Kcal  = c(90, 75, 50, 62, 32, 69, 41),         # calories per 100g
   vitamin_C = c(8.7, 8.4, 6.6, 53.2, 58.8, 10.8, 92.7) # mg per 100g
 )
 
-fruit_tibble
+fruit_data
 ```
 
 #### `tribble`: each row is an observation
 
 ```{r}
 # with tribble (row-wise)
-fruit_tibble <- tribble(
+fruit_data <- tribble(
   ~fruit,        ~fiber, ~Kcal, ~vitamin_C,
   "banana",       2.6,    90,    8.7,
   "apple",        4.4,    75,    8.4,
@@ -411,7 +401,7 @@ fruit_tibble <- tribble(
   "kiwi",         2.1,    41,    92.7
 )
 
-fruit_tibble
+fruit_data
 ```
 
 ### Examples of other import functions for other formats
@@ -433,10 +423,10 @@ different packages: `readr::write_delim()`, `readr::write_csv()`,
 
 ```{r, eval=TRUE}
 # write to csv
-readr::write_csv(fruit_tibble, "data/fruit_tibble.csv")
+readr::write_csv(fruit_data, "data/fruit_data.csv")
 
 # write to excel
-writexl::write_xlsx(fruit_tibble, "data/fruit_tibble.xlsx")
+writexl::write_xlsx(fruit_data, "data/fruit_data.xlsx")
 ```
 
 ## Import the demo data
@@ -539,7 +529,7 @@ them into a new column with `rownames_to_column()`.
 
 ```{r}
 # a tibble with no rownames
-fruit_tibble
+fruit_data
 
 # a data.frame where we extract the rownames with 
 # rownames_to_column() to create a tibble
@@ -564,7 +554,7 @@ We discuss this feature in the `tidyr` section. Here is an example of creating a
 tibble with a list-column.
 
 ```{r}
-fruit_tibble <- tibble(
+fruit_data <- tibble(
   fruit = c("banana", "apple", "date"),
   fiber = c(2.6, 4.4, 6.7),
   kcal = c(90, 75, 282),
@@ -575,7 +565,7 @@ fruit_tibble <- tibble(
   )
 )
 
-fruit_tibble 
+fruit_data 
 ```
 
 
@@ -720,7 +710,7 @@ regex pattern.
 - Use of regular expressions with `regex()` for advanced pattern matching
 
 
-### Exercises
+### Exercises (E1)
  
 ```{r}
 # compute the length of scoobydoo episode titles
@@ -732,7 +722,7 @@ regex pattern.
 # extract the first 10 elements of scoobydoo episode titles
 
 
-# split the culprit name with ,
+# split the culprit name with ","
 
 
 # count the number of culprits in scoobydoo based on the number of culprit_names
@@ -744,30 +734,6 @@ regex pattern.
 ```
 
 
-
-
-```{r, include=FALSE}
-# solutions
-
-# compute the length of scoobydoo episode titles
-str_length(scoobydoo$title) 
-
-# create a binary vector to detect if monster_species contains "Human"
-str_detect(scoobydoo$monster_species, "Human")
-
-# extract the first 10 elements of scoobydoo episode titles
-str_sub(scoobydoo$title, 1, 10)
-
-# split the culprit name with ,
-str_split(scoobydoo$culprit_name, pattern = ",")
-
-# count the number of culprits in scoobydoo based on the number of culprit_names
-str_count(scoobydoo$culprit_name, ",") + 1
-
-# create a binary vector to detect if monster_species contains "Ghost" or Zombie (use regex)
-str_detect(scoobydoo$monster_name, "Ghost|Zombie")
-
-```
 
 
 
@@ -782,7 +748,7 @@ str_detect(scoobydoo$monster_name, "Ghost|Zombie")
 Examples of row and column operations
 
 ![Examples of row and column operations, grouping and
-summarizing; source: https://perso.ens-lyon.fr/lise.vaudor/dplyr/](figures/dplyr_schema.png)
+summarizing; source: <https://perso.ens-lyon.fr/lise.vaudor/dplyr/>](figures/dplyr_schema.png)
 
 
 - Row operations: works on the observations
@@ -795,7 +761,6 @@ summarizing; source: https://perso.ens-lyon.fr/lise.vaudor/dplyr/](figures/dplyr
     - `select()`: select columns by name
     - `rename()`: rename columns
     - `mutate()`: create or transform columns
-    - `transmute()`: create new columns, dropping existing ones
     
 - Grouping and summarizing: works on grouped data
     - `group_by()`: group data by one or more variables
@@ -834,11 +799,12 @@ scoobydoo %>% dplyr::filter_all(all_vars(!is.na(.)))
 ```
 
 
-#### Common to all dplyr verbs:
+#### Common to all dplyr verbs
 
 The first argument is always a data frame or tibble. The subsequent arguments
 typically describe which columns to operate on using the variable names (without
 quotes). 
+
 The output is always a new data frame.
 
 By default, argument `.data` refers to a tibble (or data.frame) and argument
@@ -869,7 +835,7 @@ summarize(
 
 ```
 
-Two supplementary advantages of pipes is that:
+Two supplementary advantages of pipes are that:
 
 - Intermediate results do not need to be stored in temporary variables
 - Each step can be set to a comment line (#) to remove it temporary
@@ -882,21 +848,6 @@ full_trains |>
   summarize(avg_delay = mean(avg_delay_all_arriving, na.rm = TRUE))
 
 ```
-
-#### Other packages built on top of `tidyverse`
-
-Other specialized packages are directly inspired from the tidyverse way of data
-manipulation:
-
--   `tidymodels`: The tidy modeling "verse" is a collection of packages for
-    modeling and statistical analysis that share the underlying design
-    philosophy, grammar, and data structures of the tidyverse.
--   `tidySummarizedExperiment`: The tidySummarizedExperiment package provides a
-    set of tools for creating and manipulating tidy data representations of
-    SummarizedExperiment objects. SummarizedExperiment is a widely used data
-    structure in bioinformatics for storing high-throughput genomic data, such
-    as gene expression or DNA sequencing data. 
--   other bioinformatics packages: `tidySingleCellExperiment`, `tidybulk`, ...
 
 
 ## Inspect tibbles (and data.frames)
@@ -1152,30 +1103,30 @@ scoobydoo |> filter(between(imdb,8,9))
 
 
 ```{r}
-# Find rows where ANY of fiber and Kcal columns are missing in fruit_tibble
+# Find rows where ANY of fiber and Kcal columns are missing in fruit_data
 
-fruit_tibble <- tibble(
+fruit_data <- tibble(
   fruit = c("banana", "apple", "peach", "orange", "strawberry", "grape", "kiwi"),
   fiber = c(2.6, NA, 1.5, NA, 2.0, 0.9, NA),   # grams per 100g
   Kcal  = c(90, 75, 50, NA, 32, 69, NA),         # calories per 100g
   vitamin_C = c(8.7, 8.4, 6.6, 53.2, 58.8, 10.8, NA) # mg per 100g
 )
 
-fruit_tibble
+fruit_data
 
-fruit_tibble |> 
+fruit_data |> 
   filter(if_any(c(fiber, Kcal), is.na)) 
 
-fruit_tibble |> 
+fruit_data |> 
   filter(!if_any(c(fiber, Kcal), is.na)) 
 
 
 # Find rows where BOTH fiber and Kcal are missing
 
-fruit_tibble |> 
+fruit_data |> 
   filter(if_all(c(fiber, Kcal), is.na)) 
 
-fruit_tibble |> 
+fruit_data |> 
   filter(!if_all(c(fiber, Kcal), is.na)) 
 
 ```
@@ -1256,39 +1207,23 @@ Row operations:
 - `distinct()` Keep distinct rows
 - `slice()` Select top (or bottom) n rows
 
-### Exercises
+### Exercises (E2)
 
 ```{r}
-# In the train dataset, select the following variables: year to departure_station, journey_time_avg, variables starting with "comment" and order them based on the num_late_at_departure (descending order)
-
-full_trains |> 
-  select(c(year:departure_station), 
-         journey_time_avg, 
-         starts_with("comment")) |>
-  arrange(desc(num_late_at_departure))
+# In the train dataset, select the following variables: year to departure_station, journey_time_avg, variables starting with "comment" and order them based on the journey_time_avg (descending order)
 
 
 # In the train dataset, add a variable that combines departure_station and arrival_station and place it before departure_station
 
-full_trains |> 
-  mutate(all_stations = paste0(departure_station," > ",arrival_station), 
-         .before = departure_station)
-
 
 # to reduce name length, select specific columns in full_trains containing avg_delay_ and rename them by replacing avg_delay_ by avDel_ using rename_with() 
-full_trains |> 
-  select(c(year:arrival_station, contains("avg_delay_"))) |> 
-  rename_with(.fn = ~ str_replace(string = .x, 
-                                pattern = "avg_delay_", replacement = "avDel_"),.cols = contains("avg_delay_"))
 
 
 # in scoobydoo, select the top 5 of imdb scores
-scoobydoo |> slice_max(imdb, n = 5)
 
-# in scoobydoo, select the best episode by season based on the imdb scores
-scoobydoo |> 
-  group_by(season) |> 
-  slice_max(imdb, n = 1)
+
+# in scoobydoo, select the top 5 of imdb scores for each season
+
 ```
 
 ## Grouping and summarizing
@@ -1362,7 +1297,7 @@ Several joins are possible with `dplyr`:
 
 Illustration of join operations:
 ![joins](figures/joins.png)
-Source: https://statisticsglobe.com/r-dplyr-join-inner-left-right-full-semi-anti
+Source: <https://statisticsglobe.com/r-dplyr-join-inner-left-right-full-semi-anti>
 
 
 
@@ -1467,59 +1402,23 @@ Joins (Combining Tables)
 - `inner_join(x, y, by = ...)`: Keep only rows that match in both
 - `full_join(x, y, by = ...)`: Keep all rows from both tables
 
-### Exercices
+### Exercices (E3)
 
 ```{r}
-# In scoobydoo, identify, for each season, the monster type that appears most frequently
-
-scoobydoo |> 
-  group_by(monster_type, season) |> 
-  filter(!is.na(monster_type)) |> 
-  summarize(num = n()) |> 
-  group_by(season) |> 
-  slice_max(num, n=1) |> 
-  arrange(desc(num))
-
-# join exercise based on penguins, compare dim of penguins_inner and penguins_left
-
-species_status <- tibble(
-  species = c("Adelie", "Chinstrap"),
-  status = c("Least Concern", "Near Threatened")
-)
-
-# Inner join
-penguins_inner <- penguins |> 
-  inner_join(species_status, by = "species")
-
-# Left join, update status variable to be set to Unknown if status in NA
-penguins_left <- penguins |> 
-  left_join(species_status, by = "species") |> 
-  mutate(status = if_else(is.na(status), "Unknown", status))
+# In scoobydoo, identify, for each season, the monster type that appears the most frequently. Before summarizing, apply a filter step to remove rows with monster type that are NA
 
 
-# Create a new categorical variable called culprit_gender_all using case_when() based on the culprit_gender (both if Female and Male, Male if only Male,  if only Female, None if missing) and summarize counts by culprit_gender_all.
-df <- scoobydoo |> 
-  mutate(culprit_gender_all = case_when(
-    str_detect(culprit_gender, "Male") & str_detect(culprit_gender, "Female") ~ "both",
-    str_detect(culprit_gender, "Male") ~ "Male",
-    str_detect(culprit_gender, "Female") ~ "Female",
-    str_detect(culprit_gender, "None") ~ "None",
-    .default = ""
-  ), .after = title)
+# exercise on joins based on penguins data (?datasets::penguins)
+# do an inner and left join with the species_status tibble
+# compare the dimensions of inner and left joins
+# for the left join, update the status variable 
+# to be set to Unknown if NA
 
-df |> 
-  group_by(culprit_gender_all) |> 
-  summarize(n())
 
-# in train dataset, filter to keep only PARIS LYON as the arrival_station; then reshape (pivot_longer), and summarize data to find the most significant delay causes by departure_station for that specific arrival station.
-full_trains |> 
-  filter(arrival_station == "PARIS LYON") |> 
-  select(c(year, month, departure_station, arrival_station, contains("delay_cause_"))) |> 
-  pivot_longer(cols = contains("delay_cause_"), names_to = "delay_cause") |> 
-  group_by(departure_station, delay_cause) |> 
-  summarize(sum_delay = sum(value, na.rm=TRUE)*100/n()) |> 
-  slice_max(sum_delay) |> 
-  arrange(desc(sum_delay))
+# Create a new categorical variable called culprit_gender_all using case_when() based on the culprit_gender (both if Female and Male, Male if only Male, Female if only Female, None if missing) and summarize counts by culprit_gender_all.
+
+
+
 ```
 
 
@@ -1527,7 +1426,7 @@ full_trains |>
 
 ## Reshape Data with pivots
 
-Pivot data are used to reorganize values into a new layout.
+Pivots are used to reorganize values into a new layout.
 
 `pivot_longer()` converts data from wide to long format by collapsing multiple columns into two: *names_to* (original column names become values in a new column) and *values_to* (original cell values become values in another new column).
 
@@ -1556,7 +1455,7 @@ fruit_long
 
 fruit_long |> 
   pivot_wider(names_from = nutrient, values_from = value)
-# same as fruit_tibble that was in long format already
+# same as fruit_data that was in long format already
 
 # wide versus long format with scoobydoo
 scoobydoo |> 
@@ -1581,16 +1480,22 @@ full_trains |>
 
 
 The long format is especially useful for visualization with `ggplot2()`:
+
 ```{r}
-# show that long format is especially useful for ggplot2 based on trains or scoobidoo data
+# show that long format is especially useful for ggplot2 based on trains or scoobydoo data
+
 library(ggplot2)
+
 full_trains |> 
   filter(arrival_station == "PARIS LYON") |> 
-  select(c(year, month, departure_station, arrival_station, contains("delay_cause_"))) |> 
-  pivot_longer(cols = contains("delay_cause_"), names_to = "delay_cause") |> 
+  select(c(year, month, departure_station, 
+           arrival_station, contains("delay_cause_"))) |> 
+  pivot_longer(cols = contains("delay_cause_"), 
+               names_to = "delay_cause") |> 
   group_by(departure_station, delay_cause, month) |> 
   summarize(sum_delay = sum(value, na.rm=TRUE)*100/n()) |> 
-  ggplot(aes(x = month, y = sum_delay, color = delay_cause, group = delay_cause)) +
+  ggplot(aes(x = month, y = sum_delay, 
+             color = delay_cause, group = delay_cause)) +
   geom_line() +
   facet_wrap(~departure_station)
 
@@ -1603,7 +1508,8 @@ scoobydoo |>
                names_prefix = "caught_") |> 
   group_by(season, caught_who) |>
   summarize(num_caught = sum(caught, na.rm=TRUE)) |> 
-  ggplot(aes(x = season, y = num_caught, color = caught_who, group = caught_who)) +
+  ggplot(aes(x = season, y = num_caught, 
+             color = caught_who, group = caught_who)) +
   geom_line()
 ```
 
@@ -1616,26 +1522,21 @@ scoobydoo |>
 
 
 ```{r}
-fruit_data <- tibble(
-  fruit = c("apple", "banana"),
-  color = c("red", "yellow")
-)
+fruit_data <- data.frame(
+  fruit = c("apple", "banana", "orange"),
+  size = c("small", "medium", "large"))
+fruit_data
 
-# expand and complete functions
+fruit_data |> expand(fruit, size)
+
+
 scoobydoo |> 
   select(season, monster_type) |> 
-  distinct() |> 
   expand(season, monster_type)
 
 
-scoobydoo |> 
-  select(season, monster_type) |> 
-  distinct() |> 
-  complete(season, monster_type)
-
 full_trains |> 
   select(arrival_station, departure_station) |> 
-  distinct() |> 
   expand(arrival_station, departure_station) 
 ```
 
@@ -1644,6 +1545,15 @@ full_trains |>
 `complete()` adds missing possible combinations of values of variables.
 
 ```{r}
+fruit_data <- tibble(
+  fruit = c("apple", "apple", "banana"),
+  year = c(2020, 2021, 2020),
+  sales = c(100, 120, 80)
+)
+fruit_data
+
+fruit_data |> 
+  complete(fruit, year = 2020:2021)
 
 ```
 
@@ -1659,6 +1569,18 @@ column into several rows. `separate_wider_delim() `separates each cell in a colu
 ![separate_longer_delim](figures/separate_longer_delim.png)
 
 ```{r}
+# separate_longer_delim ======================
+fruit_data <- tibble(
+  id = 1:3,
+  fruits = c("apple,banana",
+             "orange,grape", 
+             "pear")
+)
+
+fruit_data |> 
+  separate_longer_delim(fruits, delim = ",")
+
+
 # separate_longer_delim with monster_type
 scoobydoo |> 
   select(title, culprit_name, culprit_gender) |> 
@@ -1671,27 +1593,16 @@ scoobydoo |>
   slice_tail(n = 10) |> 
   separate_longer_delim(cols = culprit_name:culprit_gender, delim = ",")
 
+# separate_wider_delim ======================
+fruit_data <- tibble(
+  id = 1:3,
+  fruits = c("apple-banana", "orange-grape", "pear-kiwi")
+)
 
-# df|> 
-#   select(title, culprit_name, culprit_gender) |> 
-#   slice_tail(n = 10) |> 
-#   separate_longer_delim(cols = culprit_name:culprit_gender, delim = ",")
-# 
-# 
-# df <- scoobydoo |> 
-#   select(title, culprit_name, culprit_gender) |> 
-#   mutate(num1 = (str_count(culprit_name, ",")+1), 
-#          num2 = (str_count(culprit_gender, ",")+1), 
-#          diff = ifelse(!is.na(num1-num2),num1-num2,0)) |> 
-#     rowwise() |>
-#   mutate(culprit_name = case_when(
-#     diff < 0 ~ paste(culprit_name, rep(str_split_i(string = culprit_name, pattern = ",", i=1), abs(diff)), collapse = ","), 
-#     .default = culprit_name),
-#     culprit_gender = case_when(
-#     diff > 0 ~ paste(culprit_gender, rep(str_split_i(string = culprit_gender, pattern = ",", i=1), abs(diff)), collapse = ","), 
-#     .default = culprit_gender)
-#     )
-
+# Separate into wider format
+fruit_data |> 
+  separate_wider_delim(fruits, delim = "-", 
+                       names = c("fruit1", "fruit2"))
 
 ```
 
@@ -1699,19 +1610,19 @@ scoobydoo |>
 
 A *list-column* is a column where each cell can hold:
 
--   A vector of varying length
--   Another tibble or data frame
--   A model object
--   Any R object
+- A vector of varying length
+- Another tibble or data frame
+- A model object
+- Any R object
 
 This makes tibbles extremely flexible for complex or nested data, such as:
 
--   Multiple measurements per observation
--   Nested tables for grouped data
--   Storing results of computations (e.g., models, plots)
+- Multiple measurements per observation
+- Nested tables for grouped data
+- Storing results of computations (e.g., models, plots)
 
 ```{r}
-fruit_tibble <- tibble(
+fruit_data <- tibble(
   fruit = c("banana", "apple", "date"),
   fiber = c(2.6, 4.4, 6.7),
   kcal = c(90, 75, 282),
@@ -1721,8 +1632,8 @@ fruit_tibble <- tibble(
     c("rich", "caramel-like", "brown")
   )
 )
-
-fruit_tibble %>% unnest(characteristics)
+fruit_data
+fruit_data |>  unnest(characteristics)
 
 # create a tibble with list-column embedding
 
@@ -1759,54 +1670,230 @@ Note that it is also possible to put a list in a column of a `data.frame`, but
 much less intuitive and it does not print nicely, contrarily to tibble that
 treats lists like vectors.
 
-```{r}
-# make subsets of scoobydoo and full_trains with only the variables we will use
-# save them as csv in data/data folder  
-
-
-```
-
 
 ## Recap and exercices
 
+### Recap
+
+Reshape Data with pivots
+
+- `pivot_longer()`: Converts wide data to long format
+- `pivot_wider()`: Converts long data to wide format
+
+
+Expand Tables and fill all combinations
+
+- `expand()`: Expand tibble to include all possible combinations of values
+- `complete()`: Complete a tibble with missing combinations of data
+
+
+Split Cells
+
+- `separate_longer_delim()`: Split a string into rows based on delimiter
+- `separate_wider_delim()`: Split a string into columns based on delimiter
+
+
+Nested Data with *list-columns* and specialized functions such as `unnest()`
+
+
+### Exercises (E4)
+
 ```{r}
-fruit_long |> 
-  pivot_wider(names_from = nutrient, 
-              values_from = value)
+# pivot wider the fruit_long dataset
 
 
-scoobydoo |> 
-  select(culprit_gender) |> 
-  separate_longer_delim(culprit_gender, delim = ",") |> 
-  distinct()
+# in the train dataset, filter to keep only PARIS LYON as the arrival_station; then reshape (pivot_longer), and summarize data to find the most significant delay causes by departure_station for that specific arrival station.
+
+
+# calculate the proportion of female culprits per season in scoobydoo. 
+# you will need to use: separate_longer_delim, group_by, 
+# summarize, pivot_wider and mutate
+
+
 ```
 
+#### Other packages built on top of `tidyverse`
 
-# Extra material
+Other specialized packages are directly inspired from the tidyverse way of data
+manipulation:
 
-# Other packages from the `Tidyverse`
+-   `tidymodels`: The tidy modeling "verse" is a collection of packages for
+    modeling and statistical analysis that share the underlying design
+    philosophy, grammar, and data structures of the tidyverse.
+-   `tidySummarizedExperiment`: The tidySummarizedExperiment package provides a
+    set of tools for creating and manipulating tidy data representations of
+    SummarizedExperiment objects. SummarizedExperiment is a widely used data
+    structure in bioinformatics for storing high-throughput genomic data, such
+    as gene expression or DNA sequencing data. 
+-   other bioinformatics packages: `tidySingleCellExperiment`, `tidybulk`, ...
 
-core : ggplot2: incentive for long formats and fct_reorder forcats (in detail):
-Dealing with categorical variables lubridate (in detail): Dates and times purrr:
-map, pmap, list_rbind, safely, possibly ...?
 
-non core
-
-## glimpse at some other packages
-
--   `ggplot2`: incentive for using long formats
--   `forcats` fct_reorder (in detail): Dealing with categorical variables
--   `lubridate` (in detail): Dates and times
--   `purrr`: functionnal programming: map, pmap, list_rbind, safely, possibly
 
 # Useful resources
 
-Posit [cheatsheets](https://posit.co/resources/cheatsheets/) 
+## Posit [cheatsheets](https://posit.co/resources/cheatsheets/) 
 
 Example of cheatsheet for `dplyr`:
 ![Cheatsheet for dplyr](figures/cheatsheet_dplyr_1)
 ![Cheatsheet for dplyr](figures/cheatsheet_dplyr_2)
 
+## **R for Data Science**
 
-https://r4ds.hadley.nz/workflow-style.html
+Wickham, H., Çetinkaya-Rundel, M., & Grolemund, G. (2023). R for data science: import, tidy, transform, visualize, and model data. " O'Reilly Media, Inc.".
+
+Freely accessible: <https://r4ds.hadley.nz/>
+
+![R for Data Science by Wickham, H., Çetinkaya-Rundel, M., & Grolemund, G.](figures/R for Data Science.png)
+
+
+# Solutions
+
+## E1
+
+```{r, eval=FALSE}
+# solutions
+
+# compute the length of scoobydoo episode titles
+str_length(scoobydoo$title) 
+
+# create a binary vector to detect if monster_species contains "Human"
+str_detect(scoobydoo$monster_species, "Human")
+
+# extract the first 10 elements of scoobydoo episode titles
+str_sub(scoobydoo$title, 1, 10)
+
+# split the culprit name with ,
+str_split(scoobydoo$culprit_name, pattern = ",")
+
+# count the number of culprits in scoobydoo based on the number of culprit_names
+str_count(scoobydoo$culprit_name, ",") + 1
+
+# create a binary vector to detect if monster_species contains "Ghost" or Zombie (use regex)
+str_detect(scoobydoo$monster_name, "Ghost|Zombie")
+
+```
+
+
+## E2
+
+```{r, eval=FALSE}
+# In the train dataset, select the following variables: year to departure_station, journey_time_avg, variables starting with "comment" and order them based on the journey_time_avg (descending order)
+
+full_trains |> 
+  select(c(year:departure_station), 
+         journey_time_avg, 
+         starts_with("comment")) |>
+  arrange(desc(journey_time_avg))
+
+
+# In the train dataset, add a variable that combines departure_station and arrival_station and place it before departure_station
+
+full_trains |> 
+  mutate(all_stations = paste0(departure_station," > ",arrival_station), 
+         .before = departure_station)
+
+
+# to reduce name length, select specific columns in full_trains containing avg_delay_ and rename them by replacing avg_delay_ by avDel_ using rename_with() 
+full_trains |> 
+  select(c(year:arrival_station, contains("avg_delay_"))) |> 
+  rename_with(.fn = ~ str_replace(string = .x, 
+                                pattern = "avg_delay_", replacement = "avDel_"),
+              .cols = contains("avg_delay_"))
+
+
+# in scoobydoo, select the top 5 of imdb scores
+scoobydoo |> slice_max(imdb, n = 5)
+
+# in scoobydoo, select the top 5 of imdb scores for each season
+scoobydoo |> 
+  group_by(season) |> 
+  slice_max(imdb, n = 1)
+```
+
+## E3
+
+```{r, eval=FALSE}
+# In scoobydoo, identify, for each season, the monster type that appears the most frequently. Before summarizing, apply a filter step to remove rows with monster type that are NA
+
+scoobydoo |> 
+  group_by(monster_type, season) |> 
+  filter(!is.na(monster_type)) |> 
+  summarize(num = n()) |> 
+  group_by(season) |> 
+  slice_max(num, n=1) |> 
+  arrange(desc(num))
+
+# exercise on joins based on penguins data (?datasets::penguins)
+# do an inner and left join with the species_status tibble
+# compare the dimensions of inner and left joins
+# for the left join, update the status variable 
+# to be set to Unknown if NA
+
+species_status <- tibble(
+  species = c("Adelie", "Chinstrap"),
+  status = c("Least Concern", "Near Threatened")
+)
+
+# Inner join
+penguins_inner <- penguins |> 
+  inner_join(species_status, by = "species")
+
+# Left join, update status variable to be set to Unknown if status in NA
+penguins_left <- penguins |> 
+  left_join(species_status, by = "species") |> 
+  mutate(status = if_else(is.na(status), "Unknown", status))
+
+
+# Create a new categorical variable called culprit_gender_all using case_when() based on the culprit_gender (both if Female and Male, Male if only Male, Female if only Female, None if missing) and summarize counts by culprit_gender_all.
+
+df <- scoobydoo |> 
+  mutate(culprit_gender_all = case_when(
+    str_detect(culprit_gender, "Male") & str_detect(culprit_gender, "Female") ~ "both",
+    str_detect(culprit_gender, "Male") ~ "Male",
+    str_detect(culprit_gender, "Female") ~ "Female",
+    str_detect(culprit_gender, "None") ~ "None",
+    .default = ""
+  ), .after = title)
+
+df |> 
+  group_by(culprit_gender_all) |> 
+  summarize(n())
+
+```
+
+## E4
+
+```{r, eval=FALSE}
+# pivot wider the fruit_long dataset
+
+fruit_long |> 
+  pivot_wider(names_from = nutrient, 
+              values_from = value)
+
+# in the train dataset, filter to keep only PARIS LYON as the arrival_station; then reshape (pivot_longer), and summarize data to find the most significant delay causes by departure_station for that specific arrival station.
+
+full_trains |> 
+  filter(arrival_station == "PARIS LYON") |> 
+  select(c(year, month, 
+           departure_station, 
+           arrival_station, 
+           contains("delay_cause_"))) |> 
+  pivot_longer(cols = contains("delay_cause_"), names_to = "delay_cause") |> 
+  group_by(departure_station, delay_cause) |> 
+  summarize(sum_delay = sum(value, na.rm=TRUE)*100/n()) |> 
+  slice_max(sum_delay) |> 
+  arrange(desc(sum_delay))
+
+
+# calculate the proportion of female culprits per season in scoobydoo. 
+# you will need to use: separate_longer_delim, group_by, 
+# summarize, pivot_wider and mutate
+scoobydoo |> 
+  select(season, culprit_gender) |> 
+  separate_longer_delim(culprit_gender, delim = ",") |> 
+  group_by(season, culprit_gender) |> 
+  summarize(n = n()) |> 
+  pivot_wider(names_from = culprit_gender, values_from = n) |> 
+  mutate(propF = Female*100/(Female+Male))
+```
 
