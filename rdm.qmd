@@ -14,6 +14,7 @@ format:
     embed-resources: true
 execute:
   cache: false # true | refresh | false
+  tidy: true
 project:
   execute-dir: project
 embed-resources: true
@@ -40,7 +41,6 @@ library(tidyverse)
 ```{r}
 #| include: false
 #| eval: false
-#
 ## process the raw data ==================
 
 # full_trains
@@ -447,7 +447,7 @@ It contains every Scooby-Doo episode and movie's various variables. For ease of 
 ```{r, eval=TRUE}
 path_scoobydoo <- 'data/scoobydoo.csv'
 
-scoobydoo <- readr::read_csv('data/scoobydoo.csv',
+scoobydoo <- readr::read_csv(path_scoobydoo,
                              na = c("", NULL,"NA", "NULL"))
 
 ```
@@ -536,7 +536,8 @@ fruit_data
 fruit_df <- data.frame(fiber = c(2.6, 4.4, 1.5, 2.3, 2.0, 0.9, 2.1),   
   Kcal  = c(90, 75, 50, 62, 32, 69, 41), 
   vitamin_C = c(8.7, 8.4, 6.6, 53.2, 58.8, 10.8, 92.7), 
-  row.names = c("banana", "apple", "peach", "orange", "strawberry", "grape", "kiwi") 
+  row.names = c("banana", "apple", "peach", "orange",
+                "strawberry", "grape", "kiwi") 
 )
 
 fruit_df
@@ -638,7 +639,7 @@ str_pad(fruit, width = 70, side = "both", pad = "-") # Pad strings to width 10
 str_wrap(fruit, width = 12) |> cat() # Wrap text to width 20
 
 # Count number of matches:
-str_count(fruit, "r") # Count occurrences of 'and'
+str_count(fruit, "r") # Count occurrences of 'r'
 ```
 
 ## Regular expressions
@@ -714,7 +715,7 @@ regex pattern.
  
 ```{r}
 # compute the length of scoobydoo episode titles
-
+str_length(scoobydoo$title)
 
 # create a binary vector to detect if monster_species contains "Human"
 
@@ -732,10 +733,6 @@ regex pattern.
 
 
 ```
-
-
-
-
 
 # `dplyr` - Data wrangling
 
@@ -815,8 +812,9 @@ Verbs are combined with the pipe (`|>`) operators.
 ```{r, eval=FALSE}
 # example
 full_trains |> 
-  filter(service == "National") |> 
-  select(year, month, departure_station, arrival_station) |> 
+  filter(service == "National") |>
+  select(year, month, departure_station, arrival_station, 
+         avg_delay_all_arriving) |> 
   group_by(departure_station) |> 
   summarize(avg_delay = mean(avg_delay_all_arriving, na.rm = TRUE))
 
@@ -884,8 +882,6 @@ full_trains |> dplyr::select(departure_station, arrival_station)
 
 `tidy-select` expressions are functions to select columns from a set of strings. it creates selecting verbs that are consistent with other tidyverse packages. There are **operators** and **helpers** to facilitate the selection of columns.
 :::
-
-
 
 You can use the following **operators** in `tidyselect` expressions:
 
@@ -974,7 +970,6 @@ full_trains |>
          .after = arrival_station)
 
 # add new column: number of monsters in each episode
-
 scoobydoo |> 
   mutate(num_monsters = (str_count(monster_name, ",") + 1), .after = imdb) |> 
   arrange(desc(num_monsters))
@@ -1004,10 +999,10 @@ scoobydoo |>
     .default = "missing rating"
   ), .after = imdb)
 
-  
 
 table(scoobydoo$motive) |> sort()
-scoobydoo |> mutate(categ_motive = case_match(motive,
+scoobydoo |> 
+  mutate(categ_motive = case_match(motive,
           c("Theft","Trespassing", "Counterfeit", 
             "Bully", "Extortion", "Abduction", "Smuggling") ~ "Crime",
           .default = motive
@@ -1182,7 +1177,8 @@ full_trains |> slice_tail(n = 3)
 
 # slice_max
 full_trains |> 
-  slice_max(num_of_canceled_trains, n = 5)
+  slice_max(num_of_canceled_trains, n = 5, 
+            with_ties = TRUE)
 
 ```
 
@@ -1221,9 +1217,6 @@ Row operations:
 
 # in scoobydoo, select the top 5 of imdb scores
 
-
-# in scoobydoo, select the top 5 of imdb scores for each season
-
 ```
 
 ## Grouping and summarizing
@@ -1231,6 +1224,8 @@ Row operations:
 Grouping and summarizing will organize your data into categories and then calculate summary statistics for each category. 
 
 `group_by()` is a row operation and will group the data according to grouping variable(s).
+
+`ungroup()` removes grouping.
 
 ```{r}
 # example of group_by() with slice
@@ -1270,7 +1265,7 @@ scoobydoo |>
   summarize(
     mean_imdb = mean(imdb, na.rm = TRUE),
     n_episodes = n()) |> 
-  arrange(desc(mean_imdb))
+  arrange(desc(mean_imdb)) 
 
 
 # trains arriving to PARIS LYON: mean journey time 
@@ -1409,6 +1404,9 @@ Joins (Combining Tables)
 ### Exercices (E3)
 
 ```{r}
+# in scoobydoo, select the top 5 of imdb scores for each season
+
+
 # In scoobydoo, identify, for each season, the monster type that appears the most frequently. Before summarizing, apply a filter step to remove rows with monster type that are NA
 
 
@@ -1467,6 +1465,10 @@ scoobydoo |>
 
 scoobydoo |> 
   select(season, title, contains("caught")) |> 
+  pivot_longer(cols = contains("caught"))
+
+scoobydoo |> 
+  select(season, title, contains("caught")) |> 
   pivot_longer(cols = contains("caught"), 
                names_to = "caught_who", 
                values_to = "caught", 
@@ -1478,8 +1480,7 @@ full_trains |>
   select(c(year, month, departure_station, 
            arrival_station, contains("delay_cause_"))) |> 
   pivot_longer(cols = contains("delay_cause_"), 
-               names_to = "delay_cause") |> 
-  group_by(departure_station, delay_cause)
+               names_to = "delay_cause") 
 ```
 
 
@@ -1732,7 +1733,6 @@ manipulation:
 -   other bioinformatics packages: `tidySingleCellExperiment`, `tidybulk`, ...
 
 
-
 # Useful resources
 
 ## Posit [cheatsheets](https://posit.co/resources/cheatsheets/) 
@@ -1808,15 +1808,16 @@ full_trains |>
 # in scoobydoo, select the top 5 of imdb scores
 scoobydoo |> slice_max(imdb, n = 5)
 
-# in scoobydoo, select the top 5 of imdb scores for each season
-scoobydoo |> 
-  group_by(season) |> 
-  slice_max(imdb, n = 1)
 ```
 
 ## E3
 
 ```{r, eval=FALSE}
+# in scoobydoo, select the top 5 of imdb scores for each season
+scoobydoo |> 
+  group_by(season) |> 
+  slice_max(imdb, n = 1)
+
 # In scoobydoo, identify, for each season, the monster type that appears the most frequently. Before summarizing, apply a filter step to remove rows with monster type that are NA
 
 scoobydoo |> 
